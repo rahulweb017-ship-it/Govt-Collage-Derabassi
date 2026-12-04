@@ -162,7 +162,7 @@ const NssPage = () => {
                 National Service Scheme (NSS)
               </h1>
               <p className="font-gurmukhi text-lg sm:text-2xl text-amber-200/90 font-medium mt-2">
-                ਰਾਸ਼ਟਰੀ ਸੇਵਾ ਯੋਜਨਾ · "ਨਾ ਮੈਂ, ਪਰ ਤੂੰ"
+                ਰਾਸ਼ਟਰੀ ਸੇਵਾ ਯੋਜਨਾ
               </p>
 
               <p className="text-slate-200 text-sm sm:text-base max-w-3xl mt-4 leading-relaxed font-light">
@@ -233,15 +233,6 @@ const NssPage = () => {
             <p className="text-slate-700 text-sm sm:text-base leading-relaxed">
               The ideological orientation of the NSS is inspired by the ideals of Mahatma Gandhi. Very appropriately, the motto of NSS is <strong>“NOT ME, BUT YOU”</strong>. An NSS volunteer places the <strong>‘community’</strong> before <strong>‘self’</strong>.
             </p>
-
-            <div className="p-4 rounded-2xl bg-[#F7F8F0] border border-[#D6DC9F] flex items-center gap-3 mt-4">
-              <div className="w-10 h-10 rounded-xl bg-white border border-[#D6DC9F] text-[#5C6225] flex items-center justify-center shrink-0">
-                <Heart size={20} />
-              </div>
-              <p className="text-xs text-slate-700 leading-snug">
-                <strong>Core Creed:</strong> Instilling empathy, national integration, and a dedicated culture of social responsibility across urban and rural Punjab.
-              </p>
-            </div>
           </div>
 
           {/* Vision & Mission Cards (5 Cols) */}
@@ -474,8 +465,6 @@ const NssPage = () => {
                   <th className="py-3 px-3">Stream / Class</th>
                   <th className="py-3 px-2 text-center">Roll No</th>
                   <th className="py-3 px-2 text-center">Category</th>
-                  <th className="py-3 px-3">Contact</th>
-                  <th className="py-3 px-2 text-center">Aadhar</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-slate-100 bg-white">
@@ -513,22 +502,11 @@ const NssPage = () => {
                           {vol.category}
                         </span>
                       </td>
-                      <td className="py-2.5 px-3 text-[11px] text-slate-500">
-                        {vol.phone ? (
-                          <div className="font-mono text-slate-700">{vol.phone}</div>
-                        ) : null}
-                        {vol.email ? (
-                          <div className="text-[10px] text-slate-400 truncate max-w-[140px]">{vol.email}</div>
-                        ) : null}
-                      </td>
-                      <td className="py-2.5 px-2 text-center font-mono text-[10px] text-slate-400">
-                        {vol.aadhar}
-                      </td>
                     </tr>
                   ))
                 ) : (
                   <tr>
-                    <td colSpan={9} className="py-8 text-center text-slate-400">
+                    <td colSpan={7} className="py-8 text-center text-slate-400">
                       No volunteers match the current search or filter criteria.
                     </td>
                   </tr>
@@ -599,7 +577,7 @@ const NssPage = () => {
               </div>
               <h3 className="text-xl font-black text-[#0C1D3F]">Join NSS Units Today</h3>
               <p className="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
-                NSS is open to all enrolled students of Government College, Dera Bassi. Receive official NSS Merit certificates, gain university credit benefits, and make a meaningful difference.
+                NSS is open to all enrolled students of Government College, Dera Bassi. Join NSS to receive official NSS merit certificates and make a meaningful difference.
               </p>
             </div>
 

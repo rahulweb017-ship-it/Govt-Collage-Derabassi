@@ -8,8 +8,10 @@ import {
   ExternalLink,
   Download,
   FileText,
-  ChevronRight
+  ChevronRight,
+  Search
 } from 'lucide-react';
+import SiteSearchModal from './SiteSearchModal';
 
 // Quick Navigation items for top utility bar (All uppercase like bottom bar menu)
 const quickNavLinks = [
@@ -171,7 +173,28 @@ const Navbar = () => {
   }, [prospectuses]);
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [isSearchOpen, setIsSearchOpen] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState(null);
+
+  useEffect(() => {
+    const handleGlobalKeyDown = (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        setIsSearchOpen((prev) => !prev);
+      } else if (
+        e.key === '/' &&
+        !isSearchOpen &&
+        document.activeElement?.tagName !== 'INPUT' &&
+        document.activeElement?.tagName !== 'TEXTAREA' &&
+        !document.activeElement?.isContentEditable
+      ) {
+        e.preventDefault();
+        setIsSearchOpen(true);
+      }
+    };
+    window.addEventListener('keydown', handleGlobalKeyDown);
+    return () => window.removeEventListener('keydown', handleGlobalKeyDown);
+  }, [isSearchOpen]);
   const [mobileExpanded, setMobileExpanded] = useState({});
   const headerRef = useRef(null);
   const [headerHeight, setHeaderHeight] = useState(0);
@@ -256,42 +279,68 @@ const Navbar = () => {
                 />
                 <div className="flex flex-col justify-center min-w-0">
                   {/* Gurmukhi College Name */}
-                  <span className="font-gurmukhi text-[#b1ba61] font-bold text-[10px] sm:text-[11px] lg:text-[11px] xl:text-[13px] 2xl:text-[15px] leading-tight tracking-wide whitespace-nowrap">
+                  <span className="font-gurmukhi text-[#b1ba61] font-bold text-[10px] sm:text-[11px] lg:text-[11px] xl:text-[13px] 2xl:text-[15px] leading-tight tracking-wide truncate">
                     ਸਰਕਾਰੀ ਕਾਲਜ ਡੇਰਾ ਬੱਸੀ
                   </span>
                   {/* English College Name */}
-                  <span className="font-sans font-black text-[#0C1D3F] text-[11px] sm:text-xs md:text-[13px] lg:text-[12.5px] xl:text-[15px] 2xl:text-[18.5px] tracking-tight leading-tight uppercase whitespace-nowrap mt-0.5">
+                  <span className="font-sans font-black text-[#0C1D3F] text-[10.5px] sm:text-xs md:text-[13px] lg:text-[12px] xl:text-[15px] 2xl:text-[18.5px] tracking-tight leading-tight uppercase truncate mt-0.5">
                     GOVERNMENT COLLEGE DERA BASSI
                   </span>
                   {/* Affiliation Subtext */}
-                  <span className="text-[8px] sm:text-[9px] md:text-[9.5px] lg:text-[8.5px] xl:text-[10px] 2xl:text-xs text-slate-600 font-semibold leading-normal tracking-normal whitespace-nowrap mt-0.5">
+                  <span className="text-[7.5px] sm:text-[9px] md:text-[9.5px] lg:text-[8.5px] xl:text-[10px] 2xl:text-xs text-slate-600 font-semibold leading-normal tracking-normal truncate mt-0.5">
                     Affiliated to Punjabi University, Patiala · AISHE: C-22140
                   </span>
                 </div>
               </Link>
             </div>
 
-            {/* Right: Clean Horizontal Quick-Navigation Menu (Desktop) */}
-            <div className="hidden lg:flex items-center justify-end shrink-0">
-              <nav aria-label="Quick Navigation" className="flex items-center space-x-0.5 xl:space-x-1 2xl:space-x-1.5">
+            {/* Right: Clean Horizontal Quick-Navigation Menu + Search Button (Desktop) */}
+            <div className="hidden lg:flex items-center justify-end gap-1.5 xl:gap-2.5 shrink-0">
+              <nav aria-label="Quick Navigation" className="flex items-center space-x-0 xl:space-x-0.5 2xl:space-x-1.5">
                 {quickNavLinks.map((item, idx) => (
                   <React.Fragment key={item.label}>
                     <Link
                       to={item.href}
-                      className="text-[#0C1D3F] hover:text-[#b1ba61] font-bold lg:text-[10.5px] xl:text-[12px] 2xl:text-[14px] uppercase lg:tracking-normal xl:tracking-wide px-1 xl:px-1.5 2xl:px-2 py-1 rounded transition-colors duration-150 hover:bg-slate-100/70 whitespace-nowrap"
+                      className="text-[#0C1D3F] hover:text-[#b1ba61] font-bold lg:text-[9.5px] xl:text-[11.5px] 2xl:text-[13.5px] uppercase lg:tracking-tight xl:tracking-wide px-1 xl:px-1.5 2xl:px-2 py-1 rounded transition-colors duration-150 hover:bg-slate-100/70 whitespace-nowrap"
                     >
                       {item.label}
                     </Link>
                     {idx < quickNavLinks.length - 1 && (
-                      <span className="text-slate-300 font-light select-none text-xs lg:text-sm xl:text-sm 2xl:text-base px-0.5">|</span>
+                      <span className="text-slate-300 font-light select-none text-[10px] xl:text-sm 2xl:text-base">|</span>
                     )}
                   </React.Fragment>
                 ))}
               </nav>
+
+              <button
+                type="button"
+                onClick={() => setIsSearchOpen(true)}
+                className="inline-flex items-center gap-1.5 bg-[#0C1D3F] hover:bg-[#162B5B] text-white px-2.5 xl:px-3.5 py-1.5 rounded-full text-[10.5px] xl:text-xs font-bold shadow-xs transition-all cursor-pointer border border-[#0C1D3F] shrink-0"
+                aria-label="Search Website (Ctrl+K)"
+                title="Search Website (Ctrl+K)"
+              >
+                <Search size={13} className="text-[#CAD182] shrink-0" />
+                <span className="hidden xl:inline">Search</span>
+                <kbd className="hidden 2xl:inline-block text-[9.5px] font-semibold text-[#CAD182] bg-white/10 px-1.5 py-0.5 rounded">
+                  Ctrl K
+                </kbd>
+              </button>
             </div>
 
-            {/* Mobile Controls (Hamburger Toggle only) */}
-            <div className="lg:hidden flex items-center shrink-0">
+            {/* Mobile Controls (Search + Hamburger Toggle) */}
+            <div className="lg:hidden flex items-center gap-1.5 shrink-0">
+              <button
+                type="button"
+                onClick={() => {
+                  setIsMobileMenuOpen(false);
+                  setIsSearchOpen(true);
+                }}
+                className="inline-flex items-center gap-1 bg-[#0C1D3F] text-white px-2.5 py-1.5 rounded-full text-[11px] font-bold shadow-xs active:scale-95 transition-transform"
+                aria-label="Search Website"
+              >
+                <Search size={14} className="text-[#CAD182]" />
+                <span className="hidden sm:inline">Search</span>
+              </button>
               <button
                 onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
                 className="text-[#b1ba61] hover:text-[#3D4117] p-1.5 focus:outline-none"
@@ -714,6 +763,9 @@ const Navbar = () => {
         className={!headerHeight ? 'h-[120px] sm:h-[140px] lg:h-[160px] xl:h-[165px]' : ''} 
         aria-hidden="true" 
       />
+
+      {/* GLOBAL SITE SEARCH MODAL */}
+      <SiteSearchModal isOpen={isSearchOpen} onClose={() => setIsSearchOpen(false)} />
     </>
   );
 };

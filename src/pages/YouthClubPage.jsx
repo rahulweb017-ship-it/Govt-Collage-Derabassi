@@ -122,7 +122,7 @@ const galleryItems = [
     id: 'yc-4',
     type: 'press',
     badge: 'Press Coverage',
-    title: 'GCD Students Win Multiple Awards at Zonal Youth Festival',
+    title: 'GCDB Students Win Multiple Awards at Zonal Youth Festival',
     subtitle: '83 Students • 44 Competitions • 65 Participating Colleges',
     description:
       'Regional press coverage highlighting 1st Prize in Mime and Paranda Making, 2nd in Mimicry, and 3rd in Bhand, Folk Instrument, Group Shabad, Literary Song, Crochet, Nala, Pakhi & Chhikku Making.',
@@ -132,7 +132,7 @@ const galleryItems = [
     id: 'yc-5',
     type: 'press',
     badge: 'Punjabi Press',
-    title: 'Outstanding Performance by GCD Students in Zonal Youth Festival',
+    title: 'Outstanding Performance by GCDB Students in Zonal Youth Festival',
     subtitle: 'Principal Smt. Vinita Rao Congratulates Winning Teams',
     description:
       'Punjabi press report featuring all medal-winning students across theatre, music, and traditional Punjabi folk craft competitions.',
@@ -172,7 +172,7 @@ const galleryItems = [
     id: 'yc-9',
     type: 'press',
     badge: 'Dainik Savera',
-    title: 'Dainik Savera Times: GCD Retains Top Spot in Mime',
+    title: 'Dainik Savera Times: GCDB Retains Top Spot in Mime',
     subtitle: 'Dainik Savera Times • Chandigarh Main',
     description:
       'Coverage recognizing the holistic development of students through participation in university-level youth and folk festivals.',
@@ -315,7 +315,7 @@ export default function YouthClubPage({ initialSection = null }) {
                 >
                   <img
                     src="/images/images/WhatsApp%20Image%202026-11-03%20at%2011.30.58%20AM.jpeg"
-                    alt="GCD 1st Prize Winning Mime Team"
+                    alt="GCDB 1st Prize Winning Mime Team"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute bottom-2.5 left-2.5 bg-[#0C1D3F]/90 backdrop-blur-xs text-[#CAD182] text-[10px] font-black uppercase tracking-wider px-3 py-1 rounded-full border border-[#CAD182]/40">
@@ -357,7 +357,7 @@ export default function YouthClubPage({ initialSection = null }) {
           {/* Achievement Stat Strip */}
           <div className="mt-10 pt-8 border-t border-white/15 grid grid-cols-2 md:grid-cols-4 gap-4">
             {[
-              { value: '83', label: 'GCD Students Participated' },
+              { value: '83', label: 'GCDB Students Participated' },
               { value: '44', label: 'Competitive Events Entered' },
               { value: '1st', label: 'Mime & Paranda Making' },
               { value: '65', label: 'Zonal Colleges Competed' }
@@ -407,7 +407,7 @@ export default function YouthClubPage({ initialSection = null }) {
                 />
                 <div className="bg-[#0C1D3F] text-white px-4 py-3 text-xs font-semibold flex items-center justify-between">
                   <span>Cultural &amp; Heritage Representation</span>
-                  <span className="text-[#CAD182] font-bold">GCD Youth Club</span>
+                  <span className="text-[#CAD182] font-bold">GCDB Youth Club</span>
                 </div>
               </div>
             </div>

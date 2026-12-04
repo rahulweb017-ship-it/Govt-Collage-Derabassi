@@ -198,7 +198,7 @@ export const initialCmsData = {
     },
     {
       id: 'notice-2',
-      title: 'GCD Students Clinch Top Honours at State-Level Geography Quiz Competition',
+      title: 'GCDB Students Clinch Top Honours at State-Level Geography Quiz Competition',
       titleGurmukhi: 'ਸਰਕਾਰੀ ਕਾਲਜ ਡੇਰਾਬੱਸੀ ਦੀ ਟੀਮ ਨੇ ਰਾਜ ਪੱਧਰੀ ਭੂਗੋਲ ਕੁਇਜ਼ ਵਿੱਚ ਵੱਡੀ ਸਫਲਤਾ ਪ੍ਰਾਪਤ ਕੀਤੀ',
       description: 'Under the guidance and mentorship of Principal Smt. Vinita Rao, the student team of Government College Dera Bassi brought immense prestige to the institution by winning top state laurels, championship trophies, and certificates.',
       date: '2026-08-24',
@@ -252,7 +252,7 @@ export const initialCmsData = {
     },
     {
       id: 'notice-5',
-      title: 'GCD Athletes Clinch Gold & Silver Medals at Punjabi University Inter-College Championship',
+      title: 'GCDB Athletes Clinch Gold & Silver Medals at Punjabi University Inter-College Championship',
       titleGurmukhi: '',
       description: 'College athletes excelled in track and field events at the Punjabi University Patiala Inter-College Sports Championship.',
       date: '2026-08-17',
@@ -374,7 +374,7 @@ export const initialCmsData = {
       id: 'news-clip-5',
       galleryType: 'news',
       src: '/images/old_site/news_20_5_.jpeg',
-      title: 'Zonal Youth Festival: GCD Dramatic & Folk Dance Trophies',
+      title: 'Zonal Youth Festival: GCDB Dramatic & Folk Dance Trophies',
       category: 'Jagbani',
       date: '2026-05-18',
       dateLabel: 'Cultural Highlights',
@@ -462,7 +462,7 @@ export const initialCmsData = {
       id: 'news-clip-13',
       galleryType: 'news',
       src: '/images/old_site/News1.jpeg',
-      title: 'GCD Celebrates Golden Jubilee Milestone & 50 Years of Legacy',
+      title: 'GCDB Celebrates Golden Jubilee Milestone & 50 Years of Legacy',
       category: 'Regional Press',
       date: '2025-12-15',
       dateLabel: 'Special Edition',
@@ -591,6 +591,60 @@ export const initialCmsData = {
         };
       })
     )
+  ],
+
+  studentNotices: [
+    {
+      id: 'st-notice-1',
+      headline: 'Academic Calendar 2026–27 Released for All UG & PG Classes',
+      supportingText:
+        'Students are informed that the official Academic Calendar for Session 2026–27 (commencement of classes, semester examinations, and vacation schedule) has been published. Download the official PDF below.',
+      badgeText: 'NEW',
+      date: '2026-08-22',
+      expiryDate: '',
+      status: 'published',
+      isPinned: true,
+      documentUrl: '/images/prospectus/Acedmic/Academic-Calendar-2026-27.pdf',
+      documentName: 'Academic-Calendar-2026-27.pdf',
+      documentType: 'pdf',
+      documentSize: '1.8 MB',
+      link: '/academics/calendar',
+      updatedAt: '2026-08-22T09:00:00Z'
+    },
+    {
+      id: 'st-notice-2',
+      headline: 'Prospectus 2026–27 & Centralized Online Admission Guidelines',
+      supportingText:
+        'Check complete course-wise eligibility, NEP 2020 credit structure, fee details, and required admission documents in the official College Prospectus 2026–27.',
+      badgeText: 'IMPORTANT',
+      date: '2026-08-20',
+      expiryDate: '',
+      status: 'published',
+      isPinned: true,
+      documentUrl: '/images/prospectus/Prospectus-GCDB-2026-27.pdf',
+      documentName: 'Prospectus-GCDB-2026-27.pdf',
+      documentType: 'pdf',
+      documentSize: '3.3 MB',
+      link: 'https://admission.punjab.gov.in',
+      updatedAt: '2026-08-20T09:00:00Z'
+    },
+    {
+      id: 'st-notice-3',
+      headline: 'Post-Matric Scholarship Document Verification & Anti-Ragging Undertaking',
+      supportingText:
+        'All eligible SC/BC/OBC/Minority students must submit scholarship verification forms at the Scholarship Desk, and all newly admitted students must complete mandatory Anti-Ragging registration.',
+      badgeText: 'URGENT',
+      date: '2026-08-18',
+      expiryDate: '',
+      status: 'published',
+      isPinned: false,
+      documentUrl: '',
+      documentName: '',
+      documentType: '',
+      documentSize: '',
+      link: '/scholarships',
+      updatedAt: '2026-08-18T10:30:00Z'
+    }
   ],
 
   activityLog: [

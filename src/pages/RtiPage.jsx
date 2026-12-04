@@ -52,30 +52,30 @@ const rtiOfficers = [
   {
     sr: '1.',
     designation: 'Public Information Officer (PIO)',
-    officer: 'The Principal (Smt. Vinita Rao)',
-    office: 'Principal’s Office, Government College, Dera Bassi',
-    contact: '01762-295167 • principal.gcdb@punjab.gov.in'
+    officer: 'Vice Principal Mrs. Savita Gupta',
+    office: 'Government College, Dera Bassi',
+    contact: '01762-295167 • gcderabassi@gmail.com'
   },
   {
     sr: '2.',
-    designation: 'College RTI & Administrative Desk',
-    officer: 'Office Superintendent / Administrative Office',
+    designation: 'Assistant Public Information Officer (APIO)',
+    officer: 'Office Superintendent Mr. Parveen Chandar',
     office: 'Administrative Block, Government College, Dera Bassi',
     contact: '01762-295167 • gcderabassi@gmail.com'
   },
   {
     sr: '3.',
     designation: 'First Appellate Authority (FAA)',
-    officer: 'Director of Public Instruction (Colleges), Punjab',
-    office: 'Department of Higher Education, Government of Punjab, S.A.S. Nagar (Mohali)',
-    contact: 'State Higher Education Appellate Authority'
+    officer: 'The Principal (Smt. Vinita Rao)',
+    office: 'Principal’s Office, Government College, Dera Bassi',
+    contact: '01762-295167 • principal.gcdb@punjab.gov.in'
   }
 ];
 
 const publicDisclosures = [
   { label: 'College History & Profile', to: '/about/history' },
   { label: 'Vision & Mission', to: '/about/vision-mission' },
-  { label: 'Annual Duty Committees (2026–27)', to: '/academics/annual-duty' },
+  { label: 'College Committees (2026–27)', to: '/academics/college-committees' },
   { label: 'IQAC / NAAC B++ Accreditation', to: '/about/naac-report' },
   { label: 'RUSA / PM-USHA Grants & Expenditure', to: '/rusa-pm-usha' },
   { label: 'AISHE Institutional Data (C-22140)', to: '/aishe' },

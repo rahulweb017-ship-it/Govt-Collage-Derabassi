@@ -229,7 +229,7 @@ const programmesData = {
     shortName: 'B.Sc. / B.Sc. (Hons)',
     titleEn: 'B.Sc. / B.Sc. (Honours) — Multidisciplinary UG Programme',
     titlePa: 'ਬੀ.ਐੱਸ.ਸੀ. / ਬੀ.ਐੱਸ.ਸੀ. (ਆਨਰਜ਼) — ਮਲਟੀ-ਡਿਸੀਪਲਿਨਰੀ ਯੂਜੀ ਪ੍ਰੋਗਰਾਮ',
-    stream: 'Life Sciences / Physical Sciences / Computer Sciences',
+    stream: 'Physical Sciences / Computer Sciences',
     seats: '30 Seats (Regular)',
     duration: '4 Years (8 Semesters)',
     eligibility: [

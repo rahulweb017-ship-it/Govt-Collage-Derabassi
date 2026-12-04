@@ -102,22 +102,102 @@ const libraryCommittee = [
 
 const libraryGallery = [
   {
-    src: '/images/rusa-pmusha/pmusha-image13.jpg',
-    title: 'Central Library General Book Section & Study Cubicles',
+    src: '/images/library/library-principal-book-booth.jpeg',
+    title: 'Principal Smt. Vinita Rao at the Library Reading Booth',
     caption:
-      'Modernized air-conditioned reading hall with partitioned desks and ergonomic chairs installed under PM-USHA 2025–26.'
+      'Principal Smt. Vinita Rao with Librarian Smt. Bhupinder Kaur and faculty members promoting reading culture at the "ਪੁਸਤਕਾਂ ਨਾਲ ਕਰੋ ਪਿਆਰ" (Love Books) booth in the Central Library.',
+    position: 'object-[50%_20%]'
+  },
+  {
+    src: '/images/library/library-amrita-pritam-team.jpeg',
+    title: 'Amrita Pritam Memorial Library & Faculty Team',
+    caption:
+      'Librarian Smt. Bhupinder Kaur, faculty members, and student readers inside the Amrita Pritam Memorial Library beneath the portrait of Amrita Pritam.',
+    position: 'object-center'
+  },
+  {
+    src: '/images/library/library-reading-hall-session.jpeg',
+    title: 'Central Library Main Hall & Academic Seminar',
+    caption:
+      'Students participating in an interactive academic session inside the spacious Central Library hall beneath the Gurmukhi motto "ਵਿੱਦਿਆ ਵੀਚਾਰੀ ਤਾਂ ਪਰਉਪਕਾਰੀ".',
+    position: 'object-center'
+  },
+  {
+    src: '/images/library/library-reading-table-study.jpeg',
+    title: 'Air-Conditioned Reading Hall & Study Tables',
+    caption:
+      'Students engaged in quiet study, note-making, and exam preparation around the Central Library’s air-conditioned group reading tables.',
+    position: 'object-center'
+  },
+  {
+    src: '/images/library/library-books-browsing.jpeg',
+    title: 'General & Languages Book Sections',
+    caption:
+      'Students browsing textbooks, Punjabi literature, and reference volumes from the organized wooden book stacks of the Central Library.',
+    position: 'object-[50%_35%]'
+  },
+  {
+    src: '/images/library/library-periodicals-magazines.jpeg',
+    title: 'Periodicals, Magazines & Competitive Exam Corner',
+    caption:
+      'Dedicated display stand for current affairs magazines, competitive exam periodicals, and student reading resources in the library foyer.',
+    position: 'object-[50%_35%]'
+  },
+  {
+    src: '/images/library/library-student-lecture.jpeg',
+    title: 'Student Orientation & Reference Wing',
+    caption:
+      'Library orientation and literary awareness programme bringing students together across disciplines inside the Reference & Reading Hall.',
+    position: 'object-center'
+  },
+  {
+    src: '/images/library/library-certificate-distribution.jpeg',
+    title: 'Library Reading Competition & Certificate Distribution',
+    caption:
+      'Students proudly showcasing participation certificates awarded during library reading and literary competitions at Government College, Dera Bassi.',
+    position: 'object-center'
+  },
+  {
+    src: '/images/library/library-textbook-cataloging.jpeg',
+    title: 'New Textbook Acquisitions & Cataloging Desk',
+    caption:
+      'Newly procured NEP 2020 undergraduate and postgraduate subject textbooks being accessioned and cataloged for student circulation.',
+    position: 'object-center'
+  },
+  {
+    src: '/images/library/library-student-collaboration.jpeg',
+    title: 'Collaborative Study Tables & Periodical Wing',
+    caption:
+      'Students collaborating on course readings and designing creative reading-culture displays beside the Periodical Section.',
+    position: 'object-center'
+  },
+  {
+    src: '/images/library/library-read-board-install.jpeg',
+    title: 'Student-Created "READ" Book-Cover Display',
+    caption:
+      'Student volunteers mounting a handmade book-cover "READ" display board above the Librarian’s office to inspire campus-wide reading.',
+    position: 'object-[50%_25%]'
+  },
+  {
+    src: '/images/rusa-pmusha/pmusha-image13.jpg',
+    title: 'PM-USHA Upgraded Study Cubicles & Book Section',
+    caption:
+      'Modernized air-conditioned reading hall with partitioned desks and ergonomic chairs installed under PM-USHA 2025–26.',
+    position: 'object-center'
   },
   {
     src: '/images/rusa-pmusha/pmusha-image14.jpg',
     title: 'Quiet Self-Study & Laptop Workstations',
     caption:
-      'Faculty and students utilizing individual study carrels and digital reading spaces inside the upgraded library wing.'
+      'Faculty and students utilizing individual study carrels and digital reading spaces inside the upgraded library wing.',
+    position: 'object-center'
   },
   {
     src: '/images/rusa-pmusha/pmusha-image15.jpg',
     title: 'Glass-Partitioned Reading Room Enclosure',
     caption:
-      'Dedicated acoustic glass-enclosed reading zone providing a focused, distraction-free environment for exam preparation.'
+      'Dedicated acoustic glass-enclosed reading zone providing a focused, distraction-free environment for exam preparation.',
+    position: 'object-center'
   }
 ];
 
@@ -143,8 +223,8 @@ export default function LibraryInfrastructurePage() {
       <section className="relative bg-[#0C1D3F] text-white pt-10 sm:pt-14 pb-16 sm:pb-20 overflow-hidden border-b-4 border-[#CAD182]">
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/rusa-pmusha/pmusha-image13.jpg"
-            alt="Central Library — Government College Dera Bassi"
+            src="/images/library/library-reading-hall-session.jpeg"
+            alt="Amrita Pritam Memorial Library — Government College Dera Bassi"
             className="w-full h-full object-cover object-center scale-105 filter brightness-30 contrast-125"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-[#0C1D3F]/95 via-[#0C1D3F]/90 to-[#0C1D3F]/80 backdrop-blur-[1px]" />
@@ -225,17 +305,17 @@ export default function LibraryInfrastructurePage() {
 
             <div className="lg:col-span-5">
               <div
-                onClick={() => setLightboxIdx(0)}
+                onClick={() => setLightboxIdx(1)}
                 className="bg-white rounded-3xl p-3 border-2 border-[#CAD182]/60 shadow-2xl cursor-pointer group overflow-hidden"
               >
                 <div className="aspect-[4/3] rounded-2xl overflow-hidden bg-slate-100 relative">
                   <img
-                    src="/images/rusa-pmusha/pmusha-image13.jpg"
-                    alt="Upgraded Central Library Reading Cubicles"
+                    src="/images/library/library-amrita-pritam-team.jpeg"
+                    alt="Amrita Pritam Memorial Library — Government College Dera Bassi"
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute top-3 left-3 bg-[#0C1D3F]/90 text-[#CAD182] text-[10px] font-black uppercase tracking-wider px-3 py-1 rounded-full">
-                    PM-USHA 2025–26 Upgraded
+                    Amrita Pritam Memorial Library
                   </div>
                   <div className="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
                     <span className="bg-white text-[#0C1D3F] text-xs font-bold px-3.5 py-2 rounded-full flex items-center gap-1.5 shadow-lg">
@@ -244,8 +324,8 @@ export default function LibraryInfrastructurePage() {
                   </div>
                 </div>
                 <div className="px-3 pt-3 pb-1 flex items-center justify-between text-xs text-[#0C1D3F] font-bold">
-                  <span>Central Library Reading Hall &amp; Cubicles</span>
-                  <span className="text-[#5C6225]">Campus Wing</span>
+                  <span>Central Library &amp; Reading Hall</span>
+                  <span className="text-[#5C6225]">19,000+ Books</span>
                 </div>
               </div>
             </div>
@@ -333,10 +413,10 @@ export default function LibraryInfrastructurePage() {
           <div>
             <div className="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-[#5C6225] bg-[#F7F8F0] px-3.5 py-1.5 rounded-full border border-[#D6DC9F] mb-3">
               <Camera size={14} />
-              <span>Visual Tour</span>
+              <span>Visual Tour • {libraryGallery.length} Photos</span>
             </div>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-[#0C1D3F] tracking-tight">
-              Inside Our Upgraded Central Library
+              Inside Amrita Pritam Memorial Library
             </h2>
           </div>
 
@@ -352,7 +432,7 @@ export default function LibraryInfrastructurePage() {
                     src={photo.src}
                     alt={photo.title}
                     loading="lazy"
-                    className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                    className={`w-full h-full object-cover ${photo.position || 'object-center'} group-hover:scale-105 transition-transform duration-500`}
                   />
                   <div className="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
                     <span className="bg-white text-[#0C1D3F] text-xs font-bold px-3.5 py-2 rounded-full flex items-center gap-1.5 shadow-lg">

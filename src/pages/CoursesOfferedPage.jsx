@@ -65,7 +65,7 @@ const coursesData = [
     category: 'Undergraduate',
     isSelfFinancing: false,
     duration: '3 / 4 Years (NEP 2020 Framework)',
-    description: 'Life Sciences / Physical Sciences / Computer Sciences',
+    description: 'Physical Sciences / Computer Sciences',
     overview: 'Comprehensive science curricula offering practical laboratory training in Physics, Chemistry, Mathematics, and Computer Sciences with emphasis on experimental methodology and scientific inquiry.',
     eligibility: '10+2 with Science stream (Physics, Chemistry, Mathematics/Biology) from a recognized Board.',
     degreeType: 'Regular Programme',

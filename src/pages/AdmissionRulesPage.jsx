@@ -183,7 +183,7 @@ export default function AdmissionRulesPage() {
       title: 'Group B — Social & Visual Arts',
       subjects: [
         { name: 'Fine Arts', isPractical: true },
-        { name: 'Sociology', isPractical: true, note: 'Treated as practical subject in GCD curriculum' },
+        { name: 'Sociology', isPractical: true, note: 'Treated as practical subject in GCDB curriculum' },
         { name: 'Economics', isPractical: false }
       ]
     },
@@ -204,7 +204,7 @@ export default function AdmissionRulesPage() {
       ]
     },
     E: {
-      title: 'Group E — Administrative & Applied Life Sciences',
+      title: 'Group E — Administrative & Applied Sciences',
       subjects: [
         { name: 'Public Administration', isPractical: false },
         { name: 'Home Science', isPractical: true, note: 'Eligible for female students only' },
@@ -252,7 +252,7 @@ export default function AdmissionRulesPage() {
       officialText: "The students of 1st year are required to apply online on Punjab Government Centralized Admission Portal 'www.admission.punjab.gov.in' and the students of 2nd, 3rd year are required to apply online on 'www.online.gcderabassi.ac.in'. Incomplete and late forms will not be accepted.",
       keyTakeaways: [
         '1st Year (Fresh Undergraduate Students): Must apply exclusively through the centralized DHE Punjab Portal at admission.punjab.gov.in.',
-        '2nd & 3rd Year (Promoted Collegiate Students): Must register and submit annual continuation forms on GCD College Portal at online.gcderabassi.ac.in.',
+        '2nd & 3rd Year (Promoted Collegiate Students): Must register and submit annual continuation forms on GCDB College Portal at online.gcderabassi.ac.in.',
         'Zero tolerance for delayed submissions or incomplete documentation.'
       ]
     },
@@ -739,7 +739,7 @@ export default function AdmissionRulesPage() {
                     <span className="text-[11px] font-bold text-[#b1ba61] uppercase tracking-wider">Stage 01</span>
                     <h4 className="text-base sm:text-lg font-bold text-[#0C1D3F] mt-0.5">Online Registration on Designated Portal</h4>
                     <p className="text-xs text-slate-600 mt-1 leading-relaxed">
-                      1st Year students submit candidate registration on Punjab DHE portal (admission.punjab.gov.in). Ongoing 2nd and 3rd year students register on GCD college portal (online.gcderabassi.ac.in). Ensure personal, academic and category entries are 100% accurate.
+                      1st Year students submit candidate registration on Punjab DHE portal (admission.punjab.gov.in). Ongoing 2nd and 3rd year students register on GCDB college portal (online.gcderabassi.ac.in). Ensure personal, academic and category entries are 100% accurate.
                     </p>
                   </div>
                   <div className="relative z-10 w-12 h-12 rounded-full bg-[#0C1D3F] border-4 border-white shadow-md text-white font-bold flex items-center justify-center shrink-0 order-1 md:order-2">
@@ -1470,7 +1470,7 @@ export default function AdmissionRulesPage() {
                 <span>Session 2026–27 Open</span>
               </div>
               <h2 className="text-2xl sm:text-4xl font-extrabold tracking-tight">
-                Begin Your Admission Process at GCD
+                Begin Your Admission Process at GCDB
               </h2>
               <p className="text-slate-300 text-sm sm:text-base mt-3 leading-relaxed">
                 Choose the appropriate portal based on your academic level and proceed with your application. For inquiries, reach out to the college admission desk.

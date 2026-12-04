@@ -16,12 +16,20 @@ import { Link } from 'react-router-dom';
 // Official Academic Calendars sourced directly from: https://gcderabassi.ac.in/calender.php
 const officialCalendars = [
   {
+    id: 0,
+    title: 'Academic Calendar 2026-27',
+    session: 'Session 2026–2027',
+    file: '/images/prospectus/Acedmic/Academic-Calendar-2026-27.pdf',
+    size: '1.85 MB',
+    isLatest: true
+  },
+  {
     id: 1,
     title: 'Academic Calendar 2025-26',
     session: 'Session 2025–2026',
     file: '/images/prospectus/Acedmic/Academic-Calender-2025-26.pdf',
     size: '23 KB',
-    isLatest: true
+    isLatest: false
   },
   {
     id: 2,
@@ -193,7 +201,7 @@ const AcademicCalendarPage = () => {
                   Annual Academic Calendars
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-500 mt-1">
-                  Official repository from Government College, Dera Bassi (2017–18 through 2025–26)
+                  Official repository from Government College, Dera Bassi (2017–18 through 2026–27)
                 </p>
               </div>
               <span className="text-xs font-bold text-[#b1ba61] bg-rose-50 px-3 py-1.5 rounded-full border border-rose-100 shadow-2xs">

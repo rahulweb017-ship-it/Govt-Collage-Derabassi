@@ -344,7 +344,7 @@ export default function AlumniPage() {
               <div className="flex flex-wrap items-center gap-2.5">
                 <span className="inline-flex items-center gap-1.5 bg-[#CAD182] text-[#0C1D3F] px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-wider">
                   <GraduationCap size={14} />
-                  <span>Est. 1975 • Pride of GCD</span>
+                  <span>Est. 1975 • Pride of GCDB</span>
                 </span>
                 <span className="inline-flex items-center gap-1.5 bg-white/10 backdrop-blur-md text-white px-3.5 py-1 rounded-full text-xs font-semibold border border-white/20">
                   <Sparkles size={13} className="text-[#CAD182]" />
@@ -605,7 +605,7 @@ export default function AlumniPage() {
 
                   {/* Card Footer */}
                   <div className="px-4 py-2.5 bg-[#FAF9F5] border-t border-slate-100 flex items-center justify-between text-[11px] font-bold text-[#5C6225]">
-                    <span>GCD Alumni Pride</span>
+                    <span>GCDB Alumni Pride</span>
                     <span className="group-hover:translate-x-0.5 transition-transform">View Profile →</span>
                   </div>
                 </div>

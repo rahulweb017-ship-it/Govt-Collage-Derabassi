@@ -9,7 +9,7 @@ const academicDirectoryCol1 = [
   },
   {
     title: 'B.Sc. / B.Sc. (Honours)',
-    subtitle: 'Life Sciences / Physical Sciences / Computer Sciences',
+    subtitle: 'Physical Sciences / Computer Sciences',
     href: 'https://online.gcderabassi.ac.in/'
   },
   {

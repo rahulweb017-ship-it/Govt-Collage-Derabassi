@@ -55,7 +55,7 @@ function ensureDirectories() {
   if (!fs.existsSync(DB_DIR)) {
     fs.mkdirSync(DB_DIR, { recursive: true });
   }
-  ['slides', 'gallery', 'prospectus', 'notices'].forEach((sub) => {
+  ['slides', 'gallery', 'prospectus', 'notices', 'student-notices'].forEach((sub) => {
     const dir = path.join(UPLOAD_ROOT, sub);
     if (!fs.existsSync(dir)) {
       fs.mkdirSync(dir, { recursive: true });
@@ -90,6 +90,9 @@ function loadDb() {
         role: 'Super Administrator',
         passwordHash: hashPassword('Admin@GCD1975')
       };
+    }
+    if (!Array.isArray(parsed.studentNotices)) {
+      parsed.studentNotices = initialCmsData.studentNotices || [];
     }
     return parsed;
   } catch (err) {
@@ -158,11 +161,14 @@ function formatFileSize(bytes) {
 
 function validateFileBuffer(buffer, mimeType, fileName) {
   const ext = path.extname(fileName || '').toLowerCase();
-  const allowedImageExts = ['.jpg', '.jpeg', '.png', '.webp', '.jfif'];
+  const allowedImageExts = ['.jpg', '.jpeg', '.png', '.webp', '.jfif', '.gif'];
   const allowedPdfExts = ['.pdf'];
+  const allowedWordExts = ['.doc', '.docx'];
+  const allowedSpreadsheetExts = ['.xls', '.xlsx', '.csv'];
+  const allowedPresentationExts = ['.ppt', '.pptx'];
+  const allowedTextExts = ['.txt', '.rtf'];
 
   if (mimeType === 'application/pdf' || allowedPdfExts.includes(ext)) {
-    // Check %PDF magic header
     const header = buffer.slice(0, 4).toString('ascii');
     if (header !== '%PDF') {
       throw new Error('Invalid PDF file signature.');
@@ -177,20 +183,67 @@ function validateFileBuffer(buffer, mimeType, fileName) {
     if (buffer.length > 20 * 1024 * 1024) {
       throw new Error('Image exceeds 20 MB limit.');
     }
-    // Check PNG, JPEG, or RIFF/WEBP signature
     const b0 = buffer[0];
     const b1 = buffer[1];
     const b2 = buffer[2];
     const isPng = b0 === 0x89 && b1 === 0x50 && b2 === 0x4e;
     const isJpg = b0 === 0xff && b1 === 0xd8 && b2 === 0xff;
     const isWebp = buffer.slice(0, 4).toString('ascii') === 'RIFF';
-    if (!isPng && !isJpg && !isWebp) {
+    const isGif = buffer.slice(0, 3).toString('ascii') === 'GIF';
+    if (!isPng && !isJpg && !isWebp && !isGif) {
       throw new Error('Unsupported or corrupted image file format.');
     }
     return 'image';
   }
 
-  throw new Error('Unsupported file type. Only JPG, PNG, WEBP images and PDF documents are allowed.');
+  const isOfficeZip = buffer[0] === 0x50 && buffer[1] === 0x4b; // PK.. (.docx, .xlsx, .pptx)
+  const isOfficeOle =
+    buffer[0] === 0xd0 && buffer[1] === 0xcf && buffer[2] === 0x11 && buffer[3] === 0xe0; // OLE (.doc, .xls, .ppt)
+
+  if (allowedWordExts.includes(ext) || mimeType.includes('word') || mimeType.includes('msword')) {
+    if (buffer.length > 50 * 1024 * 1024) {
+      throw new Error('Word document exceeds 50 MB limit.');
+    }
+    if (ext === '.docx' && !isOfficeZip) {
+      throw new Error('Invalid DOCX file signature.');
+    }
+    if (ext === '.doc' && !isOfficeOle && !isOfficeZip && buffer.slice(0, 5).toString('ascii') !== '{\\rtf') {
+      throw new Error('Invalid DOC file signature.');
+    }
+    return 'word';
+  }
+
+  if (allowedSpreadsheetExts.includes(ext) || mimeType.includes('excel') || mimeType.includes('spreadsheet')) {
+    if (buffer.length > 50 * 1024 * 1024) {
+      throw new Error('Spreadsheet file exceeds 50 MB limit.');
+    }
+    if (ext === '.xlsx' && !isOfficeZip) {
+      throw new Error('Invalid XLSX file signature.');
+    }
+    if (ext === '.xls' && !isOfficeOle && !isOfficeZip) {
+      throw new Error('Invalid XLS file signature.');
+    }
+    return 'excel';
+  }
+
+  if (allowedPresentationExts.includes(ext) || mimeType.includes('powerpoint') || mimeType.includes('presentation')) {
+    if (buffer.length > 50 * 1024 * 1024) {
+      throw new Error('Presentation file exceeds 50 MB limit.');
+    }
+    if (ext === '.pptx' && !isOfficeZip) {
+      throw new Error('Invalid PPTX file signature.');
+    }
+    return 'ppt';
+  }
+
+  if (allowedTextExts.includes(ext) || mimeType === 'text/plain' || mimeType === 'application/rtf') {
+    if (buffer.length > 20 * 1024 * 1024) {
+      throw new Error('Document exceeds 20 MB limit.');
+    }
+    return 'document';
+  }
+
+  throw new Error('Unsupported file type. Allowed: JPG, PNG, WEBP, PDF, DOC, DOCX, XLS, XLSX, PPT, PPTX, TXT.');
 }
 
 export function cmsApiPlugin() {
@@ -240,12 +293,27 @@ export function cmsApiPlugin() {
                 return new Date(b.date || 0) - new Date(a.date || 0);
               });
 
+            const activeStudentNotices = [...(db.studentNotices || [])]
+              .filter((n) => {
+                if (n.status !== 'published') return false;
+                if (n.expiryDate && n.expiryDate.trim() !== '' && n.expiryDate < todayStr) {
+                  return false;
+                }
+                return true;
+              })
+              .sort((a, b) => {
+                if (a.isPinned && !b.isPinned) return -1;
+                if (!a.isPinned && b.isPinned) return 1;
+                return new Date(b.date || 0) - new Date(a.date || 0);
+              });
+
             const gallery = [...(db.gallery || [])].sort((a, b) => (a.order || 0) - (b.order || 0));
 
             return sendJson(res, 200, {
               slides: activeSlides,
               prospectuses,
               notices: activeNotices,
+              studentNotices: activeStudentNotices,
               gallery
             });
           }
@@ -335,6 +403,11 @@ export function cmsApiPlugin() {
               slides: [...(db.slides || [])].sort((a, b) => (a.order || 0) - (b.order || 0)),
               prospectuses: [...(db.prospectuses || [])].sort((a, b) => (a.order || 0) - (b.order || 0)),
               notices: [...(db.notices || [])].sort((a, b) => new Date(b.date || 0) - new Date(a.date || 0)),
+              studentNotices: [...(db.studentNotices || [])].sort((a, b) => {
+                if (a.isPinned && !b.isPinned) return -1;
+                if (!a.isPinned && b.isPinned) return 1;
+                return new Date(b.date || 0) - new Date(a.date || 0);
+              }),
               gallery: [...(db.gallery || [])].sort((a, b) => (a.order || 0) - (b.order || 0)),
               activityLog: db.activityLog || []
             });
@@ -351,7 +424,7 @@ export function cmsApiPlugin() {
               return sendJson(res, 400, { error: 'Missing file data or fileName.' });
             }
 
-            const allowedFolders = ['slides', 'gallery', 'prospectus', 'notices'];
+            const allowedFolders = ['slides', 'gallery', 'prospectus', 'notices', 'student-notices'];
             const safeFolder = allowedFolders.includes(folder) ? folder : 'slides';
 
             const base64Clean = base64Data.includes(';base64,')
@@ -359,7 +432,7 @@ export function cmsApiPlugin() {
               : base64Data;
             const buffer = Buffer.from(base64Clean, 'base64');
 
-            validateFileBuffer(buffer, mimeType || '', fileName);
+            const detectedFileType = validateFileBuffer(buffer, mimeType || '', fileName);
 
             const ext = path.extname(fileName).toLowerCase() || (mimeType === 'application/pdf' ? '.pdf' : '.jpg');
             const baseName = path
@@ -385,6 +458,9 @@ export function cmsApiPlugin() {
             return sendJson(res, 200, {
               url: publicUrl,
               fileName: finalFileName,
+              originalName: fileName,
+              fileType: detectedFileType,
+              ext: ext.replace('.', ''),
               sizeBytes: buffer.length,
               sizeFormatted
             });
@@ -717,6 +793,78 @@ export function cmsApiPlugin() {
               addActivity(db, `Updated notice "${updated.title}"`, 'Notices & News', authUser.name);
               saveDb(db);
               return sendJson(res, 200, { notice: updated, notices: db.notices });
+            }
+          }
+
+          // =================================================================
+          // 9. MODULE 5: STUDENT NOTICES MANAGEMENT (HOMEPAGE RED BADGE BOARD)
+          // =================================================================
+          if (pathname === '/api/admin/student-notices' && method === 'POST') {
+            const body = await readJsonBody(req);
+            if (!body.headline || !body.headline.trim()) {
+              return sendJson(res, 400, { error: 'Student notice headline is required.' });
+            }
+            const studentNotices = db.studentNotices || [];
+            const newStudentNotice = {
+              id: `st-notice-${Date.now()}`,
+              headline: body.headline.trim(),
+              supportingText: (body.supportingText || '').trim(),
+              badgeText: (body.badgeText || 'NEW').trim().toUpperCase(),
+              date: body.date || new Date().toISOString().slice(0, 10),
+              expiryDate: body.expiryDate || '',
+              status: body.status || 'published',
+              isPinned: Boolean(body.isPinned),
+              documentUrl: body.documentUrl || '',
+              documentName: body.documentName || '',
+              documentType: body.documentType || '',
+              documentSize: body.documentSize || '',
+              link: (body.link || '').trim(),
+              updatedAt: new Date().toISOString()
+            };
+            studentNotices.unshift(newStudentNotice);
+            db.studentNotices = studentNotices;
+
+            addActivity(db, `Published student notice "${newStudentNotice.headline}"`, 'Student Notices', authUser.name);
+            saveDb(db);
+            return sendJson(res, 201, { studentNotice: newStudentNotice, studentNotices: db.studentNotices });
+          }
+
+          if (pathname.startsWith('/api/admin/student-notices/') && (method === 'PUT' || method === 'DELETE')) {
+            const noticeId = decodeURIComponent(pathname.replace('/api/admin/student-notices/', ''));
+            const idx = (db.studentNotices || []).findIndex((n) => n.id === noticeId);
+            if (idx === -1) {
+              return sendJson(res, 404, { error: 'Student notice not found.' });
+            }
+
+            if (method === 'DELETE') {
+              const removed = db.studentNotices[idx];
+              db.studentNotices.splice(idx, 1);
+              addActivity(db, `Deleted student notice "${removed.headline}"`, 'Student Notices', authUser.name);
+              saveDb(db);
+              return sendJson(res, 200, { studentNotices: db.studentNotices });
+            }
+
+            if (method === 'PUT') {
+              const body = await readJsonBody(req);
+              const updated = {
+                ...db.studentNotices[idx],
+                ...body,
+                id: noticeId,
+                headline: body.headline !== undefined ? body.headline.trim() : db.studentNotices[idx].headline,
+                supportingText:
+                  body.supportingText !== undefined
+                    ? body.supportingText.trim()
+                    : db.studentNotices[idx].supportingText,
+                badgeText:
+                  body.badgeText !== undefined
+                    ? body.badgeText.trim().toUpperCase() || 'NEW'
+                    : db.studentNotices[idx].badgeText,
+                updatedAt: new Date().toISOString()
+              };
+              db.studentNotices[idx] = updated;
+              addActivity(db, `Updated student notice "${updated.headline}"`, 'Student Notices', authUser.name);
+              saveDb(db);
+              return sendJson(res, 200, { studentNotice: updated, studentNotices: db.studentNotices });
             }
           }
 

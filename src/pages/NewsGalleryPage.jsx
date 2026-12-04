@@ -56,7 +56,7 @@ export default function NewsGalleryPage() {
     {
       id: 5,
       src: '/images/old_site/news_20_5_.jpeg',
-      title: 'Zonal Youth Festival: GCD Dramatic & Folk Dance Trophies',
+      title: 'Zonal Youth Festival: GCDB Dramatic & Folk Dance Trophies',
       paper: 'Jagbani',
       date: 'Cultural Highlights',
       summary: 'College teams win accolades in Punjabi folk singing, theatre skits, and traditional heritage items.'
@@ -120,7 +120,7 @@ export default function NewsGalleryPage() {
     {
       id: 13,
       src: '/images/old_site/News1.jpeg',
-      title: 'GCD Celebrates Golden Jubilee Milestone & 50 Years of Legacy',
+      title: 'GCDB Celebrates Golden Jubilee Milestone & 50 Years of Legacy',
       paper: 'Regional Press',
       date: 'Special Edition',
       summary: 'Alumni and dignitaries gather to honour the enduring public education service of the college since 1975.'

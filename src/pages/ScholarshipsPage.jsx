@@ -230,7 +230,7 @@ const ScholarshipsPage = () => {
       authority: 'Reliance Foundation (Nationwide Merit-cum-Means Grant)',
       incomeLimit: '< ₹15,00,000 per annum',
       eligibility: [
-        '1st Year student of ANY stream (B.A., B.Com, B.Sc., BCA) enrolled in a regular, full-time undergraduate programme at GCD.',
+        '1st Year student of ANY stream (B.A., B.Com, B.Sc., BCA) enrolled in a regular, full-time undergraduate programme at GCDB.',
         'Secured minimum 60% aggregate marks in Class 10+2.',
         'Annual household income less than ₹15 Lakhs (preference given to income < ₹2.5 Lakhs).'
       ],

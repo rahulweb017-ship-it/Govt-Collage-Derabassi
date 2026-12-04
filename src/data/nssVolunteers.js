@@ -6,13 +6,9 @@ export const nssVolunteersData = [
     "name": "Nandni",
     "fatherName": "Jaswinder Singh",
     "gender": "Female",
-    "dob": "2008-03-02",
     "classYear": "1st year",
     "rollNo": "250473",
     "stream": "B.A.",
-    "email": "nandini070824@gmail.com",
-    "phone": "7888542077",
-    "aadhar": "XXXX-XXXX-0622",
     "category": "BC"
   },
   {
@@ -20,13 +16,9 @@ export const nssVolunteersData = [
     "name": "Rajveer Kaur",
     "fatherName": "Pawan Kumar",
     "gender": "Female",
-    "dob": "2007-09-30",
     "classYear": "1st year",
     "rollNo": "-",
     "stream": "B.Com (Hons)",
-    "email": "amandeep26971@gmail.com",
-    "phone": "8054695598",
-    "aadhar": "XXXX-XXXX-3802",
     "category": "BC"
   },
   {
@@ -34,13 +26,9 @@ export const nssVolunteersData = [
     "name": "Deepak",
     "fatherName": "Jitender Parshad",
     "gender": "Male",
-    "dob": "2007-11-15",
     "classYear": "1st year",
     "rollNo": "250101",
     "stream": "B.A.",
-    "email": "prashadlkd@gmail.com",
-    "phone": "8837649683",
-    "aadhar": "XXXX-XXXX-2755",
     "category": "General"
   },
   {
@@ -48,13 +36,9 @@ export const nssVolunteersData = [
     "name": "Pardeep Singh",
     "fatherName": "Balwinder Singh",
     "gender": "Male",
-    "dob": "2006-09-13",
     "classYear": "1st year",
     "rollNo": "252622",
     "stream": "BCA",
-    "email": "pardeepkoldhar@gmil.com",
-    "phone": "8427005159",
-    "aadhar": "XXXX-XXXX-5362",
     "category": "SC"
   },
   {
@@ -62,13 +46,9 @@ export const nssVolunteersData = [
     "name": "Kamini Devi",
     "fatherName": "Vijay Kumar",
     "gender": "Female",
-    "dob": "2008-03-21",
     "classYear": "1st year",
     "rollNo": "-",
     "stream": "BBA",
-    "email": "kumrikashish7@gmail.com",
-    "phone": "7719745056",
-    "aadhar": "XXXX-XXXX-8091",
     "category": "General"
   },
   {
@@ -76,13 +56,9 @@ export const nssVolunteersData = [
     "name": "Simranjeet Singh",
     "fatherName": "Hardev Singh",
     "gender": "Male",
-    "dob": "2008-05-28",
     "classYear": "1st year",
     "rollNo": "252014",
     "stream": "B.Com (Hons)",
-    "email": "ss1401390@gmail.com",
-    "phone": "6283139933",
-    "aadhar": "XXXX-XXXX-1721",
     "category": "OBC"
   },
   {
@@ -90,13 +66,9 @@ export const nssVolunteersData = [
     "name": "Anu Verma",
     "fatherName": "Baldev Raj",
     "gender": "Female",
-    "dob": "2008-03-05",
     "classYear": "1st year",
     "rollNo": "250410",
     "stream": "B.A.",
-    "email": "anuvermaanu1@gmail.com",
-    "phone": "9872764571",
-    "aadhar": "XXXX-XXXX-8842",
     "category": "OBC"
   },
   {
@@ -104,13 +76,9 @@ export const nssVolunteersData = [
     "name": "Simran Rani",
     "fatherName": "Balwinder Singh",
     "gender": "Female",
-    "dob": "2008-01-23",
     "classYear": "1st year",
     "rollNo": "250484",
     "stream": "B.A.",
-    "email": "gcderabassi@gmail.com",
-    "phone": "8283858596",
-    "aadhar": "XXXX-XXXX-2231",
     "category": "SC"
   },
   {
@@ -118,13 +86,9 @@ export const nssVolunteersData = [
     "name": "Hardik",
     "fatherName": "Sandeep Kumar",
     "gender": "Male",
-    "dob": "2008-01-22",
     "classYear": "1st year",
     "rollNo": "-",
     "stream": "B.Com (Hons)",
-    "email": "harshrana2208@gmail.com",
-    "phone": "7973087771",
-    "aadhar": "XXXX-XXXX-3711",
     "category": "General"
   },
   {
@@ -132,13 +96,9 @@ export const nssVolunteersData = [
     "name": "Sonam Shukla",
     "fatherName": "Bavan Shukla",
     "gender": "Female",
-    "dob": "2003-02-08",
     "classYear": "1st year",
     "rollNo": "250460",
     "stream": "B.A.",
-    "email": "Sonams3714@gmail.com",
-    "phone": "8196943714",
-    "aadhar": "XXXX-XXXX-9605",
     "category": "General"
   },
   {
@@ -146,13 +106,9 @@ export const nssVolunteersData = [
     "name": "Sehaj Kaur",
     "fatherName": "Raghvir Singh",
     "gender": "Female",
-    "dob": "2008-08-08",
     "classYear": "1st year",
     "rollNo": "250414",
     "stream": "B.A.",
-    "email": "kaursehaj08843@gmail.com",
-    "phone": "7973671057",
-    "aadhar": "XXXX-XXXX-5433",
     "category": "SC"
   },
   {
@@ -160,13 +116,9 @@ export const nssVolunteersData = [
     "name": "Parbhash",
     "fatherName": "Sant Sewak",
     "gender": "Female",
-    "dob": "2007-11-12",
     "classYear": "1st year",
     "rollNo": "250417",
     "stream": "B.A.",
-    "email": "parbhash2005@gmail.com",
-    "phone": "7837918431",
-    "aadhar": "XXXX-XXXX-6096",
     "category": "General"
   },
   {
@@ -174,13 +126,9 @@ export const nssVolunteersData = [
     "name": "Ajay Rajput",
     "fatherName": "Pawan Kumar Verma",
     "gender": "Male",
-    "dob": "2008-06-17",
     "classYear": "1st year",
     "rollNo": "-",
     "stream": "B.Com",
-    "email": "ajaykumar001149@gmail.com",
-    "phone": "9815911679",
-    "aadhar": "XXXX-XXXX-8937",
     "category": "General"
   },
   {
@@ -188,13 +136,9 @@ export const nssVolunteersData = [
     "name": "Rinki Kumari",
     "fatherName": "Jyotish Kumar",
     "gender": "Female",
-    "dob": "2005-10-21",
     "classYear": "1st year",
     "rollNo": "250491",
     "stream": "B.A.",
-    "email": "jyotishkumar70758@gmail.com",
-    "phone": "6283141080",
-    "aadhar": "XXXX-XXXX-4314",
     "category": "SC"
   },
   {
@@ -202,13 +146,9 @@ export const nssVolunteersData = [
     "name": "Harsh",
     "fatherName": "Dharminder",
     "gender": "Male",
-    "dob": "2008-02-29",
     "classYear": "1st year",
     "rollNo": "250004",
     "stream": "B.A.",
-    "email": "harsh133700@gmail.com",
-    "phone": "7901702240",
-    "aadhar": "XXXX-XXXX-3578",
     "category": "SC"
   },
   {
@@ -216,13 +156,9 @@ export const nssVolunteersData = [
     "name": "Suman Kumari",
     "fatherName": "Naresh Kumar",
     "gender": "Female",
-    "dob": "2008-03-13",
     "classYear": "1st year",
     "rollNo": "-",
     "stream": "B.COM.",
-    "email": "komal156615@gmail.com",
-    "phone": "7696509160",
-    "aadhar": "XXXX-XXXX-7701",
     "category": "OBC"
   },
   {
@@ -230,13 +166,9 @@ export const nssVolunteersData = [
     "name": "Preeti Rani",
     "fatherName": "Jasmer Singh",
     "gender": "Female",
-    "dob": "2007-02-09",
     "classYear": "1st year",
     "rollNo": "-",
     "stream": "B.Com",
-    "email": "preetirana0904@gmail.com",
-    "phone": "7814306467",
-    "aadhar": "XXXX-XXXX-6911",
     "category": "General"
   },
   {
@@ -244,13 +176,9 @@ export const nssVolunteersData = [
     "name": "Ankita",
     "fatherName": "Dinesh Kumar Mandal",
     "gender": "Female",
-    "dob": "2007-07-08",
     "classYear": "1st year",
     "rollNo": "-",
     "stream": "B.Com",
-    "email": "arohirani36@gmail.com",
-    "phone": "8968394489",
-    "aadhar": "XXXX-XXXX-3866",
     "category": "General"
   },
   {
@@ -258,13 +186,9 @@ export const nssVolunteersData = [
     "name": "Akshita",
     "fatherName": "Ishwar Singh",
     "gender": "Female",
-    "dob": "2006-12-01",
     "classYear": "1st year",
     "rollNo": "250504",
     "stream": "B.A.",
-    "email": "anandi63284407@gmail.com",
-    "phone": "7696468821",
-    "aadhar": "XXXX-XXXX-9642",
     "category": "General"
   },
   {
@@ -272,13 +196,9 @@ export const nssVolunteersData = [
     "name": "Prerna",
     "fatherName": "Avtar Singh",
     "gender": "Female",
-    "dob": "2007-02-07",
     "classYear": "1st year",
     "rollNo": "250446",
     "stream": "B.A.",
-    "email": "prerna98045@gmail.com",
-    "phone": "6284633190",
-    "aadhar": "XXXX-XXXX-6796",
     "category": "OBC"
   },
   {
@@ -286,13 +206,9 @@ export const nssVolunteersData = [
     "name": "Varinder Singh",
     "fatherName": "Raj Kumar",
     "gender": "Male",
-    "dob": "2006-11-29",
     "classYear": "1st year",
     "rollNo": "-",
     "stream": "B.Com",
-    "email": "vdmshorts@gmail.com",
-    "phone": "9041421831",
-    "aadhar": "XXXX-XXXX-2789",
     "category": "General"
   },
   {
@@ -300,13 +216,9 @@ export const nssVolunteersData = [
     "name": "Amanjot Kaur",
     "fatherName": "Chand Singh",
     "gender": "Female",
-    "dob": "2007-01-18",
     "classYear": "2nd year",
     "rollNo": "-",
     "stream": "B.A.",
-    "email": "chandsingh30274@gmail.com",
-    "phone": "8437375421",
-    "aadhar": "XXXX-XXXX-5369",
     "category": "General"
   },
   {
@@ -314,13 +226,9 @@ export const nssVolunteersData = [
     "name": "Jasneet Kaur",
     "fatherName": "Chand Singh",
     "gender": "Female",
-    "dob": "2008-06-18",
     "classYear": "1st year",
     "rollNo": "250412",
     "stream": "B.A.",
-    "email": "chandsingh30274@gmail.com",
-    "phone": "8437375421",
-    "aadhar": "XXXX-XXXX-2199",
     "category": "General"
   },
   {
@@ -328,13 +236,9 @@ export const nssVolunteersData = [
     "name": "Nisha Rani",
     "fatherName": "Kuldeep Singh",
     "gender": "Female",
-    "dob": "2007-03-21",
     "classYear": "1st year",
     "rollNo": "-",
     "stream": "B.Com",
-    "email": "nishuchaudharyn21@gmail.com",
-    "phone": "8195095974",
-    "aadhar": "XXXX-XXXX-6489",
     "category": "OBC"
   },
   {
@@ -342,13 +246,9 @@ export const nssVolunteersData = [
     "name": "Punit",
     "fatherName": "Jang Bahadur",
     "gender": "Male",
-    "dob": "2007-12-04",
     "classYear": "1st year",
     "rollNo": "-",
     "stream": "B.Com",
-    "email": "jungbahadur848@gmail.com",
-    "phone": "7837557852",
-    "aadhar": "XXXX-XXXX-7998",
     "category": "OBC"
   },
   {
@@ -356,13 +256,9 @@ export const nssVolunteersData = [
     "name": "Priyanshu Kumar",
     "fatherName": "Neetu",
     "gender": "Male",
-    "dob": "2007-10-09",
     "classYear": "1st year",
     "rollNo": "-",
     "stream": "B.Com",
-    "email": "prajapatipankaj43617@gmail.com",
-    "phone": "8699535499",
-    "aadhar": "XXXX-XXXX-4307",
     "category": "SC"
   },
   {
@@ -370,13 +266,9 @@ export const nssVolunteersData = [
     "name": "Manpreet Kaur",
     "fatherName": "Amar Singh",
     "gender": "Female",
-    "dob": "2007-05-21",
     "classYear": "2nd year",
     "rollNo": "-",
     "stream": "B.A.",
-    "email": "preetkaur55327@gmail.com",
-    "phone": "8872821413",
-    "aadhar": "XXXX-XXXX-6664",
     "category": "BC"
   },
   {
@@ -384,13 +276,9 @@ export const nssVolunteersData = [
     "name": "Dilshan",
     "fatherName": "Avtar Khan",
     "gender": "Male",
-    "dob": "2007-12-05",
     "classYear": "1st year",
     "rollNo": "-",
     "stream": "B.Com",
-    "email": "dilshan786k@gmail.com",
-    "phone": "8437506473",
-    "aadhar": "XXXX-XXXX-9639",
     "category": "BC"
   },
   {
@@ -398,13 +286,9 @@ export const nssVolunteersData = [
     "name": "Gurjeet Kaur",
     "fatherName": "Gurmeet Singh",
     "gender": "Female",
-    "dob": "2005-09-27",
     "classYear": "1st year",
     "rollNo": "250497",
     "stream": "B.A.",
-    "email": "mamtaparash01071985@gmail.com",
-    "phone": "9815213847",
-    "aadhar": "XXXX-XXXX-0660",
     "category": "BC"
   },
   {
@@ -412,13 +296,9 @@ export const nssVolunteersData = [
     "name": "Simran",
     "fatherName": "Jasbir Singh",
     "gender": "Female",
-    "dob": "2007-12-24",
     "classYear": "1st year",
     "rollNo": "250436",
     "stream": "B.A.",
-    "email": "jasbirsingh12482@gmail.com",
-    "phone": "9872398148",
-    "aadhar": "XXXX-XXXX-8335",
     "category": "SC"
   },
   {
@@ -426,13 +306,9 @@ export const nssVolunteersData = [
     "name": "Inderjeet Singh",
     "fatherName": "Kuldeep Singh",
     "gender": "Male",
-    "dob": "2007-08-02",
     "classYear": "1st year",
     "rollNo": "-",
     "stream": "B.Com (Hons)",
-    "email": "tiwana041@gmail.com",
-    "phone": "9592092403",
-    "aadhar": "XXXX-XXXX-7638",
     "category": "General"
   },
   {
@@ -440,13 +316,9 @@ export const nssVolunteersData = [
     "name": "Navneet Kaur",
     "fatherName": "Nirmal Singh",
     "gender": "Female",
-    "dob": "2006-08-10",
     "classYear": "3rd year",
     "rollNo": "242774",
     "stream": "BCA",
-    "email": "navneetkaur722017@gmail.com",
-    "phone": "8968751744",
-    "aadhar": "XXXX-XXXX-0112",
     "category": "General"
   },
   {
@@ -454,13 +326,9 @@ export const nssVolunteersData = [
     "name": "Uday Singh",
     "fatherName": "Chander Pal",
     "gender": "Male",
-    "dob": "2007-10-05",
     "classYear": "1st year",
     "rollNo": "-",
     "stream": "B.Com",
-    "email": "",
-    "phone": "7717493884",
-    "aadhar": "XXXX-XXXX-7743",
     "category": "General"
   },
   {
@@ -468,13 +336,9 @@ export const nssVolunteersData = [
     "name": "Pardeep Kaur",
     "fatherName": "Sharvan Singh",
     "gender": "Female",
-    "dob": "2007-10-15",
     "classYear": "B.A. 1st year",
     "rollNo": "250498",
     "stream": "B.A.",
-    "email": "amarjeetkaur187@gmail.com",
-    "phone": "7814585101",
-    "aadhar": "XXXX-XXXX-6946",
     "category": "BC"
   },
   {
@@ -482,13 +346,9 @@ export const nssVolunteersData = [
     "name": "Arvinder kumar",
     "fatherName": "Rupan Majhi",
     "gender": "Male",
-    "dob": "2007-12-15",
     "classYear": "B.COM 1st year",
     "rollNo": "-",
     "stream": "B.Com",
-    "email": "JatinderK42592@gmail.com",
-    "phone": "6284451736",
-    "aadhar": "XXXX-XXXX-1574",
     "category": "General"
   },
   {
@@ -496,13 +356,9 @@ export const nssVolunteersData = [
     "name": "Sachin kumar",
     "fatherName": "Brij kishor",
     "gender": "Male",
-    "dob": "2004-09-15",
     "classYear": "B.SC 1st year",
     "rollNo": "-",
     "stream": "B.Sc",
-    "email": "Kumarsachin32443@gamil.com",
-    "phone": "7986141060",
-    "aadhar": "XXXX-XXXX-4578",
     "category": "OBC"
   },
   {
@@ -510,13 +366,9 @@ export const nssVolunteersData = [
     "name": "Manpreet singh",
     "fatherName": "Dalip singh",
     "gender": "Male",
-    "dob": "2007-07-17",
     "classYear": "B.COM 1st year",
     "rollNo": "-",
     "stream": "B.Com",
-    "email": "manpreetsinghsingh69@gamil.com",
-    "phone": "8360506097",
-    "aadhar": "XXXX-XXXX-7954",
     "category": "BC"
   },
   {
@@ -524,13 +376,9 @@ export const nssVolunteersData = [
     "name": "KRISHNA YADAV",
     "fatherName": "Inderbhan",
     "gender": "Male",
-    "dob": "2006-08-08",
     "classYear": "bca 1st year",
     "rollNo": "252624",
     "stream": "BCA",
-    "email": "KRISHANYADAV100101@gamil.com",
-    "phone": "9815936758",
-    "aadhar": "XXXX-XXXX-9948",
     "category": "OBC"
   },
   {
@@ -538,13 +386,9 @@ export const nssVolunteersData = [
     "name": "Shiv kumar",
     "fatherName": "Baljinder singh",
     "gender": "Male",
-    "dob": "2008-03-17",
     "classYear": "b.com 1st year",
     "rollNo": "-",
     "stream": "B.Com",
-    "email": "ShivSaini756@gamil.com",
-    "phone": "9417615548",
-    "aadhar": "XXXX-XXXX-0153",
     "category": "OBC"
   },
   {
@@ -552,13 +396,9 @@ export const nssVolunteersData = [
     "name": "Gagan deep kaur",
     "fatherName": "Angrej singh",
     "gender": "Female",
-    "dob": "1995-03-04",
     "classYear": "b.a. 2nd year",
     "rollNo": "240489",
     "stream": "B.A.",
-    "email": "gagandeepkau26@gamil.com",
-    "phone": "9350878207",
-    "aadhar": "XXXX-XXXX-2964",
     "category": "General"
   },
   {
@@ -566,13 +406,9 @@ export const nssVolunteersData = [
     "name": "Shahin",
     "fatherName": "Shokat ali",
     "gender": "Female",
-    "dob": "2007-08-22",
     "classYear": "B.COM 1st year",
     "rollNo": "-",
     "stream": "B.Com",
-    "email": "rajinakhan839@gamil.com",
-    "phone": "9646304086",
-    "aadhar": "XXXX-XXXX-6788",
     "category": "OBC"
   },
   {
@@ -580,13 +416,9 @@ export const nssVolunteersData = [
     "name": "JASPREET",
     "fatherName": "Harjinder singh",
     "gender": "Female",
-    "dob": "2007-01-03",
     "classYear": "B.A 1st year",
     "rollNo": "250411",
     "stream": "B.A.",
-    "email": "jassharry566@gamil.com",
-    "phone": "7837015184",
-    "aadhar": "XXXX-XXXX-8820",
     "category": "SC"
   },
   {
@@ -594,13 +426,9 @@ export const nssVolunteersData = [
     "name": "Harwinder singh",
     "fatherName": "Ajaib singh",
     "gender": "Male",
-    "dob": "2006-02-08",
     "classYear": "B.A 1st year",
     "rollNo": "-",
     "stream": "B.A.",
-    "email": "Harwinder271120@gamil.com",
-    "phone": "9041577672",
-    "aadhar": "XXXX-XXXX-1104",
     "category": "SC"
   },
   {
@@ -608,13 +436,9 @@ export const nssVolunteersData = [
     "name": "Chirag",
     "fatherName": "Deepak kumar",
     "gender": "Male",
-    "dob": "2007-08-04",
     "classYear": "B.COM 1st year",
     "rollNo": "-",
     "stream": "B.Com",
-    "email": "Karanx56055@gamil.com",
-    "phone": "6280931538",
-    "aadhar": "XXXX-XXXX-6724",
     "category": "SC"
   },
   {
@@ -622,13 +446,9 @@ export const nssVolunteersData = [
     "name": "Jaskaran singh",
     "fatherName": "Satnam singh",
     "gender": "Male",
-    "dob": "2007-03-26",
     "classYear": "B.COM 1st year",
     "rollNo": "-",
     "stream": "B.Com",
-    "email": "Jasskaran0741@gamil.com",
-    "phone": "7696950741",
-    "aadhar": "XXXX-XXXX-5416",
     "category": "General"
   },
   {
@@ -636,13 +456,9 @@ export const nssVolunteersData = [
     "name": "Sourav",
     "fatherName": "charajit singh",
     "gender": "Male",
-    "dob": "2007-08-15",
     "classYear": "BBA 1st year",
     "rollNo": "-",
     "stream": "BBA",
-    "email": "Souravlalka47@gamil.com",
-    "phone": "7814442043",
-    "aadhar": "XXXX-XXXX-7779",
     "category": "SC"
   },
   {
@@ -650,13 +466,9 @@ export const nssVolunteersData = [
     "name": "Saloni verma",
     "fatherName": "Sanjeev kumar verma",
     "gender": "Female",
-    "dob": "2004-11-29",
     "classYear": "BCA 5th sem",
     "rollNo": "-",
     "stream": "BCA",
-    "email": "Saloniverma3383@gamil.com",
-    "phone": "8827598733",
-    "aadhar": "XXXX-XXXX-6872",
     "category": "General"
   },
   {
@@ -664,13 +476,9 @@ export const nssVolunteersData = [
     "name": "Anisha Yadav",
     "fatherName": "Mr.Hareram Yadav",
     "gender": "Female",
-    "dob": "2008-04-03",
     "classYear": "BA 1st year",
     "rollNo": "250483",
     "stream": "B.A.",
-    "email": "anishayadav76768@gamil.com",
-    "phone": "8284883767",
-    "aadhar": "XXXX-XXXX-6449",
     "category": "General"
   },
   {
@@ -678,13 +486,9 @@ export const nssVolunteersData = [
     "name": "Harpreet kaur",
     "fatherName": "Kulwant singh",
     "gender": "Female",
-    "dob": "2007-08-05",
     "classYear": "BA 1st year",
     "rollNo": "250415",
     "stream": "B.A.",
-    "email": "harpreetkaur8427@gmil.com",
-    "phone": "7973783460",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -692,13 +496,9 @@ export const nssVolunteersData = [
     "name": "Dimple",
     "fatherName": "Prem chand",
     "gender": "Female",
-    "dob": "2004-07-05",
     "classYear": "BA 1st year",
     "rollNo": "250425",
     "stream": "B.A.",
-    "email": "dimplea248@gmil.com",
-    "phone": "8360129693",
-    "aadhar": "XXXX-XXXX-3549",
     "category": "General"
   },
   {
@@ -706,13 +506,9 @@ export const nssVolunteersData = [
     "name": "Harsh",
     "fatherName": "Samsher singh",
     "gender": "Male",
-    "dob": "2008-02-11",
     "classYear": "B.COM 1st year",
     "rollNo": "-",
     "stream": "B.Com",
-    "email": "parvindergujjar91@gmil.com",
-    "phone": "8437813523",
-    "aadhar": "XXXX-XXXX-1238",
     "category": "OBC"
   },
   {
@@ -720,13 +516,9 @@ export const nssVolunteersData = [
     "name": "Parvinder kaur",
     "fatherName": "Baljit singh",
     "gender": "Female",
-    "dob": "2006-09-05",
     "classYear": "BA2nd year",
     "rollNo": "240529",
     "stream": "B.A.",
-    "email": "baljitsingh09324@gmil.com",
-    "phone": "8437511433",
-    "aadhar": "XXXX-XXXX-6430",
     "category": "BC"
   },
   {
@@ -734,13 +526,9 @@ export const nssVolunteersData = [
     "name": "Bisratdeep kaur",
     "fatherName": "Tejinder singh",
     "gender": "Female",
-    "dob": "2006-11-04",
     "classYear": "BA 1st year",
     "rollNo": "250423",
     "stream": "B.A.",
-    "email": "balwinderkaur86736@gmil.com",
-    "phone": "9872451288",
-    "aadhar": "XXXX-XXXX-2939",
     "category": "OBC"
   },
   {
@@ -748,13 +536,9 @@ export const nssVolunteersData = [
     "name": "Inderpreet singh",
     "fatherName": "Pubhinder singh",
     "gender": "Male",
-    "dob": "2008-01-30",
     "classYear": "B.COM 1st year",
     "rollNo": "-",
     "stream": "B.Com",
-    "email": "itsinder1980@gmil.com",
-    "phone": "9855501656",
-    "aadhar": "XXXX-XXXX-7356",
     "category": "SC"
   },
   {
@@ -762,13 +546,9 @@ export const nssVolunteersData = [
     "name": "Simran kaur",
     "fatherName": "Darabara singh",
     "gender": "Female",
-    "dob": "2007-01-17",
     "classYear": "B.COM 1st year",
     "rollNo": "-",
     "stream": "B.Com",
-    "email": "h46444SV@gmil.com",
-    "phone": "7719574096",
-    "aadhar": "XXXX-XXXX-6594",
     "category": "SC"
   },
   {
@@ -776,13 +556,9 @@ export const nssVolunteersData = [
     "name": "Manjot kaur",
     "fatherName": "Gurjeet Singh",
     "gender": "Female",
-    "dob": "2006-10-04",
     "classYear": "B.A  1st year",
     "rollNo": "-",
     "stream": "B.A.",
-    "email": "johalgurjeet43@gmail.com",
-    "phone": "9417572864",
-    "aadhar": "XXXX-XXXX-2589",
     "category": "General"
   },
   {
@@ -790,13 +566,9 @@ export const nssVolunteersData = [
     "name": "Dimpal Thaukar",
     "fatherName": "Puran Singh",
     "gender": "Female",
-    "dob": "2003-07-21",
     "classYear": "M.com 2nd year",
     "rollNo": "24472492",
     "stream": "M.Com",
-    "email": "tdimpal221@gmail.com",
-    "phone": "7973856415",
-    "aadhar": "XXXX-XXXX-7159",
     "category": "General"
   },
   {
@@ -804,13 +576,9 @@ export const nssVolunteersData = [
     "name": "Ritika Sharma",
     "fatherName": "Sushil Kumar",
     "gender": "Female",
-    "dob": "2003-07-07",
     "classYear": "M.com 2nd year",
     "rollNo": "24472504",
     "stream": "M.Com",
-    "email": "sharmaritika772003@gmail.com",
-    "phone": "628065052",
-    "aadhar": "XXXX-XXXX-6735",
     "category": "General"
   },
   {
@@ -818,13 +586,9 @@ export const nssVolunteersData = [
     "name": "Lakshpreet Kaur",
     "fatherName": "Gurdeep Singh",
     "gender": "Female",
-    "dob": "2006-07-13",
     "classYear": "B.A  1st year",
     "rollNo": "250433",
     "stream": "B.A.",
-    "email": "lakshkaur952@gmail.com",
-    "phone": "9517844761",
-    "aadhar": "XXXX-XXXX-4771",
     "category": "OBC"
   },
   {
@@ -832,13 +596,9 @@ export const nssVolunteersData = [
     "name": "Nikita",
     "fatherName": "vinod kumar sharma",
     "gender": "Female",
-    "dob": "2008-05-20",
     "classYear": "B.A  1st year",
     "rollNo": "250481",
     "stream": "B.A.",
-    "email": "nihal903835rana@icloud.com",
-    "phone": "8872968184",
-    "aadhar": "XXXX-XXXX-4760",
     "category": "General"
   },
   {
@@ -846,13 +606,9 @@ export const nssVolunteersData = [
     "name": "Amanpreet Kaur",
     "fatherName": "Kulveeer Singh",
     "gender": "Female",
-    "dob": "2008-06-26",
     "classYear": "B.A  1st year",
     "rollNo": "250439",
     "stream": "B.A.",
-    "email": "amanpreetnarnaria@gamil.com",
-    "phone": "7986902935",
-    "aadhar": "XXXX-XXXX-8237",
     "category": "SC"
   },
   {
@@ -860,13 +616,9 @@ export const nssVolunteersData = [
     "name": "Jaspreet Kaur Sahota",
     "fatherName": "Harnam Singh",
     "gender": "Female",
-    "dob": "2006-08-18",
     "classYear": "B.A  1st year",
     "rollNo": "250502",
     "stream": "B.A.",
-    "email": "sahibsahota205@gmail.com",
-    "phone": "8360887924",
-    "aadhar": "XXXX-XXXX-5351",
     "category": "SC"
   },
   {
@@ -874,13 +626,9 @@ export const nssVolunteersData = [
     "name": "Kunal Singh",
     "fatherName": "Shiv Saran Singh",
     "gender": "Male",
-    "dob": "2007-10-04",
     "classYear": "B.COM 1st year",
     "rollNo": "-",
     "stream": "B.Com",
-    "email": "shivsarans957@gmail.com",
-    "phone": "8872354496",
-    "aadhar": "XXXX-XXXX-4306",
     "category": "OBC"
   },
   {
@@ -888,13 +636,9 @@ export const nssVolunteersData = [
     "name": "Palak Pahava",
     "fatherName": "Deepak kumar",
     "gender": "Female",
-    "dob": "2007-11-06",
     "classYear": "B.A  1st year",
     "rollNo": "250402",
     "stream": "B.A.",
-    "email": "palakpahwa53@gmail.com",
-    "phone": "8699902511",
-    "aadhar": "XXXX-XXXX-8719",
     "category": "SC"
   },
   {
@@ -902,13 +646,9 @@ export const nssVolunteersData = [
     "name": "Sharanpreet kaur",
     "fatherName": "Jaspal Singh",
     "gender": "Female",
-    "dob": "",
     "classYear": "BCA 1st year",
     "rollNo": "-",
     "stream": "BCA",
-    "email": "",
-    "phone": "9781248299",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -916,13 +656,9 @@ export const nssVolunteersData = [
     "name": "Prabhnoor Kaur",
     "fatherName": "Nanak Singh",
     "gender": "Female",
-    "dob": "",
     "classYear": "BCA 1st year",
     "rollNo": "-",
     "stream": "BCA",
-    "email": "",
-    "phone": "7087928499",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -930,13 +666,9 @@ export const nssVolunteersData = [
     "name": "Khushpreet Kaur",
     "fatherName": "Gurmeet Singh",
     "gender": "Female",
-    "dob": "",
     "classYear": "BCA 1st year",
     "rollNo": "-",
     "stream": "BCA",
-    "email": "",
-    "phone": "9855785392",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -944,13 +676,9 @@ export const nssVolunteersData = [
     "name": "Poonam devi",
     "fatherName": "Ram lal",
     "gender": "Female",
-    "dob": "",
     "classYear": "BCA 1st year",
     "rollNo": "-",
     "stream": "BCA",
-    "email": "",
-    "phone": "7657898579",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -958,13 +686,9 @@ export const nssVolunteersData = [
     "name": "Shweta",
     "fatherName": "Pawan thakur",
     "gender": "Female",
-    "dob": "",
     "classYear": "BA 1st year",
     "rollNo": "-",
     "stream": "B.A.",
-    "email": "",
-    "phone": "9876852039",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -972,13 +696,9 @@ export const nssVolunteersData = [
     "name": "Komal",
     "fatherName": "Santosh Kumar Mishra",
     "gender": "Female",
-    "dob": "",
     "classYear": "BA 1st year",
     "rollNo": "-",
     "stream": "B.A.",
-    "email": "mishrakomal1424@gmail.com",
-    "phone": "9779691138",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -986,13 +706,9 @@ export const nssVolunteersData = [
     "name": "Simran Choudhary",
     "fatherName": "Sanjiv Kumar",
     "gender": "Female",
-    "dob": "",
     "classYear": "BA 1st year",
     "rollNo": "-",
     "stream": "B.A.",
-    "email": "",
-    "phone": "9814859244",
-    "aadhar": "Verified",
     "category": "OBC"
   },
   {
@@ -1000,13 +716,9 @@ export const nssVolunteersData = [
     "name": "Ashu",
     "fatherName": "Kulwinder Singh",
     "gender": "Female",
-    "dob": "",
     "classYear": "BA 1st year",
     "rollNo": "-",
     "stream": "B.A.",
-    "email": "",
-    "phone": "7526813910",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -1014,13 +726,9 @@ export const nssVolunteersData = [
     "name": "VARINDER SINGH",
     "fatherName": "JASBIR SINGH",
     "gender": "Male",
-    "dob": "1999-08-26",
     "classYear": "BA 2nd Year",
     "rollNo": "240071",
     "stream": "B.A.",
-    "email": "vs3112661@gmail.com",
-    "phone": "95920955538",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -1028,13 +736,9 @@ export const nssVolunteersData = [
     "name": "VIJAY KUMAR",
     "fatherName": "SURJEET SINGH",
     "gender": "Male",
-    "dob": "2004-09-25",
     "classYear": "BA 2nd Year",
     "rollNo": "240108",
     "stream": "B.A.",
-    "email": "vijaylalru47@gmail.com",
-    "phone": "6283073348",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -1042,13 +746,9 @@ export const nssVolunteersData = [
     "name": "VISHAL KUMAR",
     "fatherName": "SHAYAM",
     "gender": "Male",
-    "dob": "2004-05-04",
     "classYear": "BA 2nd Year",
     "rollNo": "240003",
     "stream": "B.A.",
-    "email": "vishalk08159@gmail.com",
-    "phone": "7710524909",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -1056,13 +756,9 @@ export const nssVolunteersData = [
     "name": "AMRIT KUMAR",
     "fatherName": "SURESH KUMAR",
     "gender": "Male",
-    "dob": "2004-11-13",
     "classYear": "BA 3rd Year",
     "rollNo": "240907",
     "stream": "B.A.",
-    "email": "jk8926940@gmail.com",
-    "phone": "9876563747",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -1070,13 +766,9 @@ export const nssVolunteersData = [
     "name": "KAMALJEET SINGH",
     "fatherName": "SATPAL SINGH",
     "gender": "Male",
-    "dob": "2004-05-19",
     "classYear": "BA 3rd Year",
     "rollNo": "240823",
     "stream": "B.A.",
-    "email": "satpalsingh01846523@gmail.com",
-    "phone": "9781997275",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -1084,13 +776,9 @@ export const nssVolunteersData = [
     "name": "KARAMJEET SINGH",
     "fatherName": "HARCHARN SINGH",
     "gender": "Male",
-    "dob": "2006-04-29",
     "classYear": "BA 3rd Year",
     "rollNo": "240913",
     "stream": "B.A.",
-    "email": "MUBARIKPUR898@GMAIL.COM",
-    "phone": "8699213729",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -1098,13 +786,9 @@ export const nssVolunteersData = [
     "name": "LOVEJODH SINGH",
     "fatherName": "HARDEEP SINGH",
     "gender": "Male",
-    "dob": "2004-03-03",
     "classYear": "BA 3rd Year",
     "rollNo": "240908",
     "stream": "B.A.",
-    "email": "singlovejodh@gmail.com",
-    "phone": "6283528639",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -1112,13 +796,9 @@ export const nssVolunteersData = [
     "name": "LOVEPREET SINGH",
     "fatherName": "Late. MANJEET SINGH",
     "gender": "Male",
-    "dob": "2003-08-19",
     "classYear": "BA 3rd Year",
     "rollNo": "240804",
     "stream": "B.A.",
-    "email": "love7717saini@gmail.com",
-    "phone": "7717234658",
-    "aadhar": "XXXX-XXXX-6327",
     "category": "General"
   },
   {
@@ -1126,13 +806,9 @@ export const nssVolunteersData = [
     "name": "RAJDEEP SINGH",
     "fatherName": "SOHAN SINGH",
     "gender": "Male",
-    "dob": "2005-05-27",
     "classYear": "BA 3rd Year",
     "rollNo": "240814",
     "stream": "B.A.",
-    "email": "rajdeepsaini872@gmail.com",
-    "phone": "7814581221",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -1140,13 +816,9 @@ export const nssVolunteersData = [
     "name": "AKWANT KAUR",
     "fatherName": "DIDAR SINGH",
     "gender": "Female",
-    "dob": "2004-04-09",
     "classYear": "BA 3rd Year",
     "rollNo": "241108",
     "stream": "B.A.",
-    "email": "nikkikaur865@gmail.com",
-    "phone": "7901914298",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -1154,13 +826,9 @@ export const nssVolunteersData = [
     "name": "ANCHAL GUPTA",
     "fatherName": "RAM BABU GUPTA",
     "gender": "Female",
-    "dob": "2004-02-23",
     "classYear": "BA 3rd Year",
     "rollNo": "241105",
     "stream": "B.A.",
-    "email": "anchalgupta1131@gmail.com",
-    "phone": "9779103517",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -1168,13 +836,9 @@ export const nssVolunteersData = [
     "name": "ANU",
     "fatherName": "MALKIT SINGH",
     "gender": "Female",
-    "dob": "2006-08-24",
     "classYear": "BA 3rd Year",
     "rollNo": "241230",
     "stream": "B.A.",
-    "email": "singhmalkeet92636@gmail.com",
-    "phone": "9779392939",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -1182,13 +846,9 @@ export const nssVolunteersData = [
     "name": "GAGANPREET",
     "fatherName": "RANJIT KUMAR",
     "gender": "Female",
-    "dob": "2006-07-24",
     "classYear": "BA 3rd Year",
     "rollNo": "241122",
     "stream": "B.A.",
-    "email": "gagandhiman5417@gmail.com",
-    "phone": "7696489423",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -1196,13 +856,9 @@ export const nssVolunteersData = [
     "name": "Komal",
     "fatherName": "Chaman lal",
     "gender": "Female",
-    "dob": "2005-06-18",
     "classYear": "BA 3rd Year",
     "rollNo": "241180",
     "stream": "B.A.",
-    "email": "khushiralhan@gmail.com",
-    "phone": "8146939907",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -1210,13 +866,9 @@ export const nssVolunteersData = [
     "name": "NEHA",
     "fatherName": "KEDAR  SINGH",
     "gender": "Female",
-    "dob": "2005-02-17",
     "classYear": "BA 3rd Year",
     "rollNo": "241169",
     "stream": "B.A.",
-    "email": "sachinsingh981527@gmail.com",
-    "phone": "6239720229",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -1224,13 +876,9 @@ export const nssVolunteersData = [
     "name": "SATWINDER KAUR",
     "fatherName": "MUKESH KUMAR",
     "gender": "Female",
-    "dob": "2005-10-10",
     "classYear": "BA 3rd Year",
     "rollNo": "241139",
     "stream": "B.A.",
-    "email": "satwinder10100@gmail.com",
-    "phone": "9914529801",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -1238,13 +886,9 @@ export const nssVolunteersData = [
     "name": "Khushdeep Kaur",
     "fatherName": "Ranjit Singh",
     "gender": "Female",
-    "dob": "2005-11-20",
     "classYear": "BBA 2nd year",
     "rollNo": "-",
     "stream": "BBA",
-    "email": "k0452587@gmail.com",
-    "phone": "7657870666",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -1252,13 +896,9 @@ export const nssVolunteersData = [
     "name": "NANDANI YADAV",
     "fatherName": "SHIV RAM YADAV",
     "gender": "Female",
-    "dob": "2006-10-21",
     "classYear": "B.COM 1st year",
     "rollNo": "242080",
     "stream": "B.Com",
-    "email": "yshivram837@gmail.com",
-    "phone": "9501229497",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -1266,13 +906,9 @@ export const nssVolunteersData = [
     "name": "NAVJOT KAUR",
     "fatherName": "CHARAN DASS",
     "gender": "Female",
-    "dob": "2007-06-24",
     "classYear": "B.COM 1st year",
     "rollNo": "242061",
     "stream": "B.Com",
-    "email": "navjotpardhan46@gmail.com",
-    "phone": "6283863212",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -1280,13 +916,9 @@ export const nssVolunteersData = [
     "name": "PARNEET KAUR",
     "fatherName": "SUKHVIR SINGH",
     "gender": "Female",
-    "dob": "2006-08-08",
     "classYear": "B.COM 1st year",
     "rollNo": "242082",
     "stream": "B.Com",
-    "email": "priyasainipriyasaini@gmail.com",
-    "phone": "9465384435",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -1294,13 +926,9 @@ export const nssVolunteersData = [
     "name": "SHIVANI",
     "fatherName": "SURESH KUMAR",
     "gender": "Female",
-    "dob": "2007-02-13",
     "classYear": "B.COM 1st year",
     "rollNo": "242060",
     "stream": "B.Com",
-    "email": "shivanimehra6745@gmail.com",
-    "phone": "7717383670",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -1308,13 +936,9 @@ export const nssVolunteersData = [
     "name": "ASHU",
     "fatherName": "ANIL TIWARI",
     "gender": "Female",
-    "dob": "2006-03-25",
     "classYear": "BCom Sem-III",
     "rollNo": "232065",
     "stream": "B.Com",
-    "email": "poojak33g@gmail.com",
-    "phone": "6280203375",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -1322,13 +946,9 @@ export const nssVolunteersData = [
     "name": "BHUMIKA",
     "fatherName": "LACHMAN SINGH",
     "gender": "Female",
-    "dob": "2006-05-01",
     "classYear": "BCom Sem-III",
     "rollNo": "232071",
     "stream": "B.Com",
-    "email": "rlaxmansingh080@gmail.com",
-    "phone": "6284035860",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -1336,13 +956,9 @@ export const nssVolunteersData = [
     "name": "KIRAN",
     "fatherName": "KRISHAN SINGH",
     "gender": "Female",
-    "dob": "2005-08-10",
     "classYear": "BCom Sem-III",
     "rollNo": "232083",
     "stream": "B.Com",
-    "email": "kmehakdeep656@gmail.com",
-    "phone": "7986781748",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -1350,13 +966,9 @@ export const nssVolunteersData = [
     "name": "TAMANNA KAPOOR",
     "fatherName": "KAPIL DEV",
     "gender": "Female",
-    "dob": "2005-10-01",
     "classYear": "BCom Sem-III",
     "rollNo": "232081",
     "stream": "B.Com",
-    "email": "kapilkapoor57947@gmail.com",
-    "phone": "7347460805",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -1364,13 +976,9 @@ export const nssVolunteersData = [
     "name": "ANJALI",
     "fatherName": "BALBEER SINGH",
     "gender": "Female",
-    "dob": "2006-07-19",
     "classYear": "BCom Hons Sem-I",
     "rollNo": "242362",
     "stream": "B.Com",
-    "email": "SUKHDEEPSINGH44449@GMAIL.COM",
-    "phone": "8264685179",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -1378,13 +986,9 @@ export const nssVolunteersData = [
     "name": "HARPREET KAUR",
     "fatherName": "HARNEK SINGH",
     "gender": "Female",
-    "dob": "2006-02-04",
     "classYear": "BCom Hons Sem-I",
     "rollNo": "242369",
     "stream": "B.Com",
-    "email": "harpreetkaur904183@gmail.com",
-    "phone": "9041686283",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -1392,13 +996,9 @@ export const nssVolunteersData = [
     "name": "HEENA",
     "fatherName": "SUDESH KUMAR",
     "gender": "Female",
-    "dob": "2006-08-21",
     "classYear": "BCom Hons Sem-I",
     "rollNo": "242364",
     "stream": "B.Com",
-    "email": "nonubatra58@gmail.com",
-    "phone": "9877820984",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -1406,13 +1006,9 @@ export const nssVolunteersData = [
     "name": "MANDEEP KAUR",
     "fatherName": "RAJINDER SINGH",
     "gender": "Female",
-    "dob": "2007-11-20",
     "classYear": "BCom Hons Sem-I",
     "rollNo": "242357",
     "stream": "B.Com",
-    "email": "rajinders32282@gmail.com",
-    "phone": "9781356309 &7710149309",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -1420,13 +1016,9 @@ export const nssVolunteersData = [
     "name": "MANJEET KAUR",
     "fatherName": "BIKRAM SINGH",
     "gender": "Female",
-    "dob": "2007-08-29",
     "classYear": "BCom Hons Sem-I",
     "rollNo": "242361",
     "stream": "B.Com",
-    "email": "Singhvikram76077@gmail.com",
-    "phone": "8054062617",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -1434,13 +1026,9 @@ export const nssVolunteersData = [
     "name": "MANPREET KAUR",
     "fatherName": "HARMESH SINGH",
     "gender": "Female",
-    "dob": "2006-07-18",
     "classYear": "BCom Hons Sem-I",
     "rollNo": "242365",
     "stream": "B.Com",
-    "email": "saini235mani@gmail.com",
-    "phone": "8360738235",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -1448,13 +1036,9 @@ export const nssVolunteersData = [
     "name": "MANPREET KAUR",
     "fatherName": "HARNEK SINGH",
     "gender": "Female",
-    "dob": "2004-09-29",
     "classYear": "BCom Hons Sem-I",
     "rollNo": "242370",
     "stream": "B.Com",
-    "email": "manpreetpardhan2929@gmail.com",
-    "phone": "7888968806",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -1462,13 +1046,9 @@ export const nssVolunteersData = [
     "name": "NIHARIKA",
     "fatherName": "ASHOK KUMAR",
     "gender": "Female",
-    "dob": "2006-07-08",
     "classYear": "BCom Hons Sem-I",
     "rollNo": "242360",
     "stream": "B.Com",
-    "email": "kumara47826@gmail.com",
-    "phone": "7696723905  & 7589870067",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -1476,13 +1056,9 @@ export const nssVolunteersData = [
     "name": "PRATHNA MANHAR",
     "fatherName": "BIHARI LAL MANHAR",
     "gender": "Female",
-    "dob": "2006-11-12",
     "classYear": "BCom Hons Sem-I",
     "rollNo": "242355",
     "stream": "B.Com",
-    "email": "cdgpunjabmanhar@gmail.com   & prarthnamanhar@gmail.com",
-    "phone": "7006325755",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -1490,13 +1066,9 @@ export const nssVolunteersData = [
     "name": "PREETI",
     "fatherName": "RAM PARKASH",
     "gender": "Female",
-    "dob": "2006-11-10",
     "classYear": "BCom Hons Sem-I",
     "rollNo": "242353",
     "stream": "B.Com",
-    "email": "preeti9461@gmail.com &  jyotisingh9549@gmail.com",
-    "phone": "9463520380",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -1504,13 +1076,9 @@ export const nssVolunteersData = [
     "name": "PREETI DEVI",
     "fatherName": "BALWINDER SINGH",
     "gender": "Female",
-    "dob": "2006-04-04",
     "classYear": "BCom Hons Sem-I",
     "rollNo": "242367",
     "stream": "B.Com",
-    "email": "Singhbalwinder69943@gmail.com",
-    "phone": "9855012049",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -1518,13 +1086,9 @@ export const nssVolunteersData = [
     "name": "UPASNA KASHYAP",
     "fatherName": "PAPPI",
     "gender": "Female",
-    "dob": "2006-10-17",
     "classYear": "BCom Hons Sem-I",
     "rollNo": "242368",
     "stream": "B.Com",
-    "email": "ppayalkashyap85@gmail.com",
-    "phone": "7888745314",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -1532,13 +1096,9 @@ export const nssVolunteersData = [
     "name": "HEENU",
     "fatherName": "SUDESH KUMAR",
     "gender": "Female",
-    "dob": "2005-10-25",
     "classYear": "BCom Hons Sem-III",
     "rollNo": "232364",
     "stream": "B.Com",
-    "email": "anshuhari78@gmail.com",
-    "phone": "9780657584",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -1546,13 +1106,9 @@ export const nssVolunteersData = [
     "name": "MANMEET KAUR",
     "fatherName": "PARMJEET SINGH",
     "gender": "Female",
-    "dob": "2005-11-15",
     "classYear": "BCom Hons Sem-III",
     "rollNo": "232361",
     "stream": "B.Com",
-    "email": "manmeettiwana1@gmail.com",
-    "phone": "6239099530",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -1560,13 +1116,9 @@ export const nssVolunteersData = [
     "name": "MANSHI",
     "fatherName": "SURINDER KUMAR",
     "gender": "Female",
-    "dob": "2006-06-30",
     "classYear": "BA Sem-I",
     "rollNo": "240512",
     "stream": "B.A.",
-    "email": "manshis173@gmail.com",
-    "phone": "9780830362",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -1574,13 +1126,9 @@ export const nssVolunteersData = [
     "name": "HARSHPREET KAUR",
     "fatherName": "HARI SINGH",
     "gender": "Female",
-    "dob": "2006-08-10",
     "classYear": "BCA Sem-I",
     "rollNo": "242659",
     "stream": "BCA",
-    "email": "rimpykaur771@gmail.com",
-    "phone": "9814734350 & 7696439450",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -1588,13 +1136,9 @@ export const nssVolunteersData = [
     "name": "JASPREET KAUR",
     "fatherName": "SURESH KUMAR",
     "gender": "Female",
-    "dob": "2007-09-21",
     "classYear": "BCA Sem I",
     "rollNo": "242653",
     "stream": "BCA",
-    "email": "jaspreetkaur921720@gmail.com",
-    "phone": "6239506901",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -1602,13 +1146,9 @@ export const nssVolunteersData = [
     "name": "KHUSHI",
     "fatherName": "LAKHVEER SINGH",
     "gender": "Female",
-    "dob": "2006-09-10",
     "classYear": "BCA Sem-I",
     "rollNo": "242652",
     "stream": "BCA",
-    "email": "khushi.61761@gmail.com",
-    "phone": "9781546324",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -1616,13 +1156,9 @@ export const nssVolunteersData = [
     "name": "MUSKAN SHARMA",
     "fatherName": "KANVER PAL",
     "gender": "Female",
-    "dob": "2005-10-27",
     "classYear": "BCA Sem-I",
     "rollNo": "242664",
     "stream": "BCA",
-    "email": "sharma1986005@gmail.com",
-    "phone": "8427427167",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -1630,13 +1166,9 @@ export const nssVolunteersData = [
     "name": "NEHA",
     "fatherName": "BALRAM",
     "gender": "Female",
-    "dob": "2004-11-14",
     "classYear": "BCA Sem-I",
     "rollNo": "242655",
     "stream": "BCA",
-    "email": "nehamehra04@gmail.com",
-    "phone": "7973621077",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -1644,13 +1176,9 @@ export const nssVolunteersData = [
     "name": "PRIYA",
     "fatherName": "BHAGWAN DASS",
     "gender": "Female",
-    "dob": "2007-07-14",
     "classYear": "BCA Sem-I",
     "rollNo": "242658",
     "stream": "BCA",
-    "email": "priyadhiman2110@gmail.com",
-    "phone": "9988499270",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -1658,13 +1186,9 @@ export const nssVolunteersData = [
     "name": "PRIYA KUMARI",
     "fatherName": "BHOLA SHARMA",
     "gender": "Female",
-    "dob": "2003-09-17",
     "classYear": "BCA Sem-I",
     "rollNo": "242656",
     "stream": "BCA",
-    "email": "parveenkumardon17@gmail.com",
-    "phone": "8872379447",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -1672,13 +1196,9 @@ export const nssVolunteersData = [
     "name": "MEHAK",
     "fatherName": "NADEEM",
     "gender": "Female",
-    "dob": "2007-01-27",
     "classYear": "BCA Sem-III",
     "rollNo": "232672",
     "stream": "BCA",
-    "email": "usmanmohmmad0512@gmail.com",
-    "phone": "9855873826",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -1686,13 +1206,9 @@ export const nssVolunteersData = [
     "name": "NAVNEET KAUR",
     "fatherName": "NIRMAL SINGH",
     "gender": "Female",
-    "dob": "2006-08-10",
     "classYear": "BCA Sem-III",
     "rollNo": "232670",
     "stream": "BCA",
-    "email": "kaurkuldeep2689@gmail.com",
-    "phone": "8837893744",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -1700,13 +1216,9 @@ export const nssVolunteersData = [
     "name": "SONIA",
     "fatherName": "BRIJ SHARMA",
     "gender": "Female",
-    "dob": "2005-08-06",
     "classYear": "BSc Non-Med. Sem-III",
     "rollNo": "232957",
     "stream": "B.Sc",
-    "email": "karmatourandtravals@gmail.com",
-    "phone": "9569104271",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -1714,13 +1226,9 @@ export const nssVolunteersData = [
     "name": "AMAN KUMAR",
     "fatherName": "RAM RAJ",
     "gender": "Male",
-    "dob": "2007-07-29",
     "classYear": "BCom Sem-I",
     "rollNo": "242001",
     "stream": "B.Com",
-    "email": "amank86493@gmail.com",
-    "phone": "6283709847",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -1728,13 +1236,9 @@ export const nssVolunteersData = [
     "name": "MANJOT SINGH",
     "fatherName": "SUCHA SINGH",
     "gender": "Male",
-    "dob": "2006-10-11",
     "classYear": "BCom Sem-I",
     "rollNo": "242010",
     "stream": "B.Com",
-    "email": "jassalmanjot61@gmail.com",
-    "phone": "9915850331",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -1742,13 +1246,9 @@ export const nssVolunteersData = [
     "name": "ARYAN DHIMAN",
     "fatherName": "RAM PAL",
     "gender": "Male",
-    "dob": "20 Sept. 2005",
     "classYear": "BCom Sem-III",
     "rollNo": "242103",
     "stream": "B.Com",
-    "email": "palram89984@gmail.com",
-    "phone": "7307388846",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -1756,13 +1256,9 @@ export const nssVolunteersData = [
     "name": "GURPREET SINGH",
     "fatherName": "KARAM SINGH",
     "gender": "Male",
-    "dob": "27 Sept. 2006",
     "classYear": "BCom Sem-III",
     "rollNo": "242111",
     "stream": "B.Com",
-    "email": "gs7029308@gmail.com",
-    "phone": "9588591898",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -1770,13 +1266,9 @@ export const nssVolunteersData = [
     "name": "GURKETAN",
     "fatherName": "RAJ KUMAR",
     "gender": "Male",
-    "dob": "2005-10-02",
     "classYear": "BCom Sem-III",
     "rollNo": "242123",
     "stream": "B.Com",
-    "email": "ketandhiman77@gmail.com",
-    "phone": "8054324169",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -1784,13 +1276,9 @@ export const nssVolunteersData = [
     "name": "JASWINDER SINGH",
     "fatherName": "NARINDER PAL SINGH",
     "gender": "Male",
-    "dob": "2005-05-22",
     "classYear": "BCom Sem-III",
     "rollNo": "242127",
     "stream": "B.Com",
-    "email": "js1069136@gmail.com",
-    "phone": "8146169244",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -1798,13 +1286,9 @@ export const nssVolunteersData = [
     "name": "NITIN KUMAR",
     "fatherName": "BABLU KUMAR",
     "gender": "Male",
-    "dob": "2006-04-01",
     "classYear": "BCom Sem-III",
     "rollNo": "242102",
     "stream": "B.Com",
-    "email": "nitinmehramehra0@gmail.com",
-    "phone": "7973222563",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -1812,13 +1296,9 @@ export const nssVolunteersData = [
     "name": "PRIYANSHU KUMAR",
     "fatherName": "PARMOD KUMAR",
     "gender": "Male",
-    "dob": "2003-10-15",
     "classYear": "BCom Sem-III",
     "rollNo": "242126",
     "stream": "B.Com",
-    "email": "priyanshu8264@gmail.com",
-    "phone": "8264247846",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -1826,13 +1306,9 @@ export const nssVolunteersData = [
     "name": "RAGHUVEER JHA",
     "fatherName": "NITUN JHA",
     "gender": "Male",
-    "dob": "2005-03-15",
     "classYear": "BCom Sem-III",
     "rollNo": "242119",
     "stream": "B.Com",
-    "email": "rjha61075@gmail.com",
-    "phone": "7009753144",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -1840,13 +1316,9 @@ export const nssVolunteersData = [
     "name": "SARBJEET SINGH",
     "fatherName": "GURBACHAN SINGH",
     "gender": "Male",
-    "dob": "2006-06-16",
     "classYear": "BCom Sem-III",
     "rollNo": "242125",
     "stream": "B.Com",
-    "email": "sarbjeetsingh0980@gmail.com",
-    "phone": "7508589027",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -1854,13 +1326,9 @@ export const nssVolunteersData = [
     "name": "SURAJ KUMAR",
     "fatherName": "SURINDER PAL",
     "gender": "Male",
-    "dob": "2006-03-03",
     "classYear": "BCom Sem-III",
     "rollNo": "242107",
     "stream": "B.Com",
-    "email": "raghavsuraj94@gmail.com",
-    "phone": "9878517623",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -1868,13 +1336,9 @@ export const nssVolunteersData = [
     "name": "YASH TYAGI",
     "fatherName": "MANOJ TYAGI",
     "gender": "Male",
-    "dob": "2005-06-04",
     "classYear": "BCom Sem-III",
     "rollNo": "242120",
     "stream": "B.Com",
-    "email": "tyagiyash044@gmail.com",
-    "phone": "7341179253",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -1882,13 +1346,9 @@ export const nssVolunteersData = [
     "name": "AJAY KUMAR",
     "fatherName": "MOHAN LAL",
     "gender": "Male",
-    "dob": "2003-08-16",
     "classYear": "BCom Sem-V",
     "rollNo": "242212",
     "stream": "B.Com",
-    "email": "ajky14578@gmail.com",
-    "phone": "8198005102",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -1896,13 +1356,9 @@ export const nssVolunteersData = [
     "name": "GOURAV",
     "fatherName": "RAHAMDEEN",
     "gender": "Male",
-    "dob": "2004-08-14",
     "classYear": "BCom Sem-V",
     "rollNo": "242210",
     "stream": "B.Com",
-    "email": "gouravkhan760@gmail.com",
-    "phone": "6283102373",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -1910,13 +1366,9 @@ export const nssVolunteersData = [
     "name": "GURPREET SINGH",
     "fatherName": "AMRIK SINGH",
     "gender": "Male",
-    "dob": "2003-03-16",
     "classYear": "BCom Sem-V",
     "rollNo": "242214",
     "stream": "B.Com",
-    "email": "gurpreetsimjal1617@gmail.com",
-    "phone": "7986666899",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -1924,13 +1376,9 @@ export const nssVolunteersData = [
     "name": "NAMAN KUMAR",
     "fatherName": "NARESH KUMAR",
     "gender": "Male",
-    "dob": "2005-01-20",
     "classYear": "BCom Sem-V",
     "rollNo": "242208",
     "stream": "B.Com",
-    "email": "namanatwal18@gmail.com",
-    "phone": "6280869556",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -1938,13 +1386,9 @@ export const nssVolunteersData = [
     "name": "SAHIL KUMAR",
     "fatherName": "SUKHWINDER SINGH",
     "gender": "Male",
-    "dob": "2004-03-21",
     "classYear": "BCom  Sem-V",
     "rollNo": "242207",
     "stream": "B.Com",
-    "email": "sahilkumar60714@gmail.com",
-    "phone": "7340928309",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -1952,13 +1396,9 @@ export const nssVolunteersData = [
     "name": "ASHU",
     "fatherName": "SUNIL KUMAR",
     "gender": "Male",
-    "dob": "2006-04-26",
     "classYear": "BCom Hons Sem-I",
     "rollNo": "242310",
     "stream": "B.Com",
-    "email": "nirmaladevi7658@gmail.com",
-    "phone": "7658832426",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -1966,13 +1406,9 @@ export const nssVolunteersData = [
     "name": "HARITAJ SINGH",
     "fatherName": "FAQIR SINGH",
     "gender": "Male",
-    "dob": "2007-08-25",
     "classYear": "BCom Hons Sem-I",
     "rollNo": "242311",
     "stream": "B.Com",
-    "email": "haritajpradhan@gmail.com",
-    "phone": "9417760423",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -1980,13 +1416,9 @@ export const nssVolunteersData = [
     "name": "AMANJOT SINGH",
     "fatherName": "HARDEEP SINGH",
     "gender": "Male",
-    "dob": "2006-09-18",
     "classYear": "BCA Sem-I",
     "rollNo": "242611",
     "stream": "BCA",
-    "email": "amankalyan189@gmail.com",
-    "phone": "8725981560",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -1994,13 +1426,9 @@ export const nssVolunteersData = [
     "name": "ASHISH KUMAR",
     "fatherName": "JANARDHAN PRASAD",
     "gender": "Male",
-    "dob": "2005-02-08",
     "classYear": "BCA Sem-I",
     "rollNo": "242615",
     "stream": "BCA",
-    "email": "asish.jd2005@gmail.com  &   manish.ugi813@gmail.com",
-    "phone": "8360352092",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -2008,13 +1436,9 @@ export const nssVolunteersData = [
     "name": "AVINASH KUMAR",
     "fatherName": "RAMVILASH  MEHTA",
     "gender": "Male",
-    "dob": "2005-11-11",
     "classYear": "BCA Sem-I",
     "rollNo": "242627",
     "stream": "BCA",
-    "email": "akavinash7146906@gmail.com",
-    "phone": "6280845524",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -2022,13 +1446,9 @@ export const nssVolunteersData = [
     "name": "HARMANJIT SINGH",
     "fatherName": "JAGJEET SINGH",
     "gender": "Male",
-    "dob": "2005-12-12",
     "classYear": "BCA Sem-I",
     "rollNo": "242625",
     "stream": "BCA",
-    "email": "singhharman6472@gmail.com",
-    "phone": "8054560041   &7837805916",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -2036,13 +1456,9 @@ export const nssVolunteersData = [
     "name": "JASHANDEEP SINGH",
     "fatherName": "HARJINDER SINGH",
     "gender": "Male",
-    "dob": "2004-08-09",
     "classYear": "BCA Sem-I",
     "rollNo": "242609",
     "stream": "BCA",
-    "email": "jashankhattra508@gmail.com",
-    "phone": "7508050129",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -2050,13 +1466,9 @@ export const nssVolunteersData = [
     "name": "KRISHNA YADAV",
     "fatherName": "SURESH YADAV",
     "gender": "Male",
-    "dob": "2007-09-25",
     "classYear": "BCA Sem-I",
     "rollNo": "242616",
     "stream": "BCA",
-    "email": "sy3454912@gmail.com",
-    "phone": "6283968672 & 8054599255",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -2064,13 +1476,9 @@ export const nssVolunteersData = [
     "name": "PARAS",
     "fatherName": "PARAS",
     "gender": "Male",
-    "dob": "2005-12-13",
     "classYear": "BCA Sem-I",
     "rollNo": "242621",
     "stream": "BCA",
-    "email": "pardhanparas735@gmail.com",
-    "phone": "8146831130",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -2078,13 +1486,9 @@ export const nssVolunteersData = [
     "name": "PRABHAT GUPTA",
     "fatherName": "VIKASH KUMAR GUPTA",
     "gender": "Male",
-    "dob": "2006-01-01",
     "classYear": "BCA Sem-I",
     "rollNo": "242636",
     "stream": "BCA",
-    "email": "dev2234gupta@gmail.com",
-    "phone": "8949092579",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -2092,13 +1496,9 @@ export const nssVolunteersData = [
     "name": "RAHUL KUMAR",
     "fatherName": "NARAYAN PASWAN",
     "gender": "Male",
-    "dob": "2007-04-06",
     "classYear": "BCA Sem-I",
     "rollNo": "242604",
     "stream": "BCA",
-    "email": "kumarrahul84858@gmail.com",
-    "phone": "7814123912",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -2106,13 +1506,9 @@ export const nssVolunteersData = [
     "name": "RAHUL KUMAR",
     "fatherName": "VIJAY SAH",
     "gender": "Male",
-    "dob": "2005-04-05",
     "classYear": "BCA Sem-I",
     "rollNo": "242633",
     "stream": "BCA",
-    "email": "rahulkumar788891@gmail.com",
-    "phone": "7888912579",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -2120,13 +1516,9 @@ export const nssVolunteersData = [
     "name": "RAJEEV KUMAR",
     "fatherName": "GURMEET SINGH",
     "gender": "Male",
-    "dob": "2006-05-05",
     "classYear": "BCA Sem-I",
     "rollNo": "242610",
     "stream": "BCA",
-    "email": "kakasingh69783@gmail.com",
-    "phone": "6283670629",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -2134,13 +1526,9 @@ export const nssVolunteersData = [
     "name": "SATYAM KUMAR",
     "fatherName": "SURJIT SINGH",
     "gender": "Male",
-    "dob": "2006-02-01",
     "classYear": "BCA Sem-I",
     "rollNo": "242614",
     "stream": "BCA",
-    "email": "satyamgym856@gmail.com",
-    "phone": "7508336805",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -2148,13 +1536,9 @@ export const nssVolunteersData = [
     "name": "VIJAY KUMAR",
     "fatherName": "RAJKUMAR SINGH",
     "gender": "Male",
-    "dob": "2004-10-01",
     "classYear": "BCA Sem-I",
     "rollNo": "242623",
     "stream": "BCA",
-    "email": "vkumarsingh212@gmail.com",
-    "phone": "9988491632",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -2162,13 +1546,9 @@ export const nssVolunteersData = [
     "name": "LOVEPREET SINGH",
     "fatherName": "SUKHDARSHAN SINGH",
     "gender": "Male",
-    "dob": "2006-03-24",
     "classYear": "BCA Sem-III",
     "rollNo": "242714",
     "stream": "BCA",
-    "email": "lovepreet60737@gmail.com",
-    "phone": "9814572264",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -2176,13 +1556,9 @@ export const nssVolunteersData = [
     "name": "VIVEK KUMAR",
     "fatherName": "JAI PARKASH",
     "gender": "Male",
-    "dob": "2006-01-06",
     "classYear": "BCA Sem-III",
     "rollNo": "242716",
     "stream": "BCA",
-    "email": "jaip60025@gmail.com",
-    "phone": "9781611417",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -2190,13 +1566,9 @@ export const nssVolunteersData = [
     "name": "VIVEK",
     "fatherName": "DINESH KUMAR",
     "gender": "Male",
-    "dob": "2000-09-09",
     "classYear": "BA Sem-III",
     "rollNo": "240811",
     "stream": "B.A.",
-    "email": "kumarvivek7254@gmail.com",
-    "phone": "7355303674",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -2204,13 +1576,9 @@ export const nssVolunteersData = [
     "name": "HARSHDEEP SINGH",
     "fatherName": "MANPREET SINGH",
     "gender": "Male",
-    "dob": "2003-10-03",
     "classYear": "BSc Non-Med. Sem-III",
     "rollNo": "243003",
     "stream": "B.Sc",
-    "email": "hd3891384@gmail.com",
-    "phone": "7497882209",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -2218,13 +1586,9 @@ export const nssVolunteersData = [
     "name": "Prabhat Yadav",
     "fatherName": "Ram Lakhan Yadav",
     "gender": "Male",
-    "dob": "2004-04-17",
     "classYear": "BA 3rd Year",
     "rollNo": "251437",
     "stream": "B.A.",
-    "email": "Prabhatyaddavvivoy2g@gmail.com",
-    "phone": "78140 55768",
-    "aadhar": "XXXX-XXXX-1369",
     "category": "General"
   },
   {
@@ -2232,13 +1596,9 @@ export const nssVolunteersData = [
     "name": "ROBIN  SINGH",
     "fatherName": "SURESH KUMAR",
     "gender": "Male",
-    "dob": "2006-05-05",
     "classYear": "BA Sem-III",
     "rollNo": "240911",
     "stream": "B.A.",
-    "email": "rs1865184@gmail.com",
-    "phone": "8146939092",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -2246,13 +1606,9 @@ export const nssVolunteersData = [
     "name": "ROHIT KUMAR",
     "fatherName": "RAJPAL",
     "gender": "Male",
-    "dob": "2003-11-14",
     "classYear": "BA Sem-III",
     "rollNo": "240865",
     "stream": "B.A.",
-    "email": "rohitgujjar6197@gmail.com",
-    "phone": "6280246197",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -2260,13 +1616,9 @@ export const nssVolunteersData = [
     "name": "ROHIT KUMAR",
     "fatherName": "RAJENDRA LAL",
     "gender": "Male",
-    "dob": "2004-02-24",
     "classYear": "BA Sem-III",
     "rollNo": "240842",
     "stream": "B.A.",
-    "email": "rohitkumarthenos@gmail.com",
-    "phone": "7717599354",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -2274,13 +1626,9 @@ export const nssVolunteersData = [
     "name": "SAHIL  KUMAR",
     "fatherName": "SANJEEV KUMAR",
     "gender": "Male",
-    "dob": "2006-06-24",
     "classYear": "BA Sem- III",
     "rollNo": "240915",
     "stream": "B.A.",
-    "email": "pardhansahilkumar@gmail.com",
-    "phone": "9896106745",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -2288,13 +1636,9 @@ export const nssVolunteersData = [
     "name": "SAMARJEET SINGH",
     "fatherName": "JAGDIP SINGH",
     "gender": "Male",
-    "dob": "2003-01-08",
     "classYear": "BA Sem-III",
     "rollNo": "240815",
     "stream": "B.A.",
-    "email": "samarjeetsingh7049@gmail.com",
-    "phone": "7626867049",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -2302,13 +1646,9 @@ export const nssVolunteersData = [
     "name": "SAMEER KHAN",
     "fatherName": "IQBAL KHAN",
     "gender": "Male",
-    "dob": "2006-01-31",
     "classYear": "BA Sem-III",
     "rollNo": "240897",
     "stream": "B.A.",
-    "email": "saabkhan3305@gmail.com",
-    "phone": "8872436487",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -2316,13 +1656,9 @@ export const nssVolunteersData = [
     "name": "SUKHCHAIN SINGH",
     "fatherName": "BALBIR SINGH",
     "gender": "Male",
-    "dob": "2006-02-05",
     "classYear": "BA Sem-I",
     "rollNo": "240015",
     "stream": "B.A.",
-    "email": "sukhsandhu2197@gmail.com",
-    "phone": "9592363401",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -2330,13 +1666,9 @@ export const nssVolunteersData = [
     "name": "SHIVANG SHARMA",
     "fatherName": "RAM NIWAS",
     "gender": "Male",
-    "dob": "2005-02-14",
     "classYear": "BA Sem-III",
     "rollNo": "240903",
     "stream": "B.A.",
-    "email": "sshivang955@gmail.com",
-    "phone": "9877146742",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -2344,13 +1676,9 @@ export const nssVolunteersData = [
     "name": "SUDHIR",
     "fatherName": "SHIV SHANKAR",
     "gender": "Male",
-    "dob": "2004-12-07",
     "classYear": "BA Sem-III",
     "rollNo": "240905",
     "stream": "B.A.",
-    "email": "sudhirrajwanshi07@gmail.com",
-    "phone": "7087130371",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -2358,13 +1686,9 @@ export const nssVolunteersData = [
     "name": "UDIT KUMAR",
     "fatherName": "VINOD KUMAR",
     "gender": "Male",
-    "dob": "2007-04-06",
     "classYear": "BA Sem-III",
     "rollNo": "240857",
     "stream": "B.A.",
-    "email": "sudhirkumar@gmail.com",
-    "phone": "9914828192",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -2372,13 +1696,9 @@ export const nssVolunteersData = [
     "name": "VIJAY KUMAR",
     "fatherName": "SOHAN LAL",
     "gender": "Male",
-    "dob": "2004-08-27",
     "classYear": "BA Sem-III",
     "rollNo": "240895",
     "stream": "B.A.",
-    "email": "vijaykashayp109@gmail.com",
-    "phone": "6283252011",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -2386,13 +1706,9 @@ export const nssVolunteersData = [
     "name": "VISHAVJEET",
     "fatherName": "SURINDER PAL",
     "gender": "Male",
-    "dob": "2005-12-30",
     "classYear": "BA Sem-III",
     "rollNo": "240818",
     "stream": "B.A.",
-    "email": "vishugujjar1322@gmail.com",
-    "phone": "9779587697",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -2400,13 +1716,9 @@ export const nssVolunteersData = [
     "name": "AMAN KUMAR",
     "fatherName": "RAM RAJ",
     "gender": "Male",
-    "dob": "2007-07-29",
     "classYear": "BCom Sem-I",
     "rollNo": "242001",
     "stream": "B.Com",
-    "email": "amank86493@gmail.com",
-    "phone": "6283709847",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -2414,13 +1726,9 @@ export const nssVolunteersData = [
     "name": "MANJOT SINGH",
     "fatherName": "SUCHA SINGH",
     "gender": "Male",
-    "dob": "2006-10-11",
     "classYear": "BCom Sem-I",
     "rollNo": "242010",
     "stream": "B.Com",
-    "email": "jassalmanjot61@gmail.com",
-    "phone": "9915850331",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -2428,13 +1736,9 @@ export const nssVolunteersData = [
     "name": "ARYAN DHIMAN",
     "fatherName": "RAM PAL",
     "gender": "Male",
-    "dob": "20 Sept. 2005",
     "classYear": "BCom Sem-III",
     "rollNo": "242103",
     "stream": "B.Com",
-    "email": "palram89984@gmail.com",
-    "phone": "7307388846",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -2442,13 +1746,9 @@ export const nssVolunteersData = [
     "name": "GURPREET SINGH",
     "fatherName": "KARAM SINGH",
     "gender": "Male",
-    "dob": "27 Sept. 2006",
     "classYear": "BCom Sem-III",
     "rollNo": "242111",
     "stream": "B.Com",
-    "email": "gs7029308@gmail.com",
-    "phone": "9588591898",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -2456,13 +1756,9 @@ export const nssVolunteersData = [
     "name": "GURKETAN",
     "fatherName": "RAJ KUMAR",
     "gender": "Male",
-    "dob": "2005-10-02",
     "classYear": "BCom Sem-III",
     "rollNo": "242123",
     "stream": "B.Com",
-    "email": "ketandhiman77@gmail.com",
-    "phone": "8054324169",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -2470,13 +1766,9 @@ export const nssVolunteersData = [
     "name": "JASWINDER SINGH",
     "fatherName": "NARINDER PAL SINGH",
     "gender": "Male",
-    "dob": "2005-05-22",
     "classYear": "BCom Sem-III",
     "rollNo": "242127",
     "stream": "B.Com",
-    "email": "js1069136@gmail.com",
-    "phone": "8146169244",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -2484,13 +1776,9 @@ export const nssVolunteersData = [
     "name": "NITIN KUMAR",
     "fatherName": "BABLU KUMAR",
     "gender": "Male",
-    "dob": "2006-04-01",
     "classYear": "BCom Sem-III",
     "rollNo": "242102",
     "stream": "B.Com",
-    "email": "nitinmehramehra0@gmail.com",
-    "phone": "7973222563",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -2498,13 +1786,9 @@ export const nssVolunteersData = [
     "name": "PRIYANSHU KUMAR",
     "fatherName": "PARMOD KUMAR",
     "gender": "Male",
-    "dob": "2003-10-15",
     "classYear": "BCom Sem-III",
     "rollNo": "242126",
     "stream": "B.Com",
-    "email": "priyanshu8264@gmail.com",
-    "phone": "8264247846",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -2512,13 +1796,9 @@ export const nssVolunteersData = [
     "name": "RAGHUVEER JHA",
     "fatherName": "NITUN JHA",
     "gender": "Male",
-    "dob": "2005-03-15",
     "classYear": "BCom Sem-III",
     "rollNo": "242119",
     "stream": "B.Com",
-    "email": "rjha61075@gmail.com",
-    "phone": "7009753144",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -2526,13 +1806,9 @@ export const nssVolunteersData = [
     "name": "SARBJEET SINGH",
     "fatherName": "GURBACHAN SINGH",
     "gender": "Male",
-    "dob": "2006-06-16",
     "classYear": "BCom Sem-III",
     "rollNo": "242125",
     "stream": "B.Com",
-    "email": "sarbjeetsingh0980@gmail.com",
-    "phone": "7508589027",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -2540,13 +1816,9 @@ export const nssVolunteersData = [
     "name": "SURAJ KUMAR",
     "fatherName": "SURINDER PAL",
     "gender": "Male",
-    "dob": "2006-03-03",
     "classYear": "BCom Sem-III",
     "rollNo": "242107",
     "stream": "B.Com",
-    "email": "raghavsuraj94@gmail.com",
-    "phone": "9878517623",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -2554,13 +1826,9 @@ export const nssVolunteersData = [
     "name": "YASH TYAGI",
     "fatherName": "MANOJ TYAGI",
     "gender": "Male",
-    "dob": "2005-06-04",
     "classYear": "BCom Sem-III",
     "rollNo": "242120",
     "stream": "B.Com",
-    "email": "tyagiyash044@gmail.com",
-    "phone": "7341179253",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -2568,13 +1836,9 @@ export const nssVolunteersData = [
     "name": "AJAY KUMAR",
     "fatherName": "MOHAN LAL",
     "gender": "Male",
-    "dob": "2003-08-16",
     "classYear": "BCom Sem-V",
     "rollNo": "242212",
     "stream": "B.Com",
-    "email": "ajky14578@gmail.com",
-    "phone": "8198005102",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -2582,13 +1846,9 @@ export const nssVolunteersData = [
     "name": "GOURAV",
     "fatherName": "RAHAMDEEN",
     "gender": "Male",
-    "dob": "2004-08-14",
     "classYear": "BCom Sem-V",
     "rollNo": "242210",
     "stream": "B.Com",
-    "email": "gouravkhan760@gmail.com",
-    "phone": "6283102373",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -2596,13 +1856,9 @@ export const nssVolunteersData = [
     "name": "GURPREET SINGH",
     "fatherName": "AMRIK SINGH",
     "gender": "Male",
-    "dob": "2003-03-16",
     "classYear": "BCom Sem-V",
     "rollNo": "242214",
     "stream": "B.Com",
-    "email": "gurpreetsimjal1617@gmail.com",
-    "phone": "7986666899",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -2610,13 +1866,9 @@ export const nssVolunteersData = [
     "name": "NAMAN KUMAR",
     "fatherName": "NARESH KUMAR",
     "gender": "Male",
-    "dob": "2005-01-20",
     "classYear": "BCom Sem-V",
     "rollNo": "242208",
     "stream": "B.Com",
-    "email": "namanatwal18@gmail.com",
-    "phone": "6280869556",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -2624,13 +1876,9 @@ export const nssVolunteersData = [
     "name": "Ashu",
     "fatherName": "Devender Kumar",
     "gender": "Female",
-    "dob": "",
     "classYear": "1st Year",
     "rollNo": "-",
     "stream": "B.A.",
-    "email": "",
-    "phone": "9115727641",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -2638,13 +1886,9 @@ export const nssVolunteersData = [
     "name": "HIMANSHI",
     "fatherName": "VIJAY KUMAR",
     "gender": "Female",
-    "dob": "2006-06-01",
     "classYear": "BCom Sem-I",
     "rollNo": "242076",
     "stream": "B.Com",
-    "email": "himanshi10606@gmail.com",
-    "phone": "9508062079",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -2652,13 +1896,9 @@ export const nssVolunteersData = [
     "name": "KAJAL DEVI",
     "fatherName": "MALKIT SINGH",
     "gender": "Female",
-    "dob": "2007-08-21",
     "classYear": "B.Com Sem -I",
     "rollNo": "242066",
     "stream": "B.Com",
-    "email": "singhmalkeet92636@gmail.com",
-    "phone": "9988716735 &9779392939",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -2666,13 +1906,9 @@ export const nssVolunteersData = [
     "name": "NANDANI YADAV",
     "fatherName": "SHIV RAM YADAV",
     "gender": "Female",
-    "dob": "2006-10-21",
     "classYear": "BCom Sem-I",
     "rollNo": "242080",
     "stream": "B.Com",
-    "email": "yshivram837@gmail.com",
-    "phone": "9501229497",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -2680,13 +1916,9 @@ export const nssVolunteersData = [
     "name": "DALJIT SINGH",
     "fatherName": "NARANG SINGH",
     "gender": "Male",
-    "dob": "2007-05-12",
     "classYear": "BA Sem-I",
     "rollNo": "240120",
     "stream": "B.A.",
-    "email": "ds920816@gmail.com",
-    "phone": "7658840442",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -2694,13 +1926,9 @@ export const nssVolunteersData = [
     "name": "Gurdit Singh",
     "fatherName": "Avtar Singh",
     "gender": "Male",
-    "dob": "2003-08-10",
     "classYear": "BA Sem-I",
     "rollNo": "240184",
     "stream": "B.A.",
-    "email": "guri20597@gmail.com &  gurditsingh @icloud.com",
-    "phone": "6284632668",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -2708,13 +1936,9 @@ export const nssVolunteersData = [
     "name": "SHIVANI",
     "fatherName": "SURESH KUMAR",
     "gender": "Female",
-    "dob": "2007-02-13",
     "classYear": "BCom Sem-I",
     "rollNo": "242060",
     "stream": "B.Com",
-    "email": "shivanimehra6745@gmail.com",
-    "phone": "7717383670",
-    "aadhar": "Verified",
     "category": "BC"
   },
   {
@@ -2722,13 +1946,9 @@ export const nssVolunteersData = [
     "name": "ASHU",
     "fatherName": "ANIL TIWARI",
     "gender": "Female",
-    "dob": "2006-03-25",
     "classYear": "BCom Sem-III",
     "rollNo": "232065",
     "stream": "B.Com",
-    "email": "poojak33g@gmail.com",
-    "phone": "6280203375",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -2736,13 +1956,9 @@ export const nssVolunteersData = [
     "name": "BHUMIKA",
     "fatherName": "LACHMAN SINGH",
     "gender": "Female",
-    "dob": "2006-05-01",
     "classYear": "BCom Sem-III",
     "rollNo": "232071",
     "stream": "B.Com",
-    "email": "rlaxmansingh080@gmail.com",
-    "phone": "6284035860",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -2750,13 +1966,9 @@ export const nssVolunteersData = [
     "name": "KIRAN",
     "fatherName": "KRISHAN SINGH",
     "gender": "Female",
-    "dob": "2005-08-10",
     "classYear": "BCom Sem-III",
     "rollNo": "232083",
     "stream": "B.Com",
-    "email": "kmehakdeep656@gmail.com",
-    "phone": "7986781748",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -2764,13 +1976,9 @@ export const nssVolunteersData = [
     "name": "NASIR ALI",
     "fatherName": "YUSUF",
     "gender": "Male",
-    "dob": "2007-07-07",
     "classYear": "BA Sem-I",
     "rollNo": "240148",
     "stream": "B.A.",
-    "email": "nasiraliali8495@gmail.com",
-    "phone": "9518857078",
-    "aadhar": "Verified",
     "category": "General"
   },
   {
@@ -2778,13 +1986,9 @@ export const nssVolunteersData = [
     "name": "ABHISHEK SINGH",
     "fatherName": "DARSHAN SINGH",
     "gender": "Male",
-    "dob": "2007-04-09",
     "classYear": "BA Sem-I",
     "rollNo": "240167",
     "stream": "B.A.",
-    "email": "sahotaabhishek41@gmail.com",
-    "phone": "9592545204",
-    "aadhar": "Verified",
     "category": "SC"
   },
   {
@@ -2792,13 +1996,9 @@ export const nssVolunteersData = [
     "name": "HARPREET SINGH",
     "fatherName": "CHHELU RAM",
     "gender": "Male",
-    "dob": "2007-08-25",
     "classYear": "BA Sem-I",
     "rollNo": "240017",
     "stream": "B.A.",
-    "email": "balram861320@gmail.com",
-    "phone": "7888365343  & 8727063764",
-    "aadhar": "Verified",
     "category": "SC"
   }
 ];

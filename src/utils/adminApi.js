@@ -118,22 +118,24 @@ export function readFileAsBase64(file) {
 }
 
 /**
- * Uploads an image or PDF file to /api/admin/upload with automatic optimization and validation.
+ * Uploads an image, PDF, Word, Excel, PowerPoint, or Text document to /api/admin/upload.
  */
 export async function uploadFileToServer(file, folder = 'slides', onProgress) {
   if (!file) throw new Error('No file selected.');
 
-  const isPdf = file.type === 'application/pdf' || file.name.toLowerCase().endsWith('.pdf');
-  const isImage = file.type.startsWith('image/') || /\.(jpg|jpeg|png|webp|jfif)$/i.test(file.name);
+  const lowerName = (file.name || '').toLowerCase();
+  const isImage = file.type.startsWith('image/') || /\.(jpg|jpeg|png|webp|jfif|gif)$/i.test(lowerName);
+  const isPdf = file.type === 'application/pdf' || lowerName.endsWith('.pdf');
+  const isDoc = /\.(doc|docx|xls|xlsx|csv|ppt|pptx|txt|rtf)$/i.test(lowerName);
 
-  if (!isPdf && !isImage) {
-    throw new Error('Only JPG, PNG, WEBP images and PDF documents are supported.');
+  if (!isPdf && !isImage && !isDoc) {
+    throw new Error('Supported formats: JPG, PNG, WEBP, PDF, DOC, DOCX, XLS, XLSX, PPT, PPTX, TXT.');
   }
 
   if (onProgress) onProgress(15);
 
   let base64Data;
-  let mimeType = file.type;
+  let mimeType = file.type || 'application/octet-stream';
   let fileName = file.name;
 
   if (isImage) {
@@ -144,10 +146,10 @@ export async function uploadFileToServer(file, folder = 'slides', onProgress) {
     fileName = optimized.fileName;
   } else {
     if (file.size > 65 * 1024 * 1024) {
-      throw new Error('PDF file size exceeds 65 MB limit.');
+      throw new Error('Document file size exceeds 65 MB limit.');
     }
     base64Data = await readFileAsBase64(file);
-    mimeType = 'application/pdf';
+    if (isPdf) mimeType = 'application/pdf';
   }
 
   if (onProgress) onProgress(55);

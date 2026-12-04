@@ -8,6 +8,7 @@ export const CmsProvider = ({ children }) => {
     slides: initialCmsData.slides.filter((s) => s.isActive !== false),
     prospectuses: initialCmsData.prospectuses,
     notices: initialCmsData.notices.filter((n) => n.status === 'published'),
+    studentNotices: (initialCmsData.studentNotices || []).filter((n) => n.status === 'published'),
     gallery: initialCmsData.gallery,
     loaded: false
   });
@@ -21,6 +22,9 @@ export const CmsProvider = ({ children }) => {
         slides: Array.isArray(data.slides) ? data.slides : initialCmsData.slides,
         prospectuses: Array.isArray(data.prospectuses) ? data.prospectuses : initialCmsData.prospectuses,
         notices: Array.isArray(data.notices) ? data.notices : initialCmsData.notices,
+        studentNotices: Array.isArray(data.studentNotices)
+          ? data.studentNotices
+          : initialCmsData.studentNotices || [],
         gallery: Array.isArray(data.gallery) ? data.gallery : initialCmsData.gallery,
         loaded: true
       });
@@ -47,6 +51,7 @@ export const useCms = () => {
       slides: initialCmsData.slides,
       prospectuses: initialCmsData.prospectuses,
       notices: initialCmsData.notices,
+      studentNotices: initialCmsData.studentNotices || [],
       gallery: initialCmsData.gallery,
       loaded: false,
       refreshCms: () => {}

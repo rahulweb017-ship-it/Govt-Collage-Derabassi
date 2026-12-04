@@ -420,16 +420,16 @@ const AishePage = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2">
             <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200 flex items-start gap-4">
               <div className="w-12 h-12 rounded-2xl bg-[#0C1D3F] text-white flex items-center justify-center font-black text-lg shrink-0">
-                S
+                M
               </div>
               <div className="space-y-1">
                 <span className="text-[11px] font-bold text-[#5C6225] uppercase tracking-wider block">
-                  Institutional Nodal Officer
+                  RUSA / PM-USHA &amp; AISHE Committee
                 </span>
-                <h3 className="font-bold text-base text-[#0C1D3F]">Smt. Salony</h3>
-                <p className="text-xs text-slate-500">Assistant Professor & In-charge, AISHE Cell</p>
+                <h3 className="font-bold text-base text-[#0C1D3F]">Shri Manjot Singh</h3>
+                <p className="text-xs text-slate-500">AISHE Cell Coordinator, Government College Dera Bassi</p>
                 <p className="text-xs text-slate-600 mt-2 leading-relaxed">
-                  Steering data uploading across survey cycles 2021-22, 2022-23, 2023-24, and 2024-25, ensuring zero-discrepancy reporting to the Ministry.
+                  Coordinating institutional statistical audit, DCF-II verification, and timely reporting to the Ministry of Education AISHE Portal.
                 </p>
               </div>
             </div>

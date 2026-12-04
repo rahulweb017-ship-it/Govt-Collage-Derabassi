@@ -614,7 +614,7 @@ export default function DepartmentsPage() {
 
       </section>
 
-      {/* 4. LARGE REAL GCD CAMPUS / LAB HERO WITH "Learn. Explore. Discover." */}
+      {/* 4. LARGE REAL GCDB CAMPUS / LAB HERO WITH "Learn. Explore. Discover." */}
       <section className="py-12 sm:py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="relative rounded-3xl overflow-hidden bg-[#0C1D3F] text-white shadow-2xl border-2 border-slate-200">
           

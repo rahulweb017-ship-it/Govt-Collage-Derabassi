@@ -69,8 +69,8 @@ const itPillars = [
 ];
 
 const itCommittee = [
-  { name: 'Smt. Simratjeet Kaur', role: 'Computer Website / E-Learning / E-Resource' },
-  { name: 'Shri Ravinderjeet', role: 'Computer Website / E-Learning / E-Resource' },
+  { name: 'Smt. Simratjit Kaur', role: 'Computer Website / E-Learning / E-Resource' },
+  { name: 'Shri Ravinder jeet', role: 'Computer Website / E-Learning / E-Resource' },
   { name: 'Smt. Tarandeep Kaur', role: 'Computer Website / E-Learning / E-Resource' },
   { name: 'Dr. Nancy', role: 'Computer Website / E-Learning / E-Resource' }
 ];

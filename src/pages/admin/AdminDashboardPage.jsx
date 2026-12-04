@@ -20,7 +20,8 @@ import {
   ArrowRight,
   Lock,
   Radio,
-  Star
+  Star,
+  BellRing
 } from 'lucide-react';
 import {
   apiRequest,
@@ -33,9 +34,11 @@ import SliderManager from './modules/SliderManager';
 import GalleryManager from './modules/GalleryManager';
 import ProspectusManager from './modules/ProspectusManager';
 import NoticeManager from './modules/NoticeManager';
+import StudentNoticeManager from './modules/StudentNoticeManager';
 
 const navModules = [
   { id: 'overview', label: 'Dashboard Overview', icon: LayoutDashboard },
+  { id: 'student-notices', label: 'Student Notices', icon: BellRing, badgeKey: 'studentNotices', isRedHighlight: true },
   { id: 'slider', label: 'Homepage Slider', icon: Layers, badgeKey: 'slides' },
   { id: 'gallery', label: 'Gallery Management', icon: ImageIcon, badgeKey: 'gallery' },
   { id: 'prospectus', label: 'Prospectus Archive', icon: FileText, badgeKey: 'prospectuses' },
@@ -64,6 +67,7 @@ const AdminDashboardPage = () => {
     gallery: [],
     prospectuses: [],
     notices: [],
+    studentNotices: [],
     activityLog: []
   });
 
@@ -99,6 +103,7 @@ const AdminDashboardPage = () => {
         gallery: data.gallery || [],
         prospectuses: data.prospectuses || [],
         notices: data.notices || [],
+        studentNotices: data.studentNotices || [],
         activityLog: data.activityLog || []
       });
       await refreshCms();
@@ -176,11 +181,16 @@ const AdminDashboardPage = () => {
     (n) => n.status === 'published' && n.showInTicker && (!n.expiryDate || n.expiryDate >= todayStr)
   ).length;
 
+  const publishedStudentNoticesCount = (dbState.studentNotices || []).filter(
+    (n) => n.status === 'published' && (!n.expiryDate || n.expiryDate >= todayStr)
+  ).length;
+
   const badgeCounts = {
     slides: `${activeSlidesCount}/${dbState.slides.length}`,
     gallery: dbState.gallery.length,
     prospectuses: dbState.prospectuses.length,
-    notices: publishedNoticesCount
+    notices: publishedNoticesCount,
+    studentNotices: publishedStudentNoticesCount
   };
 
   if (loading) {
@@ -296,9 +306,11 @@ const AdminDashboardPage = () => {
                   {mod.badgeKey && (
                     <span
                       className={`text-[10px] font-black px-2 py-0.5 rounded-full ${
-                        isActive
-                          ? 'bg-[#0C1D3F] text-[#CAD182]'
-                          : 'bg-white/10 text-slate-200'
+                        mod.isRedHighlight
+                          ? 'bg-red-600 text-white'
+                          : isActive
+                            ? 'bg-[#0C1D3F] text-[#CAD182]'
+                            : 'bg-white/10 text-slate-200'
                       }`}
                     >
                       {badgeCounts[mod.badgeKey]}
@@ -428,6 +440,13 @@ const AdminDashboardPage = () => {
                   >
                     <Megaphone size={14} className="text-[#CAD182]" />
                     <span>Post Notice</span>
+                  </button>
+                  <button
+                    onClick={() => handleQuickAction('student-notices')}
+                    className="flex items-center justify-center gap-2 bg-red-600 hover:bg-red-700 text-white font-bold text-xs px-4 py-3 rounded-xl shadow cursor-pointer col-span-2"
+                  >
+                    <BellRing size={14} />
+                    <span>+ Post Student Notice (Red Badge Board)</span>
                   </button>
                 </div>
               </div>
@@ -602,6 +621,26 @@ const AdminDashboardPage = () => {
                         Manage Notices →
                       </button>
                     </div>
+
+                    <div className="p-4 rounded-2xl bg-red-50/70 border border-red-200 flex items-center justify-between gap-4">
+                      <div>
+                        <div className="text-sm font-bold text-[#0C1D3F] flex items-center gap-2 flex-wrap">
+                          <span>5. Student Notices Board (Homepage Section 2)</span>
+                          <span className="text-[10px] font-black uppercase bg-red-600 text-white px-2 py-0.5 rounded-full">
+                            Red Badge
+                          </span>
+                        </div>
+                        <p className="text-xs text-slate-600 mt-0.5">
+                          {publishedStudentNoticesCount} live student notices displayed beside Admissions Open (JPG, PNG, PDF, Word).
+                        </p>
+                      </div>
+                      <button
+                        onClick={() => setActiveTab('student-notices')}
+                        className="shrink-0 bg-red-600 hover:bg-red-700 text-white text-xs font-bold px-3.5 py-2 rounded-xl cursor-pointer"
+                      >
+                        Manage Student Notices →
+                      </button>
+                    </div>
                   </div>
                 </div>
 
@@ -691,6 +730,19 @@ const AdminDashboardPage = () => {
           {activeTab === 'notices' && (
             <NoticeManager
               notices={dbState.notices}
+              onReload={loadDashboardData}
+              showToast={showToast}
+              openModalAutomatically={autoOpenModal}
+              clearAutoModal={() => setAutoOpenModal(false)}
+            />
+          )}
+
+          {/* ===============================================================
+              TAB 4B: STUDENT NOTICES MANAGEMENT (HOMEPAGE RED BADGE BOARD)
+          =============================================================== */}
+          {activeTab === 'student-notices' && (
+            <StudentNoticeManager
+              studentNotices={dbState.studentNotices}
               onReload={loadDashboardData}
               showToast={showToast}
               openModalAutomatically={autoOpenModal}

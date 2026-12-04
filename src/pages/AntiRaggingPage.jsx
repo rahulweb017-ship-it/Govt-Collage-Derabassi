@@ -228,7 +228,7 @@ const AntiRaggingPage = () => {
                 <CheckCircle className="text-emerald-600 w-12 h-12 mx-auto mb-2" />
                 <h4 className="text-base font-bold text-emerald-900">Grievance Registered Successfully</h4>
                 <p className="text-xs text-emerald-700 mt-1 max-w-md mx-auto">
-                  Your reference ID is <strong>GCD-AR-{Math.floor(100000 + Math.random() * 900000)}</strong>. The Anti-Ragging Squad will review and initiate inquiry immediately.
+                  Your reference ID is <strong>GCDB-AR-{Math.floor(100000 + Math.random() * 900000)}</strong>. The Anti-Ragging Squad will review and initiate inquiry immediately.
                 </p>
                 <button
                   onClick={() => setComplaintSubmitted(false)}

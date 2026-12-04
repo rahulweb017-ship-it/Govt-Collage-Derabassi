@@ -51,12 +51,12 @@ const iicObjectives = [
 ];
 
 const iicCommitteeMembers = [
-  { en: 'Shri Anshul Bhatia', pa: 'ਸ੍ਰੀ ਅੰਸ਼ੁਲ ਭਾਟੀਆ' },
+  { en: 'Dr. Prabhjot Kaur', pa: 'ਡਾ. ਪ੍ਰਭਜੋਤ ਕੌਰ', role: 'President' },
+  { en: 'Smt. Kanu Garg', pa: 'ਸ੍ਰੀਮਤੀ ਕਨੂੰ ਗਰਗ', role: 'Vice President' },
+  { en: 'Shri Anshul Bhatia', pa: 'ਸ੍ਰੀ ਅੰਸ਼ੁਲ ਭਾਟੀਆ', role: 'Convener' },
   { en: 'Smt. Bhawna', pa: 'ਸ੍ਰੀਮਤੀ ਭਾਵਨਾ' },
-  { en: 'Dr. Prabhjot Kaur', pa: 'ਡਾ. ਪ੍ਰਭਜੋਤ ਕੌਰ' },
   { en: 'Dr. Sumita Katoch', pa: 'ਡਾ. ਸੁਮਿਤਾ ਕਟੋਚ' },
   { en: 'Dr. Nancy', pa: 'ਡਾ. ਨੈਨਸੀ' },
-  { en: 'Smt. Kanu Garg', pa: 'ਸ੍ਰੀਮਤੀ ਕਨੂੰ ਗਰਗ' },
   { en: 'Dr. Harvinder Kaur', pa: 'ਡਾ. ਹਰਵਿੰਦਰ ਕੌਰ' },
   { en: 'Dr. Gurpreet Kaur', pa: 'ਡਾ. ਗੁਰਪ੍ਰੀਤ ਕੌਰ' },
   { en: 'Smt. Shweta Kharbanda', pa: 'ਸ੍ਰੀਮਤੀ ਸ਼ਵੇਤਾ ਖਰਬੰਦਾ' },
@@ -261,14 +261,25 @@ export default function IicCellPage() {
             {iicCommitteeMembers.map((member, idx) => (
               <div
                 key={idx}
-                className="flex items-center gap-3 p-3.5 rounded-2xl bg-[#FAF9F5] border border-slate-200/80 hover:border-[#b1ba61] transition-colors"
+                className={`flex items-center gap-3 p-3.5 rounded-2xl border transition-colors ${
+                  member.role
+                    ? 'bg-[#F7F8F0] border-[#b1ba61] shadow-2xs'
+                    : 'bg-[#FAF9F5] border-slate-200/80 hover:border-[#b1ba61]'
+                }`}
               >
                 <span className="w-7 h-7 rounded-full bg-[#0C1D3F] text-[#CAD182] text-xs font-black flex items-center justify-center shrink-0">
                   {idx + 1}
                 </span>
                 <div className="min-w-0">
-                  <div className="text-sm font-black text-[#0C1D3F] truncate">{member.en}</div>
-                  <div className="font-gurmukhi text-xs text-slate-500 truncate">{member.pa}</div>
+                  <div className="text-sm font-black text-[#0C1D3F] leading-snug">
+                    {member.en}
+                    {member.role && (
+                      <span className="ml-1.5 inline-block text-[10px] font-black uppercase tracking-wider bg-[#0C1D3F] text-[#CAD182] px-2 py-0.5 rounded-md align-middle">
+                        {member.role}
+                      </span>
+                    )}
+                  </div>
+                  <div className="font-gurmukhi text-xs text-slate-500 truncate mt-0.5">{member.pa}</div>
                 </div>
               </div>
             ))}

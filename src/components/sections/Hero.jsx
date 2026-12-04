@@ -125,7 +125,7 @@ const Hero = () => {
       </div>
 
       {/* 2. MAIN PURE VISUAL SLIDER CONTAINER */}
-      <div className="relative w-full aspect-[2.2/1] sm:aspect-[2.35/1] md:aspect-[2.45/1] lg:aspect-[2.5/1] min-h-[220px] max-h-[820px] overflow-hidden bg-slate-900">
+      <div className="relative w-full aspect-[1.55/1] sm:aspect-[2.15/1] md:aspect-[2.35/1] lg:aspect-[2.5/1] min-h-[270px] sm:min-h-[340px] md:min-h-[400px] max-h-[820px] overflow-hidden bg-slate-900">
         {slides.map((slide, index) => {
           const isActive = index === currentSlide;
           const isCustom = slide.type === 'custom';
@@ -151,35 +151,35 @@ const Hero = () => {
 
               {/* THEME 1: NAVY & GOLD (CONVOCATION STYLE) */}
               {isCustom && theme === 'navy-gold' && (
-                <div className="absolute inset-0 z-20 flex items-center">
-                  <div className="absolute inset-0 bg-gradient-to-r from-[#001433]/85 via-[#001433]/60 sm:via-transparent to-transparent pointer-events-none sm:hidden" />
+                <div className="absolute inset-0 z-20 flex items-center pb-8 sm:pb-6">
+                  <div className="absolute inset-0 bg-gradient-to-r from-[#001433]/90 via-[#001433]/70 sm:via-transparent to-transparent pointer-events-none sm:hidden" />
 
-                  <div className="relative z-10 w-full pl-5 sm:pl-8 md:pl-10 lg:pl-14 pr-4">
-                    <div className="max-w-[72%] sm:max-w-[42%] md:max-w-[34%] lg:max-w-[28%] space-y-1 sm:space-y-2.5 md:space-y-3.5 lg:space-y-4">
+                  <div className="relative z-10 w-full pl-12 sm:pl-16 md:pl-16 lg:pl-20 pr-12 sm:pr-6">
+                    <div className="max-w-full sm:max-w-[56%] md:max-w-[48%] lg:max-w-[44%] xl:max-w-[36%] space-y-2 sm:space-y-3 md:space-y-3.5 lg:space-y-4">
                       {slide.eyebrow && (
                         <div className="flex items-center gap-1.5 sm:gap-2">
                           <span className="w-5 sm:w-10 h-[2.5px] sm:h-[3px] bg-[#D4AF37] rounded-full shrink-0" />
-                          <span className="text-[7.5px] sm:text-[9.5px] md:text-xs lg:text-[12.5px] font-black uppercase tracking-[0.16em] text-[#E5C07B] whitespace-nowrap">
+                          <span className="text-[9px] sm:text-[10px] md:text-xs lg:text-[12.5px] font-black uppercase tracking-[0.14em] sm:tracking-[0.16em] text-[#E5C07B] truncate">
                             {slide.eyebrow}
                           </span>
                         </div>
                       )}
 
-                      <div className="space-y-0 tracking-[-0.03em] leading-[0.96]">
+                      <div className="space-y-1 sm:space-y-1.5 md:space-y-2 tracking-[-0.02em] leading-[1.16]">
                         {slide.headingLine1 && (
-                          <div className="text-xl sm:text-3xl md:text-4xl lg:text-[52px] font-black text-white">
+                          <div className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-[52px] font-black text-white">
                             {slide.headingLine1}
                           </div>
                         )}
                         {slide.headingLine2 && (
-                          <div className="text-xl sm:text-3xl md:text-4xl lg:text-[52px] font-black text-[#D4AF37]">
+                          <div className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-[52px] font-black text-[#D4AF37]">
                             {slide.headingLine2}
                           </div>
                         )}
                       </div>
 
                       {slide.description && (
-                        <p className="text-[8px] sm:text-xs md:text-sm lg:text-[15px] text-slate-100 font-medium leading-[1.3] sm:leading-[1.4]">
+                        <p className="text-[11px] sm:text-xs md:text-sm lg:text-[15px] text-slate-100 font-medium leading-[1.4] line-clamp-2 sm:line-clamp-none">
                           {slide.description}
                         </p>
                       )}
@@ -188,16 +188,16 @@ const Hero = () => {
                         {slide.primaryBtnText && (
                           <CtaButton
                             href={slide.primaryBtnLink || '#academics'}
-                            className="inline-flex items-center justify-center gap-1.5 sm:gap-2 px-3 sm:px-5 py-1.5 sm:py-2.5 rounded-lg sm:rounded-xl text-[8px] sm:text-xs md:text-sm font-bold text-[#0C1D3F] bg-[#D4AF37] hover:bg-[#E5C07B] shadow-md hover:shadow-lg transition-all duration-200 active:scale-95"
+                            className="inline-flex items-center justify-center gap-1.5 sm:gap-2 px-3 sm:px-5 py-1.5 sm:py-2.5 rounded-lg sm:rounded-xl text-[10px] sm:text-xs md:text-sm font-bold text-[#0C1D3F] bg-[#D4AF37] hover:bg-[#E5C07B] shadow-md hover:shadow-lg transition-all duration-200 active:scale-95"
                           >
                             <span>{slide.primaryBtnText}</span>
-                            <span className="font-sans font-bold text-[9px] sm:text-xs">→</span>
+                            <span className="font-sans font-bold text-[10px] sm:text-xs">→</span>
                           </CtaButton>
                         )}
                         {slide.secondaryBtnText && (
                           <CtaButton
                             href={slide.secondaryBtnLink || '/about/history'}
-                            className="inline-flex items-center justify-center px-3 sm:px-5 py-1.5 sm:py-2.5 rounded-lg sm:rounded-xl text-[8px] sm:text-xs md:text-sm font-bold text-white bg-white/10 hover:bg-white/20 border border-white/40 backdrop-blur-xs shadow-sm transition-all duration-200 active:scale-95"
+                            className="inline-flex items-center justify-center px-3 sm:px-5 py-1.5 sm:py-2.5 rounded-lg sm:rounded-xl text-[10px] sm:text-xs md:text-sm font-bold text-white bg-white/10 hover:bg-white/20 border border-white/40 backdrop-blur-xs shadow-sm transition-all duration-200 active:scale-95"
                           >
                             <span>{slide.secondaryBtnText}</span>
                           </CtaButton>
@@ -210,43 +210,45 @@ const Hero = () => {
 
               {/* THEME 2: LIGHT & OLIVE (CELEBRATING BRIGHT FUTURES STYLE) */}
               {isCustom && theme === 'light-olive' && (
-                <div className="absolute inset-0 z-20 flex items-center">
-                  <div className="w-full pl-5 sm:pl-10 md:pl-14 lg:pl-18 pr-4">
-                    <div className="max-w-[62%] sm:max-w-[50%] md:max-w-[42%] lg:max-w-[36%] space-y-1 sm:space-y-2.5 md:space-y-3.5 lg:space-y-4">
+                <div className="absolute inset-0 z-20 flex items-center pb-8 sm:pb-6">
+                  <div className="absolute inset-0 bg-gradient-to-r from-[#FAF9F5]/92 via-[#FAF9F5]/75 to-transparent pointer-events-none sm:hidden" />
+
+                  <div className="relative z-10 w-full pl-12 sm:pl-16 md:pl-16 lg:pl-20 pr-12 sm:pr-6">
+                    <div className="max-w-full sm:max-w-[54%] md:max-w-[46%] lg:max-w-[40%] space-y-2 sm:space-y-3 md:space-y-3.5 lg:space-y-4">
                       {slide.eyebrow && (
                         <div className="flex items-center gap-1.5 sm:gap-2.5">
-                          <span className="w-6 sm:w-12 h-[2.5px] sm:h-[3.5px] bg-[#62751D] rounded-full shrink-0" />
-                          <span className="text-[7px] sm:text-[10px] md:text-xs lg:text-[13px] font-black uppercase tracking-[0.14em] sm:tracking-[0.18em] text-[#0A1C3E] whitespace-nowrap">
+                          <span className="w-5 sm:w-10 h-[2.5px] sm:h-[3px] bg-[#62751D] rounded-full shrink-0" />
+                          <span className="text-[9px] sm:text-[10px] md:text-xs lg:text-[13px] font-black uppercase tracking-[0.12em] sm:tracking-[0.16em] text-[#0A1C3E] truncate">
                             {slide.eyebrow}
                           </span>
-                          <span className="w-6 sm:w-12 h-[1.5px] sm:h-[2px] bg-[#758280] rounded-full shrink-0" />
+                          <span className="hidden sm:inline-block w-8 h-[2px] bg-[#758280] rounded-full shrink-0" />
                         </div>
                       )}
 
-                      <div className="space-y-0 tracking-[-0.03em] leading-[0.96]">
+                      <div className="space-y-1 sm:space-y-1.5 md:space-y-2 tracking-[-0.02em] leading-[1.16]">
                         {slide.headingLine1 && (
-                          <div className="text-xl sm:text-4xl md:text-5xl lg:text-[62px] font-black text-[#0A1C3E]">
+                          <div className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-[58px] font-black text-[#0A1C3E]">
                             {slide.headingLine1}
                           </div>
                         )}
                         {slide.headingLine2 && (
-                          <div className="text-xl sm:text-4xl md:text-5xl lg:text-[62px] font-black text-[#62751D]">
+                          <div className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-[58px] font-black text-[#62751D]">
                             {slide.headingLine2}
                           </div>
                         )}
                       </div>
 
                       {slide.description && (
-                        <p className="text-[8px] sm:text-xs md:text-sm lg:text-[16px] text-[#0B1E43] font-medium leading-[1.3] sm:leading-[1.4] max-w-sm sm:max-w-md">
+                        <p className="text-[11px] sm:text-xs md:text-sm lg:text-[16px] text-[#0B1E43] font-medium leading-[1.4] max-w-sm sm:max-w-md line-clamp-2 sm:line-clamp-none">
                           {slide.description}
                         </p>
                       )}
 
-                      <div className="flex items-center gap-2 sm:gap-3.5 pt-0.5 sm:pt-1.5">
+                      <div className="flex flex-wrap items-center gap-2 sm:gap-3.5 pt-0.5 sm:pt-1.5">
                         {slide.primaryBtnText && (
                           <CtaButton
                             href={slide.primaryBtnLink || '#campus-life'}
-                            className="inline-flex items-center justify-center gap-1.5 sm:gap-2 px-3 sm:px-6 py-1.5 sm:py-3 rounded-lg sm:rounded-xl text-[8.5px] sm:text-xs md:text-sm lg:text-base font-bold text-white bg-[#62751D] hover:bg-[#506015] shadow-md hover:shadow-lg transition-all duration-200 active:scale-95"
+                            className="inline-flex items-center justify-center gap-1.5 sm:gap-2 px-3 sm:px-5 py-1.5 sm:py-2.5 rounded-lg sm:rounded-xl text-[10px] sm:text-xs md:text-sm font-bold text-white bg-[#62751D] hover:bg-[#506015] shadow-md hover:shadow-lg transition-all duration-200 active:scale-95"
                           >
                             <span>{slide.primaryBtnText}</span>
                             <span className="font-sans font-bold text-[10px] sm:text-sm">→</span>
@@ -255,7 +257,7 @@ const Hero = () => {
                         {slide.secondaryBtnText && (
                           <CtaButton
                             href={slide.secondaryBtnLink || '/about/history'}
-                            className="inline-flex items-center justify-center px-3 sm:px-6 py-1.5 sm:py-3 rounded-lg sm:rounded-xl text-[8.5px] sm:text-xs md:text-sm lg:text-base font-bold text-[#0A1C3E] bg-white border-2 border-[#0A1C3E] hover:bg-slate-50 shadow-sm hover:shadow-md transition-all duration-200 active:scale-95"
+                            className="inline-flex items-center justify-center px-3 sm:px-5 py-1.5 sm:py-2.5 rounded-lg sm:rounded-xl text-[10px] sm:text-xs md:text-sm font-bold text-[#0A1C3E] bg-white border-2 border-[#0A1C3E] hover:bg-slate-50 shadow-sm hover:shadow-md transition-all duration-200 active:scale-95"
                           >
                             <span>{slide.secondaryBtnText}</span>
                           </CtaButton>
@@ -268,33 +270,33 @@ const Hero = () => {
 
               {/* THEME 3: DARK OVERLAY (UNIVERSAL PHOTO OVERLAY) */}
               {isCustom && theme === 'dark-overlay' && (
-                <div className="absolute inset-0 z-20 flex items-center bg-gradient-to-r from-[#0C1D3F]/90 via-[#0C1D3F]/65 to-transparent">
-                  <div className="relative z-10 w-full pl-5 sm:pl-10 md:pl-14 lg:pl-18 pr-4">
-                    <div className="max-w-[75%] sm:max-w-[52%] md:max-w-[44%] lg:max-w-[38%] space-y-1 sm:space-y-2.5 md:space-y-3.5 lg:space-y-4">
+                <div className="absolute inset-0 z-20 flex items-center pb-8 sm:pb-6 bg-gradient-to-r from-[#0C1D3F]/90 via-[#0C1D3F]/65 to-transparent">
+                  <div className="relative z-10 w-full pl-12 sm:pl-16 md:pl-16 lg:pl-20 pr-12 sm:pr-6">
+                    <div className="max-w-full sm:max-w-[54%] md:max-w-[46%] lg:max-w-[40%] space-y-2 sm:space-y-3 md:space-y-3.5 lg:space-y-4">
                       {slide.eyebrow && (
                         <div className="flex items-center gap-1.5 sm:gap-2">
-                          <span className="w-6 sm:w-10 h-[2.5px] sm:h-[3px] bg-[#CAD182] rounded-full shrink-0" />
-                          <span className="text-[7.5px] sm:text-[10px] md:text-xs lg:text-[13px] font-black uppercase tracking-[0.16em] text-[#CAD182] whitespace-nowrap">
+                          <span className="w-5 sm:w-10 h-[2.5px] sm:h-[3px] bg-[#CAD182] rounded-full shrink-0" />
+                          <span className="text-[9px] sm:text-[10px] md:text-xs lg:text-[13px] font-black uppercase tracking-[0.14em] sm:tracking-[0.16em] text-[#CAD182] truncate">
                             {slide.eyebrow}
                           </span>
                         </div>
                       )}
 
-                      <div className="space-y-0 tracking-[-0.03em] leading-[0.96]">
+                      <div className="space-y-1 sm:space-y-1.5 md:space-y-2 tracking-[-0.02em] leading-[1.16]">
                         {slide.headingLine1 && (
-                          <div className="text-xl sm:text-4xl md:text-5xl lg:text-[56px] font-black text-white">
+                          <div className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-[54px] font-black text-white">
                             {slide.headingLine1}
                           </div>
                         )}
                         {slide.headingLine2 && (
-                          <div className="text-xl sm:text-4xl md:text-5xl lg:text-[56px] font-black text-[#CAD182]">
+                          <div className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-[54px] font-black text-[#CAD182]">
                             {slide.headingLine2}
                           </div>
                         )}
                       </div>
 
                       {slide.description && (
-                        <p className="text-[8px] sm:text-xs md:text-sm lg:text-[15px] text-slate-100 font-medium leading-[1.3] sm:leading-[1.4]">
+                        <p className="text-[11px] sm:text-xs md:text-sm lg:text-[15px] text-slate-100 font-medium leading-[1.4] line-clamp-2 sm:line-clamp-none">
                           {slide.description}
                         </p>
                       )}
@@ -303,7 +305,7 @@ const Hero = () => {
                         {slide.primaryBtnText && (
                           <CtaButton
                             href={slide.primaryBtnLink || '#academics'}
-                            className="inline-flex items-center justify-center gap-1.5 sm:gap-2 px-3 sm:px-5 py-1.5 sm:py-2.5 rounded-lg sm:rounded-xl text-[8px] sm:text-xs md:text-sm font-bold text-[#0C1D3F] bg-[#CAD182] hover:bg-[#b5bd65] shadow-md transition-all"
+                            className="inline-flex items-center justify-center gap-1.5 sm:gap-2 px-3 sm:px-5 py-1.5 sm:py-2.5 rounded-lg sm:rounded-xl text-[10px] sm:text-xs md:text-sm font-bold text-[#0C1D3F] bg-[#CAD182] hover:bg-[#b5bd65] shadow-md transition-all"
                           >
                             <span>{slide.primaryBtnText}</span>
                             <span>→</span>
@@ -312,7 +314,7 @@ const Hero = () => {
                         {slide.secondaryBtnText && (
                           <CtaButton
                             href={slide.secondaryBtnLink || '/about/history'}
-                            className="inline-flex items-center justify-center px-3 sm:px-5 py-1.5 sm:py-2.5 rounded-lg sm:rounded-xl text-[8px] sm:text-xs md:text-sm font-bold text-white bg-white/10 hover:bg-white/20 border border-white/40 backdrop-blur-xs transition-all"
+                            className="inline-flex items-center justify-center px-3 sm:px-5 py-1.5 sm:py-2.5 rounded-lg sm:rounded-xl text-[10px] sm:text-xs md:text-sm font-bold text-white bg-white/10 hover:bg-white/20 border border-white/40 backdrop-blur-xs transition-all"
                           >
                             <span>{slide.secondaryBtnText}</span>
                           </CtaButton>

@@ -72,7 +72,7 @@ export default function PlacementPage() {
       pdfUrl: '/documents/placement/placed_student_list_2018-19.pdf',
       externalUrl: 'https://gcderabassi.ac.in/Uploads/placement/placed%20student%20list%202018-19.pdf',
       badge: 'Verified Record',
-      description: 'Historical archive of successful alumni recruited into public and private sector organizations following course completion at GCD.'
+      description: 'Historical archive of successful alumni recruited into public and private sector organizations following course completion at GCDB.'
     }
   ];
 
@@ -256,7 +256,7 @@ export default function PlacementPage() {
                       Hands-On Education
                     </span>
                     <h4 className="text-sm font-bold text-white leading-snug">
-                      Practical Computer Lab Training & IT Skill Workshops at GCD
+                      Practical Computer Lab Training & IT Skill Workshops at GCDB
                     </h4>
                   </div>
                 </div>
@@ -529,7 +529,7 @@ export default function PlacementPage() {
                 <Award size={36} className="text-[#CAD182] mx-auto mb-3" />
                 <h4 className="text-base font-bold text-white mb-1">Academic Continuation</h4>
                 <p className="text-xs text-slate-300 leading-relaxed">
-                  Reflecting the strong foundation built by GCD faculty across languages, sciences, commerce, and humanities.
+                  Reflecting the strong foundation built by GCDB faculty across languages, sciences, commerce, and humanities.
                 </p>
                 <div className="mt-4 pt-4 border-t border-white/10 text-[11px] text-[#CAD182] font-semibold">
                   Record Verified

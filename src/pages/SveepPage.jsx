@@ -116,35 +116,23 @@ const SveepPage = () => {
     {
       src: "/images/sveep/sveep_image_2.jpeg",
       title: "Punjabi Jagran Press Coverage: Special Voter Camp",
-      caption: "Newspaper clipping: 'ਵਿਦਿਆਰਥੀਆਂ ਨੂੰ ਵੋਟ ਦੀ ਮਹੱਤਤਾ ਬਾਰੇ ਕੀਤਾ ਜਾਗਰੂਕ' — Chief Guest Smt. Prabhjot Kaur (Chairperson, District Planning Board Mohali), Principal Smt. Vinita Rao, SVEEP Convener Dr. Prabhjot, and Shri Sunil Kumar addressing students.",
+      caption: "Newspaper clipping: 'ਵਿਦਿਆਰਥੀਆਂ ਨੂੰ ਵੋਟ ਦੀ ਮਹੱਤਤਾ ਬਾਰੇ ਕੀਤਾ ਜਾਗਰੂਕ' — Press coverage of the special SVEEP voter awareness camp organized at Government College, Dera Bassi.",
       tag: "Press Report"
     }
   ];
 
   const leadershipTeam = [
     {
-      name: "Smt. Vinita Rao",
-      role: "Principal & Institutional Patron",
-      affiliation: "Government College, Dera Bassi",
-      note: "Presided over the SVEEP voter campaigns, guiding students on constitutional ethics and their vital role as young democratic decision-makers."
-    },
-    {
-      name: "Smt. Prabhjot Kaur",
-      role: "Chief Guest & Chairperson",
-      affiliation: "District Planning Board, SAS Nagar (Mohali)",
-      note: "Distinguished guest who addressed students on the transformative power of voting and welfare schemes available to registered youth upon reaching 18."
+      name: "Dr. Prabhjot Kaur",
+      pa: "ਡਾ. ਪ੍ਰਭਜੋਤ ਕੌਰ",
+      role: "Convenor, SVEEP Committee",
+      affiliation: "Government College, Dera Bassi"
     },
     {
       name: "Shri Sunil Kumar",
+      pa: "ਸ੍ਰੀ ਸੁਨੀਲ ਕੁਮਾਰ",
       role: "Member, SVEEP Committee",
-      affiliation: "Government College, Dera Bassi",
-      note: "Guides students through online voter portal procedures, Form 6 verification, and Chunavi Pathshala sessions."
-    },
-    {
-      name: "Dr. Navin",
-      role: "Faculty & Stage Coordinator",
-      affiliation: "Government College, Dera Bassi",
-      note: "Coordinated proceedings for the special voter registration camps and interactive electoral literacy conclaves."
+      affiliation: "Government College, Dera Bassi"
     }
   ];
 
@@ -227,7 +215,7 @@ const SveepPage = () => {
               >
                 <img 
                   src="/images/sveep/sveep_image_3.jpeg" 
-                  alt="SVEEP Awareness Session at GCD" 
+                  alt="SVEEP Awareness Session at GCDB" 
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0C1D3F]/85 via-transparent to-transparent" />
@@ -449,43 +437,45 @@ const SveepPage = () => {
           </div>
         </section>
 
-        {/* FACULTY LEADERSHIP & SVEEP COMMITTEE */}
+        {/* SVEEP COMMITTEE MEMBERS */}
         <section className="bg-white rounded-3xl p-8 sm:p-12 border border-slate-200/80 shadow-xs space-y-6">
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 text-[#5C6225] bg-[#5C6225]/10 px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-2">
               <Users size={14} />
-              <span>Leadership & Committee</span>
+              <span>Committee #27 • Session 2026–27</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-black text-[#0C1D3F]">
-              SVEEP Faculty Committee & Dignitaries
+              SVEEP Committee Members
             </h2>
             <p className="text-slate-600 text-sm mt-1">
-              Dedicated institutional leadership guiding electoral literacy and student enrollment at Government College Dera Bassi:
+              Official SVEEP Committee guiding electoral literacy and student voter enrollment at Government College, Dera Bassi:
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 pt-2">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-3xl pt-2">
             {leadershipTeam.map((lead, idx) => (
               <div key={idx} className="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-[#b1ba61] transition-all flex flex-col justify-between">
                 <div>
-                  <div className="w-10 h-10 rounded-full bg-[#0C1D3F] text-white flex items-center justify-center font-black text-sm mb-3">
-                    {lead.name.split(' ').slice(-1)[0][0]}
+                  <div className="flex items-center justify-between mb-3">
+                    <div className="w-10 h-10 rounded-full bg-[#0C1D3F] text-[#CAD182] flex items-center justify-center font-black text-sm">
+                      {idx + 1}
+                    </div>
+                    <span className="font-gurmukhi text-xs font-bold text-[#5C6225]">
+                      {lead.pa}
+                    </span>
                   </div>
-                  <h3 className="text-base font-bold text-[#0C1D3F]">
+                  <h3 className="text-base sm:text-lg font-bold text-[#0C1D3F]">
                     {lead.name}
                   </h3>
                   <span className="text-xs font-semibold text-[#5C6225] block mt-0.5">
                     {lead.role}
                   </span>
-                  <span className="text-[11px] text-slate-500 block mb-3">
+                  <span className="text-[11px] text-slate-500 block mt-1">
                     {lead.affiliation}
                   </span>
-                  <p className="text-xs text-slate-600 leading-relaxed">
-                    {lead.note}
-                  </p>
                 </div>
                 <div className="mt-4 pt-3 border-t border-slate-200 text-[11px] font-medium text-slate-500">
-                  Official SVEEP Delegation
+                  SVEEP Committee • Government College, Dera Bassi
                 </div>
               </div>
             ))}

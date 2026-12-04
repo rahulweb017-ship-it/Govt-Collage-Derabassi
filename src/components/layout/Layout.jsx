@@ -12,13 +12,13 @@ const Layout = ({ children }) => {
   }
 
   return (
-    <>
+    <div className="overflow-x-clip">
       <Navbar />
       <main className="min-h-screen">
         {children}
       </main>
       <Footer />
-    </>
+    </div>
   );
 };
 

@@ -106,9 +106,8 @@ const rusaEquityItems = [
 ];
 
 const committee2026 = [
-  { name: 'Smt. Salony', role: 'RUSA / PM-USHA Coordinator' },
-  { name: 'Shri Ravinderjeet', role: 'IFMS / PFMS & GeM Portal' },
   { name: 'Shri Manjot Singh', role: 'RUSA / PM-USHA & AISHE Committee' },
+  { name: 'Shri Ravinder jeet', role: 'IFMS / PFMS & GeM Portal' },
   { name: 'Smt. Kanu Garg', role: 'RUSA / PM-USHA & AISHE Committee' }
 ];
 
@@ -823,7 +822,7 @@ export default function RusaPmUshaPage() {
               <div className="flex items-start gap-3 text-xs sm:text-sm text-slate-700">
                 <Users size={16} className="text-[#5C6225] shrink-0 mt-0.5" />
                 <span>
-                  <strong>Coordinator &amp; Team:</strong> Smt. Salony, Shri Ravinderjeet, Shri Manjot Singh &amp; Smt. Kanu Garg
+                  <strong>Coordinator &amp; Team:</strong> Shri Manjot Singh, Shri Ravinder jeet &amp; Smt. Kanu Garg
                 </span>
               </div>
               <div className="flex items-center gap-3 text-xs sm:text-sm text-slate-700">

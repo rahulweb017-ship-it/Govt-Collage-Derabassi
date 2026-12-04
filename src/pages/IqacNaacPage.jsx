@@ -850,7 +850,7 @@ const feedbackForms = [
   {
     title: 'Alumni Feedback Form',
     target: 'College Alumni Network',
-    desc: 'Valuable insights from GCD graduates regarding career readiness, skill alignment with industry, and institution mentorship.',
+    desc: 'Valuable insights from GCDB graduates regarding career readiness, skill alignment with industry, and institution mentorship.',
     url: 'https://forms.gle/6pNV9q4JnMGhituJ8',
     color: 'border-rose-400 bg-rose-50/50 hover:bg-rose-50',
     badgeColor: 'bg-rose-100 text-rose-900 border-rose-300'

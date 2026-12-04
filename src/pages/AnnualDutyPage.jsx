@@ -26,11 +26,9 @@ const committeesData = [
     titleEn: 'College Council',
     titlePa: 'ਕਾਲਜ ਕੌਂਸਲ',
     members: [
-      { en: 'Smt. Rajbeer Kaur', pa: 'ਸ੍ਰੀਮਤੀ ਰਾਜਬੀਰ ਕੌਰ' },
       { en: 'Smt. Savita Gupta', pa: 'ਸ੍ਰੀਮਤੀ ਸਵਿਤਾ ਗੁਪਤਾ' },
       { en: 'Smt. Bhupinder Kaur', pa: 'ਸ੍ਰੀਮਤੀ ਭੁਪਿੰਦਰ ਕੌਰ' },
       { en: 'Dr. Navdeep Kahol', pa: 'ਡਾ. ਨਵਦੀਪ ਕਹੋਲ' },
-      { en: 'Smt. Salony', pa: 'ਸ੍ਰੀਮਤੀ ਸਲੋਨੀ' },
       { en: 'Smt. Navjot Kaur', pa: 'ਸ੍ਰੀਮਤੀ ਨਵਜੋਤ ਕੌਰ' }
     ]
   },
@@ -40,7 +38,6 @@ const committeesData = [
     titleEn: 'Senior Tutor & Tutorial / Buddy Group',
     titlePa: 'ਸੀਨੀਅਰ ਟਿਊਟਰ ਅਤੇ Tutorial/ਬੱਡੀ ਗਰੁੱਪ',
     members: [
-      { en: 'Smt. Rajbeer Kaur', pa: 'ਸ੍ਰੀਮਤੀ ਰਾਜਬੀਰ ਕੌਰ' },
       { en: 'Shri Mohnish Arya', pa: 'ਸ੍ਰੀ ਮੋਹਨੀਸ਼ ਆਰੀਆ' },
       { en: 'Dr. Harvinder Kaur', pa: 'ਡਾ. ਹਰਵਿੰਦਰ ਕੌਰ' }
     ]
@@ -51,9 +48,8 @@ const committeesData = [
     titleEn: 'H.E.I.S. Committee',
     titlePa: 'ਐਚ.ਈ.ਆਈ.ਐਸ.',
     members: [
-      { en: 'Smt. Rajbeer Kaur (Member Secretary)', pa: 'ਸ੍ਰੀਮਤੀ ਰਾਜਬੀਰ ਕੌਰ (ਮੈਂਬਰ ਸੈਕਟਰੀ)', role: 'Member Secretary' },
       { en: 'Smt. Savita Gupta (Finance Secretary)', pa: 'ਸ੍ਰੀਮਤੀ ਸਵਿਤਾ ਗੁਪਤਾ (ਫਾਇਨਾਂਸ ਸੈਕਟਰੀ)', role: 'Finance Secretary' },
-      { en: 'Smt. Simratjeet Kaur', pa: 'ਸ੍ਰੀਮਤੀ ਸਿਮਰਤਜੀਤ ਕੌਰ' }
+      { en: 'Smt. Simratjit Kaur', pa: 'ਸ੍ਰੀਮਤੀ ਸਿਮਰਤਜੀਤ ਕੌਰ' }
     ]
   },
   {
@@ -107,7 +103,7 @@ const committeesData = [
     members: [
       { en: 'Smt. Savita Gupta (Registrar)', pa: 'ਸ੍ਰੀਮਤੀ ਸਵਿਤਾ ਗੁਪਤਾ (ਰਜਿਸਟਰਾਰ)', role: 'Registrar' },
       { en: 'Smt. Navjot Kaur', pa: 'ਸ੍ਰੀਮਤੀ ਨਵਜੋਤ ਕੌਰ' },
-      { en: 'Smt. Simratjeet Kaur', pa: 'ਸ੍ਰੀਮਤੀ ਸਿਮਰਤਜੀਤ ਕੌਰ' },
+      { en: 'Smt. Simratjit Kaur', pa: 'ਸ੍ਰੀਮਤੀ ਸਿਮਰਤਜੀਤ ਕੌਰ' },
       { en: 'Dr. Amanjeet Kaur', pa: 'ਡਾ. ਅਮਨਜੀਤ ਕੌਰ' },
       { en: 'Miss Naveena Jindal', pa: 'ਮਿਸ ਨਵੀਨਾ ਜਿੰਦਲ' },
       { en: 'Shri Jaspreet Singh (Jr. Lect. Asst.)', pa: 'ਸ੍ਰੀ ਜਸਪ੍ਰੀਤ ਸਿੰਘ (ਜੂਨੀ.ਲੈਕ.ਸਹਾ)' }
@@ -139,7 +135,7 @@ const committeesData = [
       { en: 'Smt. Sushma', pa: 'ਸ੍ਰੀਮਤੀ ਸੁਸ਼ਮਾ' },
       { en: 'Dr. Gurmeet Singh', pa: 'ਡਾ. ਗੁਰਮੀਤ ਸਿੰਘ' },
       { en: 'Smt. Amrinder Kaur', pa: 'ਸ੍ਰੀਮਤੀ ਅਮਰਿੰਦਰ ਕੌਰ' },
-      { en: 'Smt. Tejinder Kaur (J.L.A.)', pa: 'ਸ੍ਰੀਮਤੀ ਤੇਜਿੰਦਰ ਕੌਰ (ਜੇ.ਐਲ.ਏ)' }
+      { en: 'Smt. Dejinder Kaur (J.L.A.)', pa: 'ਸ੍ਰੀਮਤੀ ਦੇਜਿੰਦਰ ਕੌਰ (ਜੇ.ਐਲ.ਏ)' }
     ]
   },
   {
@@ -183,7 +179,7 @@ const committeesData = [
     members: [
       { en: 'Dr. Navdeep Kahol (Convener)', pa: 'ਡਾ. ਨਵਦੀਪ ਕਹੋਲ (ਕਨਵੀਨਰ)', role: 'Convener' },
       { en: 'Dr. Prabhjot Kaur (Co-Convener)', pa: 'ਡਾ. ਪ੍ਰਭਜੋਤ ਕੌਰ (ਕੋ ਕਨਵੀਨਰ)', role: 'Co-Convener' },
-      { en: 'Smt. Simratjeet Kaur', pa: 'ਸ੍ਰੀਮਤੀ ਸਿਮਰਤਜੀਤ ਕੌਰ' },
+      { en: 'Smt. Simratjit Kaur', pa: 'ਸ੍ਰੀਮਤੀ ਸਿਮਰਤਜੀਤ ਕੌਰ' },
       { en: 'Smt. Pragati Panwar', pa: 'ਸ੍ਰੀਮਤੀ ਪ੍ਰਗਤੀ ਪੰਵਾਰ' },
       { en: 'Dr. Sumita Katoch', pa: 'ਡਾ. ਸੁਮਿਤਾ ਕਟੋਚ' },
       { en: 'Shri Avtar Singh', pa: 'ਸ੍ਰੀ ਅਵਤਾਰ ਸਿੰਘ' },
@@ -199,7 +195,6 @@ const committeesData = [
     titleEn: 'Anti-Ragging, Women Cell / Sexual Harassment & Equal Opportunity Committee',
     titlePa: 'ਰੈਗਿੰਗ ਵਿਰੁੱਧ ਕਮੇਟੀ ਅਤੇ ਵੂਮੈਨ ਸੈਲ/ਸੈਕਸੁਅਲ ਹੈਰਾਸਮੈਂਟ ਕਮੇਟੀ/Equal opportunity',
     members: [
-      { en: 'Smt. Rajbeer Kaur', pa: 'ਸ੍ਰੀਮਤੀ ਰਾਜਬੀਰ ਕੌਰ' },
       { en: 'Smt. Savita Gupta', pa: 'ਸ੍ਰੀਮਤੀ ਸਵਿਤਾ ਗੁਪਤਾ' },
       { en: 'Smt. Bhupinder Kaur', pa: 'ਸ੍ਰੀਮਤੀ ਭੁਪਿੰਦਰ ਕੌਰ' },
       { en: 'Dr. Navdeep Kahol', pa: 'ਡਾ. ਨਵਦੀਪ ਕਹੋਲ' },
@@ -226,8 +221,8 @@ const committeesData = [
     titleEn: 'Computer Website / E-Learning / E-Resource / College Social Media',
     titlePa: 'ਕੰਪਿਊਟਰ ਵੈਬਸਾਈਟ/E-learning/E-resource/College Social Media',
     members: [
-      { en: 'Smt. Simratjeet Kaur', pa: 'ਸ੍ਰੀਮਤੀ ਸਿਮਰਤਜੀਤ ਕੌਰ' },
-      { en: 'Shri Ravinderjeet', pa: 'ਸ੍ਰੀ ਰਵਿੰਦਰਜੀਤ' },
+      { en: 'Smt. Simratjit Kaur', pa: 'ਸ੍ਰੀਮਤੀ ਸਿਮਰਤਜੀਤ ਕੌਰ' },
+      { en: 'Shri Ravinder jeet', pa: 'ਸ੍ਰੀ ਰਵਿੰਦਰ ਜੀਤ' },
       { en: 'Smt. Tarandeep Kaur', pa: 'ਸ੍ਰੀਮਤੀ ਤਰਨਦੀਪ ਕੌਰ' },
       { en: 'Dr. Nancy', pa: 'ਡਾ. ਨੈਨਸੀ' }
     ]
@@ -262,9 +257,9 @@ const committeesData = [
     titleEn: 'Press Release & Photography Committee',
     titlePa: 'ਪ੍ਰੈਸ ਰਲੀਜ ਅਤੇ ਫੋਟੋਗ੍ਰਾਫੀ',
     members: [
+      { en: 'Dr. Naveen', pa: 'ਡਾ. ਨਵੀਨ' },
       { en: 'Smt. Bominder Kaur', pa: 'ਸ੍ਰੀਮਤੀ ਬੋਮਿੰਦਰ ਕੌਰ' },
-      { en: 'Shri Ravinderjeet', pa: 'ਸ੍ਰੀ ਰਵਿੰਦਰਜੀਤ' },
-      { en: 'Shri Naveen', pa: 'ਸ੍ਰੀ ਨਵੀਨ' },
+      { en: 'Shri Ravinder jeet', pa: 'ਸ੍ਰੀ ਰਵਿੰਦਰ ਜੀਤ' },
       { en: 'Shri Sahil Rana', pa: 'ਸ੍ਰੀ ਸਾਹਿਲ ਰਾਣਾ' }
     ]
   },
@@ -285,7 +280,6 @@ const committeesData = [
     titlePa: 'ਕੰਟੀਨ ਕਮੇਟੀ',
     members: [
       { en: 'Smt. Bhupinder Kaur', pa: 'ਸ੍ਰੀਮਤੀ ਭੁਪਿੰਦਰ ਕੌਰ' },
-      { en: 'Smt. Salony', pa: 'ਸ੍ਰੀਮਤੀ ਸਲੋਨੀ' },
       { en: 'Shri Anshul Bhatia', pa: 'ਸ੍ਰੀ ਅੰਸ਼ੁਲ ਭਾਟੀਆ' },
       { en: 'Dr. Nirmal Singh', pa: 'ਡਾ. ਨਿਰਮਲ ਸਿੰਘ' },
       { en: 'Smt. Jaitika', pa: 'ਸ੍ਰੀਮਤੀ ਜੈਤਿਕਾ' }
@@ -297,9 +291,8 @@ const committeesData = [
     titleEn: 'RUSA / PM-USHA & AISHE Committee',
     titlePa: 'ਰੂਸਾ/ਪੀ.ਐਮ.ਊਸ਼ਾ ਅਤੇ AISHE',
     members: [
-      { en: 'Smt. Salony', pa: 'ਸ੍ਰੀਮਤੀ ਸਲੋਨੀ' },
-      { en: 'Shri Ravinderjeet', pa: 'ਸ੍ਰੀ ਰਵਿੰਦਰਜੀਤ' },
       { en: 'Shri Manjot Singh', pa: 'ਸ੍ਰੀ ਮਨਜੋਤ ਸਿੰਘ' },
+      { en: 'Shri Ravinder jeet', pa: 'ਸ੍ਰੀ ਰਵਿੰਦਰ ਜੀਤ' },
       { en: 'Smt. Kanu Garg', pa: 'ਸ੍ਰੀਮਤੀ ਕਨੂੰ ਗਰਗ' }
     ]
   },
@@ -333,7 +326,6 @@ const committeesData = [
     titleEn: 'Bus Pass Committee',
     titlePa: 'ਬੱਸ ਪਾਸ',
     members: [
-      { en: 'Smt. Rajbeer Kaur', pa: 'ਸ੍ਰੀਮਤੀ ਰਾਜਬੀਰ ਕੌਰ' },
       { en: 'Shri Jagmohan Singh', pa: 'ਸ੍ਰੀ ਜਗਮੋਹਨ ਸਿੰਘ' }
     ]
   },
@@ -448,12 +440,11 @@ const committeesData = [
     titleEn: 'Building & Electricity Committee',
     titlePa: 'ਬਿਲਡਿੰਗ ਅਤੇ ਬਿਜਲੀ ਕਮੇਟੀ',
     members: [
-      { en: 'Smt. Salony (Convener)', pa: 'ਸ੍ਰੀਮਤੀ ਸਲੋਨੀ (ਕਨਵੀਨਰ)', role: 'Convener' },
       { en: 'Dr. Harvinder Kaur (Co-Convener)', pa: 'ਡਾ. ਹਰਵਿੰਦਰ ਕੌਰ (ਕੋ-ਕਨਵੀਨਰ)', role: 'Co-Convener' },
       { en: 'Shri Mohnish Arya', pa: 'ਸ੍ਰੀ ਮੋਹਨੀਸ਼ ਆਰੀਆ' },
       { en: 'Dr. Gurmeet Singh', pa: 'ਡਾ. ਗੁਰਮੀਤ ਸਿੰਘ' },
       { en: 'Shri Baljinder Singh', pa: 'ਸ੍ਰੀ ਬਲਜਿੰਦਰ ਸਿੰਘ' },
-      { en: 'Shri Ravinderjeet', pa: 'ਸ੍ਰੀ ਰਵਿੰਦਰਜੀਤ' },
+      { en: 'Shri Ravinder jeet', pa: 'ਸ੍ਰੀ ਰਵਿੰਦਰ ਜੀਤ' },
       { en: 'Shri Joginder Singh (L.A.)', pa: 'ਸ੍ਰੀ ਜੋਗਿੰਦਰ ਸਿੰਘ (ਐਲ.ਏ.)' },
       { en: 'Shri Parveen Kumar (L.A.)', pa: 'ਸ੍ਰੀ ਪਰਵੀਨ ਕੁਮਾਰ (ਐਲ.ਏ.)' }
     ]
@@ -491,7 +482,7 @@ const committeesData = [
       { en: 'Smt. Pragati Panwar', pa: 'ਸ੍ਰੀਮਤੀ ਪ੍ਰਗਤੀ ਪੰਵਾਰ' },
       { en: 'Dr. Shakuntla', pa: 'ਡਾ. ਸ਼ਕੁੰਤਲਾ' },
       { en: 'Smt. Shweta Kharbanda', pa: 'ਸ੍ਰੀਮਤੀ ਸ਼ਵੇਤਾ ਖਰਬੰਦਾ' },
-      { en: 'Shri Naveen', pa: 'ਸ੍ਰੀ ਨਵੀਨ' }
+      { en: 'Dr. Naveen', pa: 'ਡਾ. ਨਵੀਨ' }
     ]
   },
   {
@@ -512,12 +503,12 @@ const committeesData = [
     titleEn: 'Institutional Innovation Council (IIC)',
     titlePa: 'Institutional Innovation Council',
     members: [
-      { en: 'Shri Anshul Bhatia', pa: 'ਸ੍ਰੀ ਅੰਸ਼ੁਲ ਭਾਟੀਆ' },
+      { en: 'Dr. Prabhjot Kaur (President)', pa: 'ਡਾ. ਪ੍ਰਭਜੋਤ ਕੌਰ (ਪ੍ਰੈਜ਼ੀਡੈਂਟ)', role: 'President' },
+      { en: 'Smt. Kanu Garg (Vice President)', pa: 'ਸ੍ਰੀਮਤੀ ਕਨੂੰ ਗਰਗ (ਵਾਈਸ ਪ੍ਰੈਜ਼ੀਡੈਂਟ)', role: 'Vice President' },
+      { en: 'Shri Anshul Bhatia (Convener)', pa: 'ਸ੍ਰੀ ਅੰਸ਼ੁਲ ਭਾਟੀਆ (ਕਨਵੀਨਰ)', role: 'Convener' },
       { en: 'Smt. Bhawna', pa: 'ਸ੍ਰੀਮਤੀ ਭਾਵਨਾ' },
-      { en: 'Dr. Prabhjot Kaur', pa: 'ਡਾ. ਪ੍ਰਭਜੋਤ ਕੌਰ' },
       { en: 'Dr. Sumita Katoch', pa: 'ਡਾ. ਸੁਮਿਤਾ ਕਟੋਚ' },
       { en: 'Dr. Nancy', pa: 'ਡਾ. ਨੈਨਸੀ' },
-      { en: 'Smt. Kanu Garg', pa: 'ਸ੍ਰੀਮਤੀ ਕਨੂੰ ਗਰਗ' },
       { en: 'Dr. Harvinder Kaur', pa: 'ਡਾ. ਹਰਵਿੰਦਰ ਕੌਰ' },
       { en: 'Dr. Gurpreet Kaur', pa: 'ਡਾ. ਗੁਰਪ੍ਰੀਤ ਕੌਰ' },
       { en: 'Smt. Shweta Kharbanda', pa: 'ਸ੍ਰੀਮਤੀ ਸ਼ਵੇਤਾ ਖਰਬੰਦਾ' },
@@ -568,13 +559,11 @@ const committeesData = [
     titleEn: 'Prospectus Committee',
     titlePa: 'ਪ੍ਰਾਸਪੈਕਟਸ ਕਮੇਟੀ',
     members: [
-      { en: 'Smt. Rajbeer Kaur', pa: 'ਸ੍ਰੀਮਤੀ ਰਾਜਬੀਰ ਕੌਰ' },
       { en: 'Dr. Navdeep Kahol', pa: 'ਡਾ. ਨਵਦੀਪ ਕਹੋਲ' },
-      { en: 'Smt. Salony', pa: 'ਸ੍ਰੀਮਤੀ ਸਲੋਨੀ' },
-      { en: 'Smt. Simratjeet', pa: 'ਸ੍ਰੀਮਤੀ ਸਿਮਰਤਜੀਤ' },
+      { en: 'Smt. Simratjit Kaur', pa: 'ਸ੍ਰੀਮਤੀ ਸਿਮਰਤਜੀਤ ਕੌਰ' },
       { en: 'Shri Avtar Singh', pa: 'ਸ੍ਰੀ ਅਵਤਾਰ ਸਿੰਘ' },
       { en: 'Shri Sunil Kumar', pa: 'ਸ੍ਰੀ ਸੁਨੀਲ ਕੁਮਾਰ' },
-      { en: 'Shri Ravinderjeet', pa: 'ਸ੍ਰੀ ਰਵਿੰਦਰਜੀਤ' }
+      { en: 'Shri Ravinder jeet', pa: 'ਸ੍ਰੀ ਰਵਿੰਦਰ ਜੀਤ' }
     ]
   },
   {
@@ -583,7 +572,7 @@ const committeesData = [
     titleEn: 'Lecture Shortage Committee',
     titlePa: 'ਲੈਕਚਰ ਸ਼ਾਰਟੇਜ਼ ਕਮੇਟੀ',
     members: [
-      { en: 'Smt. Simratjeet', pa: 'ਸ੍ਰੀਮਤੀ ਸਿਮਰਤਜੀਤ' },
+      { en: 'Smt. Simratjit Kaur', pa: 'ਸ੍ਰੀਮਤੀ ਸਿਮਰਤਜੀਤ ਕੌਰ' },
       { en: 'Dr. Amanjeet Kaur', pa: 'ਡਾ. ਅਮਨਜੀਤ ਕੌਰ' }
     ]
   },
@@ -623,10 +612,8 @@ const committeesData = [
     titleEn: 'Contract Committee',
     titlePa: 'ਕੰਟਰੈਕਟ ਕਮੇਟੀ',
     members: [
-      { en: 'Smt. Rajbeer Kaur', pa: 'ਸ੍ਰੀਮਤੀ ਰਾਜਬੀਰ ਕੌਰ' },
       { en: 'Dr. Navdeep Kahol', pa: 'ਡਾ. ਨਵਦੀਪ ਕਹੋਲ' },
       { en: 'Smt. Bhupinder Kaur', pa: 'ਸ੍ਰੀਮਤੀ ਭੁਪਿੰਦਰ ਕੌਰ' },
-      { en: 'Smt. Salony', pa: 'ਸ੍ਰੀਮਤੀ ਸਲੋਨੀ' },
       { en: 'Shri Anshul Bhatia', pa: 'ਸ੍ਰੀ ਅੰਸ਼ੁਲ ਭਾਟੀਆ' },
       { en: 'Dr. Nirmal Singh', pa: 'ਡਾ. ਨਿਰਮਲ ਸਿੰਘ' },
       { en: 'Smt. Jaitika', pa: 'ਸ੍ਰੀਮਤੀ ਜੈਤਿਕਾ' },
@@ -740,7 +727,7 @@ export default function AnnualDutyPage() {
 
               <a
                 href="/documents/Annual-Duty-Committees-2026-27.pdf"
-                download="GCD-Annual-Duty-Committees-2026-27.pdf"
+                download="GCDB-Annual-Duty-Committees-2026-27.pdf"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-2 bg-[#CAD182] hover:bg-[#b5bd65] text-[#0C1D3F] font-bold text-xs sm:text-sm px-5 py-3 rounded-xl shadow-md transition-all"
@@ -986,7 +973,7 @@ export default function AnnualDutyPage() {
             </button>
             <a
               href="/documents/Annual-Duty-Committees-2026-27.pdf"
-              download="GCD-Annual-Duty-Committees-2026-27.pdf"
+              download="GCDB-Annual-Duty-Committees-2026-27.pdf"
               className="inline-flex items-center gap-2 bg-[#CAD182] hover:bg-[#b5bd65] text-[#0C1D3F] font-bold text-xs px-5 py-3 rounded-xl transition-colors shadow-xs"
             >
               <Download size={15} />

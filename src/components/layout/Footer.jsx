@@ -16,7 +16,7 @@ const Footer = () => {
     <footer className="bg-navy-700 text-white border-t-4 border-saffron-500">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
-          {/* Column 1 - GCD Info */}
+          {/* Column 1 - GCDB Info */}
           <div className="lg:col-span-3 space-y-6">
             <div className="flex items-center space-x-3">
               <img

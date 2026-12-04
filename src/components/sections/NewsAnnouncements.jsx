@@ -7,7 +7,7 @@ const defaultFeaturedNews = {
   id: 'featured-1',
   category: 'STATE-LEVEL ACADEMIC TRIUMPH',
   titleGurmukhi: 'ਸਰਕਾਰੀ ਕਾਲਜ ਡੇਰਾਬੱਸੀ ਦੀ ਟੀਮ ਨੇ ਰਾਜ ਪੱਧਰੀ ਭੂਗੋਲ ਕੁਇਜ਼ ਵਿੱਚ ਵੱਡੀ ਸਫਲਤਾ ਪ੍ਰਾਪਤ ਕੀਤੀ',
-  title: 'GCD Students Clinch Top Honours at State-Level Geography Quiz Competition',
+  title: 'GCDB Students Clinch Top Honours at State-Level Geography Quiz Competition',
   description:
     'Under the guidance and mentorship of Principal Smt. Vinita Rao, the student team of Government College Dera Bassi brought immense prestige to the institution by winning top state laurels, championship trophies, and certificates.',
   date: 'August 24, 2026',

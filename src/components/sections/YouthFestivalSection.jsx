@@ -121,7 +121,7 @@ const culturalReports = [
     featured: true,
     icon: Medal,
     highlightsEn: [
-      'GCD’s Mime Team won the 1st Place Trophy and Gold Medals at the University-level Inter-Zonal Youth & Folk Festival competing against all 6 zones of Punjabi University, Patiala.',
+      'GCDB’s Mime Team won the 1st Place Trophy and Gold Medals at the University-level Inter-Zonal Youth & Folk Festival competing against all 6 zones of Punjabi University, Patiala.',
       'Winning Team: Karamjit Singh, Ajay, Guddi Kumari, Prabhat Yadav, Chetna, Aastha, and Shalu.'
     ],
     textPa:
@@ -161,7 +161,7 @@ const culturalReports = [
     icon: Theater,
     highlightsEn: [
       'Organized by Youth Services, Punjab on HIV/AIDS and Anti-Drug Awareness themes.',
-      'GCD staged the play "Chitta Punjab", directed by student Prabhat Yadav (who also received a ₹2,000 cash prize), winning 2nd Place.',
+      'GCDB staged the play "Chitta Punjab", directed by student Prabhat Yadav (who also received a ₹2,000 cash prize), winning 2nd Place.',
       'Cast: Akwant Kaur, Karamjit Singh, Chetna, Ajay, Annu, Guddi, Dimple, and Ritika Sharma.'
     ],
     textPa:
@@ -689,7 +689,7 @@ export default function YouthFestivalSection() {
           </div>
         </div>
 
-        {/* Cultural Activities Committee (Session 2026-27) & Youth Club Committee */}
+        {/* Cultural Activities Committee (Session 2026-27) */}
         <div className="lg:col-span-7 bg-white rounded-3xl p-7 sm:p-8 border border-slate-200 shadow-sm space-y-6">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
             <div>
@@ -717,27 +717,6 @@ export default function YouthFestivalSection() {
                 <div className="font-gurmukhi text-xs text-slate-500 mt-1">{member.pa}</div>
               </div>
             ))}
-          </div>
-
-          {/* Youth Club Committee Strip */}
-          <div className="pt-4 border-t border-slate-200">
-            <div className="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-2.5">
-              N.S.S. &amp; Youth Club Committee (Committee #13)
-            </div>
-            <div className="flex flex-wrap gap-2">
-              {[
-                'Shri Mohnish Arya (Convener)',
-                'Dr. Shakuntla',
-                'Shri Ravinder Singh'
-              ].map((name, idx) => (
-                <span
-                  key={idx}
-                  className="text-xs font-bold text-[#0C1D3F] bg-[#F7F8F0] border border-[#D6DC9F] px-3 py-1.5 rounded-xl"
-                >
-                  {name}
-                </span>
-              ))}
-            </div>
           </div>
         </div>
       </div>

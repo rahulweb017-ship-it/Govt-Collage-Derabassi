@@ -125,12 +125,11 @@ const departmentalLabs = [
 ];
 
 const buildingCommittee = [
-  { name: 'Smt. Salony', role: 'Convener — Building & Electricity Committee' },
   { name: 'Dr. Harvinder Kaur', role: 'Co-Convener — Building & Electricity Committee' },
   { name: 'Shri Mohnish Arya', role: 'Member' },
   { name: 'Dr. Gurmeet Singh', role: 'Member' },
   { name: 'Shri Baljinder Singh', role: 'Member' },
-  { name: 'Shri Ravinderjeet', role: 'Member' },
+  { name: 'Shri Ravinder jeet', role: 'Member' },
   { name: 'Shri Joginder Singh (L.A.)', role: 'Member' },
   { name: 'Shri Parveen Kumar (L.A.)', role: 'Member' }
 ];

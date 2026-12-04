@@ -114,7 +114,7 @@ const WhyGCD = () => {
           <div className="flex items-center justify-center gap-3 mb-3">
             <span className="w-1.5 h-8 bg-[#b1ba61] rounded-full inline-block" />
             <h2 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight text-slate-900 font-sans uppercase">
-              WHY CHOOSE GCD?
+              WHY CHOOSE GCDB?
             </h2>
           </div>
           
@@ -182,7 +182,7 @@ const WhyGCD = () => {
                       <div className="flex items-center gap-2">
                         <img 
                           src="/images/old_site/logo.png" 
-                          alt="GCD Emblem" 
+                          alt="GCDB Emblem" 
                           className="w-5 h-5 object-contain opacity-90"
                         />
                         <span className="font-bold text-xs tracking-wider text-[#b1ba61] uppercase">

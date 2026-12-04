@@ -7,7 +7,7 @@ const FinalCTA = () => {
       
       <div className="section-container text-center relative z-10">
         <h2 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight text-white font-sans">
-          Begin Your Journey at GCD
+          Begin Your Journey at GCDB
         </h2>
         <p className="text-lg text-navy-200 mt-4 max-w-2xl mx-auto">
           Admissions 2026–27 are now open. Join a legacy of 50 years of academic excellence.

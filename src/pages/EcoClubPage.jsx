@@ -34,7 +34,7 @@ const visionBullets = [
 const missionItems = [
   {
     number: '01',
-    title: 'Educate & Awareness',
+    title: 'Education and Awareness',
     description:
       'Spread knowledge about critical environmental issues such as climate change, biodiversity loss, deforestation, waste management, and energy conservation through seminars, rallies, and lectures.',
     icon: BookOpen
@@ -219,7 +219,7 @@ export default function EcoClubPage() {
               </p>
 
               <p className="text-slate-200 text-sm sm:text-base leading-relaxed max-w-2xl">
-                An Eco Club serves as a catalyst for environmental consciousness. It gathers students, professors to collaborate on initiatives aimed at reducing ecological footprints, conserving natural resources, and promoting sustainable living habits.
+                The Eco Club serves as a catalyst for environmental consciousness. It gathers students, professors to collaborate on initiatives aimed at reducing ecological footprints, conserving natural resources, and promoting sustainable living habits.
               </p>
 
               <div className="flex flex-wrap items-center gap-3 pt-2">
@@ -291,7 +291,7 @@ export default function EcoClubPage() {
               </h2>
 
               <p className="text-slate-700 text-sm sm:text-base leading-relaxed">
-                An Eco Club serves as a catalyst for environmental consciousness. It gathers students, professors to collaborate on initiatives aimed at reducing ecological footprints, conserving natural resources, and promoting sustainable living habits. Through practical activities—such as plastic collection drives, tree plantation campaigns, and awareness lectures—the club transforms passive environmental awareness into active civic responsibility.
+                The Eco Club serves as a catalyst for environmental consciousness. It gathers students, professors to collaborate on initiatives aimed at reducing ecological footprints, conserving natural resources, and promoting sustainable living habits. Through practical activities—such as plastic collection drives, tree plantation campaigns, and awareness lectures—the club transforms passive environmental awareness into active civic responsibility.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">

@@ -85,7 +85,7 @@ const AdminLoginPage = () => {
             <div className="w-16 h-16 rounded-2xl bg-white/10 border border-[#CAD182]/40 flex items-center justify-center mx-auto mb-3 shadow-inner">
               <img
                 src="/images/logo-gcdb.png"
-                alt="GCD Emblem"
+                alt="GCDB Emblem"
                 className="w-12 h-12 object-contain"
                 onError={(e) => {
                   e.target.style.display = 'none';
@@ -97,7 +97,7 @@ const AdminLoginPage = () => {
               <span>Authorized Staff Portal</span>
             </div>
             <h1 className="text-xl sm:text-2xl font-black text-white tracking-tight">
-              GCD Admin Panel
+              GCDB Admin Panel
             </h1>
             <p className="text-xs text-slate-300 mt-1">
               Government College, Dera Bassi • Content Management System

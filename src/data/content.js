@@ -6,7 +6,7 @@
 
 export const college = {
   name: 'Government College, Dera Bassi',
-  nameShort: 'GCD',
+  nameShort: 'GCDB',
   namePunjabi: 'ਸਰਕਾਰੀ ਕਾਲਜ, ਡੇਰਾ ਬੱਸੀ',
   established: 1975,
   motto: 'ਦੇਹ ਸਿਵਾ ਬਰੁ ਮੋਹਿ ਇਹੈ ਸੁਭ ਕਰਮਨ ਤੇ ਕਬਹੂੰ ਨ ਟਰੋਂ',
@@ -42,7 +42,7 @@ export const principal = {
   name: 'Smt. Vinita Rao',
   designation: 'Principal',
   email: 'principal.gcdb@punjab.gov.in',
-  message: `Our college has been a beacon of higher education for the youth of Dera Bassi and surrounding areas for over five decades. We are committed to the holistic development of our students — shaping them into responsible citizens, ethically grounded individuals, and good human beings. At GCD, we believe in balancing rigorous academics with active participation in sports, Youth Festivals, NSS, NCC, and cultural activities to foster creative, intellectual, and artistic growth in every student.`,
+  message: `Our college has been a beacon of higher education for the youth of Dera Bassi and surrounding areas for over five decades. We are committed to the holistic development of our students — shaping them into responsible citizens, ethically grounded individuals, and good human beings. At GCDB, we believe in balancing rigorous academics with active participation in sports, Youth Festivals, NSS, NCC, and cultural activities to foster creative, intellectual, and artistic growth in every student.`,
 }
 
 export const campus = {
